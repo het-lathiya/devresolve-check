@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "DevResolve",
+          "semanticVersion": "0.1.0",
+          "fullDescription": {
+            "text": "An empty result does not mean that a project is safe to upgrade. Only changes listed in the catalog are checked. Other calls can still behave differently. A verified change was observed on the inputs of its saved runs. Other inputs can behave differently. With more groups than different rows, KMeans and k_means can number equal groups differently on the two versions. The inspected code was only read. It was never imported or run. Notebook cells are counted from the top, text cells included."
+          },
+          "rules": [
+            {
+              "id": "example-mse-squared-false",
+              "shortDescription": {
+                "text": "sklearn.metrics.mean_squared_error, squared: removed"
+              },
+              "fullDescription": {
+                "text": "Before: Returns the root mean squared error. After: The call fails because the parameter no longer exists."
+              },
+              "help": {
+                "text": "Use sklearn.metrics.root_mean_squared_error without squared."
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "properties": {
+                "family": "squared-error",
+                "kind": "removed",
+                "verdict": "breaks",
+                "basis": "verified"
+              }
+            },
+            {
+              "id": "example-kmeans-n-init-default",
+              "shortDescription": {
+                "text": "sklearn.cluster.KMeans, n_init: default changed"
+              },
+              "fullDescription": {
+                "text": "Before: Runs ten initialisations by default. After: Uses 'auto', which can run a single initialisation."
+              },
+              "help": {
+                "text": "No recommended action."
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "family": "kmeans-n-init",
+                "kind": "default_changed",
+                "verdict": "not_tested",
+                "basis": "documented_only"
+              }
+            }
+          ],
+          "notifications": [
+            {
+              "id": "dynamic_value",
+              "shortDescription": {
+                "text": "An argument that matters is not a fixed value, or it is a value that was not tested."
+              }
+            },
+            {
+              "id": "excluded_folder",
+              "shortDescription": {
+                "text": "A build, vendor or generated folder with Python code was not read."
+              }
+            },
+            {
+              "id": "notebook_cell",
+              "shortDescription": {
+                "text": "The notebook cell is not plain Python."
+              }
+            },
+            {
+              "id": "unreadable_file",
+              "shortDescription": {
+                "text": "The file or folder could not be read safely."
+              }
+            }
+          ]
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "exitCode": 1,
+          "toolExecutionNotifications": [
+            {
+              "descriptor": {
+                "id": "excluded_folder",
+                "index": 1
+              },
+              "level": "warning",
+              "message": {
+                "text": "Not analysed: A build, vendor or generated folder with Python code was not read. The folder was not read."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "build",
+                      "uriBaseId": "SRCROOT"
+                    }
+                  }
+                }
+              ],
+              "properties": {}
+            },
+            {
+              "descriptor": {
+                "id": "unreadable_file",
+                "index": 3
+              },
+              "level": "warning",
+              "message": {
+                "text": "Not analysed: The file or folder could not be read safely. The file could not be parsed."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "legacy/broken.py",
+                      "uriBaseId": "SRCROOT"
+                    }
+                  }
+                }
+              ],
+              "properties": {}
+            },
+            {
+              "descriptor": {
+                "id": "dynamic_value",
+                "index": 0
+              },
+              "level": "warning",
+              "message": {
+                "text": "Not analysed: An argument that matters is not a fixed value, or it is a value that was not tested. The value of squared is not a known literal."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "metrics/%C3%A9valuation.py",
+                      "uriBaseId": "SRCROOT"
+                    },
+                    "region": {
+                      "startLine": 9,
+                      "startColumn": 5
+                    }
+                  }
+                }
+              ],
+              "properties": {
+                "symbol": "sklearn.metrics.mean_squared_error",
+                "entryIds": [
+                  "example-mse-squared-false"
+                ]
+              }
+            },
+            {
+              "descriptor": {
+                "id": "notebook_cell",
+                "index": 2
+              },
+              "level": "warning",
+              "message": {
+                "text": "Not analysed: The notebook cell is not plain Python. The cell starts with a cell magic. Position: cell 5."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "notebooks/groups.ipynb",
+                      "uriBaseId": "SRCROOT"
+                    }
+                  },
+                  "logicalLocations": [
+                    {
+                      "name": "cell 5",
+                      "fullyQualifiedName": "cell 5",
+                      "kind": "cell"
+                    }
+                  ]
+                }
+              ],
+              "properties": {}
+            }
+          ]
+        }
+      ],
+      "originalUriBaseIds": {
+        "SRCROOT": {
+          "description": {
+            "text": "The inspected folder."
+          }
+        }
+      },
+      "columnKind": "unicodeCodePoints",
+      "results": [
+        {
+          "ruleId": "example-mse-squared-false",
+          "ruleIndex": 0,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "sklearn.metrics.mean_squared_error, squared: removed, the call breaks. Condition met: squared is False. In 1.3.2: Returns the root mean squared error. In 1.8.0: The call fails because the parameter no longer exists. Action: Use sklearn.metrics.root_mean_squared_error without squared. Verified by 1 saved comparison run."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "metrics/%C3%A9valuation.py",
+                  "uriBaseId": "SRCROOT"
+                },
+                "region": {
+                  "startLine": 4,
+                  "startColumn": 12
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "devresolveFinding/v1": "064c1555b438484ba7515d330d51383a8b6924ec40fe6fba4aa9f41deb5ee046"
+          },
+          "properties": {
+            "findingId": "0123456789abcdef01234567",
+            "condition": "squared is False",
+            "conditionMet": true,
+            "basis": "verified",
+            "runIds": [
+              "2e0b04d86a9b1384"
+            ],
+            "evidence": [
+              {
+                "version": "1.3.2",
+                "source": "docstring",
+                "object": "sklearn.metrics.mean_squared_error",
+                "section": "squared",
+                "summary": "If False, the function returns RMSE."
+              }
+            ]
+          }
+        },
+        {
+          "ruleId": "example-kmeans-n-init-default",
+          "ruleIndex": 1,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "sklearn.cluster.KMeans, n_init: default changed, not tested. Condition met: n_init is not set. In 1.3.2: Runs ten initialisations by default. In 1.8.0: Uses 'auto', which can run a single initialisation. Action: No recommended action. Only documented. No saved run confirms it. Position: cell 3, line 2, column 9."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "notebooks/groups.ipynb",
+                  "uriBaseId": "SRCROOT"
+                }
+              },
+              "logicalLocations": [
+                {
+                  "name": "cell 3",
+                  "fullyQualifiedName": "cell 3, line 2, column 9",
+                  "kind": "cell"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "devresolveFinding/v1": "6c0f752b65b095703be86d611e76f60018c23886b4ac212c86dd37ec376c8fdf"
+          },
+          "properties": {
+            "findingId": "89abcdef0123456789abcdef",
+            "condition": "n_init is not set",
+            "conditionMet": true,
+            "basis": "documented_only",
+            "runIds": [],
+            "evidence": [
+              {
+                "version": "1.8.0",
+                "source": "docstring",
+                "object": "sklearn.cluster.KMeans",
+                "section": "n_init",
+                "summary": "The default is 'auto'."
+              }
+            ]
+          }
+        }
+      ],
+      "properties": {
+        "status": "partial",
+        "prior": "1.3.2",
+        "target": "1.8.0",
+        "catalogDigest": "00112233445566778899aabbccddeeff00112233445566778899aabbccddeeff",
+        "coverage": {
+          "files_inspected": 2,
+          "files_skipped": 1,
+          "folders_excluded": 2,
+          "notebooks_inspected": 1,
+          "cells_inspected": 4,
+          "calls_checked": 5,
+          "calls_without_known_change": 2,
+          "calls_outside_catalog": 7
+        },
+        "notes": [
+          "An empty result does not mean that a project is safe to upgrade.",
+          "Only changes listed in the catalog are checked. Other calls can still behave differently.",
+          "A verified change was observed on the inputs of its saved runs. Other inputs can behave differently.",
+          "With more groups than different rows, KMeans and k_means can number equal groups differently on the two versions.",
+          "The inspected code was only read. It was never imported or run.",
+          "Notebook cells are counted from the top, text cells included."
+        ]
+      }
+    }
+  ]
+}

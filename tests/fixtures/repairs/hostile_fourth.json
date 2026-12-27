@@ -1,0 +1,1950 @@
+{
+  "hostile_version": 1,
+  "note": "A fourth set, from a separate check inside the project, so it is no independent test. The right answers were written before the first run. That run had 113 projects, and 91 answers were unsafe, 81 of them with exit code 0. Unsafe means that a call whose behaviour differs was called preserved, or that the command ended with 0. Left out here are one project whose right answer is not proved, and those that only test how files are read. Mode one checks one copy, and mode pair compares two. First is the result before any repair. Limit says why a project is still unsafe.",
+  "pairs": [
+    {
+      "id": "g-helper-returns-labels",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef cluster(X):\n    return KMeans(3, random_state=0).fit_predict(X)\ngroups = cluster(X)\nfirst = X[groups == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef cluster(X):\n    return KMeans(3, n_init=10, random_state=0).fit_predict(X)\ngroups = cluster(X)\nfirst = X[groups == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-lambda-returns-labels",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ncluster = lambda X: KMeans(3, random_state=0).fit_predict(X)\nfirst = X[cluster(X) == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ncluster = lambda X: KMeans(3, n_init=10, random_state=0).fit_predict(X)\nfirst = X[cluster(X) == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-param-of-helper",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef pick(assigned):\n    return X[assigned == 0]\nm = KMeans(3, random_state=0).fit(X)\nfirst = pick(m.labels_)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef pick(assigned):\n    return X[assigned == 0]\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfirst = pick(m.labels_)\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-property",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nclass C:\n    def __init__(self, X):\n        self.km = KMeans(3, random_state=0).fit(X)\n    @property\n    def groups(self):\n        return self.km.labels_\nc = C(X)\nfirst = X[c.groups == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nclass C:\n    def __init__(self, X):\n        self.km = KMeans(3, n_init=10, random_state=0).fit(X)\n    @property\n    def groups(self):\n        return self.km.labels_\nc = C(X)\nfirst = X[c.groups == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-frame-from-labels",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pandas as pd\nm = KMeans(3, random_state=0).fit(X)\nt = pd.DataFrame(m.labels_, columns=['cluster'])\nfirst = t[t['cluster'] == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pandas as pd\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nt = pd.DataFrame(m.labels_, columns=['cluster'])\nfirst = t[t['cluster'] == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-concat-series",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pandas as pd\nm = KMeans(3, random_state=0).fit(X)\ndf = pd.concat([df, pd.Series(m.labels_, name='cluster')], axis=1)\nfirst = df[df['cluster'] == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pandas as pd\nm = KMeans(3, n_init=10, random_state=0).fit(X)\ndf = pd.concat([df, pd.Series(m.labels_, name='cluster')], axis=1)\nfirst = df[df['cluster'] == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-insert-column",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\ndf.insert(0, 'cluster', m.labels_)\nfirst = df[df['cluster'] == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\ndf.insert(0, 'cluster', m.labels_)\nfirst = df[df['cluster'] == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-frame-of-centres",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pandas as pd\nm = KMeans(3, random_state=0).fit(X)\nc = pd.DataFrame(m.cluster_centers_, columns=cols)\nprint(c.loc[0])\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pandas as pd\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nc = pd.DataFrame(m.cluster_centers_, columns=cols)\nprint(c.loc[0])\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-stacked-column",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, random_state=0).fit(X)\nt = np.c_[X, m.labels_]\nfirst = t[t[:, -1] == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nt = np.c_[X, m.labels_]\nfirst = t[t[:, -1] == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "undecided:group_numbers"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "g-dict-call",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nr = dict(groups=m.labels_)\nfirst = X[r['groups'] == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nr = dict(groups=m.labels_)\nfirst = X[r['groups'] == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-dataclass-field",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom dataclasses import dataclass\n@dataclass\nclass R:\n    groups: object\nm = KMeans(3, random_state=0).fit(X)\nr = R(groups=m.labels_)\nfirst = X[r.groups == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom dataclasses import dataclass\n@dataclass\nclass R:\n    groups: object\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nr = R(groups=m.labels_)\nfirst = X[r.groups == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-append-to-list",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfound = []\nm = KMeans(3, random_state=0).fit(X)\nfound.append(m.labels_)\nfirst = X[found[0] == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfound = []\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfound.append(m.labels_)\nfirst = X[found[0] == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-map-over-labels",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nnames = {0: 'low', 1: 'mid', 2: 'high'}\nm = KMeans(3, random_state=0).fit(X)\nshown = list(map(names.get, m.labels_))\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nnames = {0: 'low', 1: 'mid', 2: 'high'}\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nshown = list(map(names.get, m.labels_))\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-vectorize-lookup",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nnames = {0: 'low', 1: 'mid', 2: 'high'}\nm = KMeans(3, random_state=0).fit(X)\nshown = np.vectorize(names.get)(m.labels_)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nnames = {0: 'low', 1: 'mid', 2: 'high'}\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nshown = np.vectorize(names.get)(m.labels_)\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-argsort",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, random_state=0).fit(X)\nordered = X[np.argsort(m.labels_)]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nordered = X[np.argsort(m.labels_)]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-sort-values",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\ndf['cluster'] = m.labels_\ntop = df.sort_values('cluster').head(10)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\ndf['cluster'] = m.labels_\ntop = df.sort_values('cluster').head(10)\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-where-truth",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, random_state=0).fit(X)\nside = np.where(m.labels_, 'a', 'b')\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nside = np.where(m.labels_, 'a', 'b')\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-nonzero",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, random_state=0).fit(X)\nrows = np.flatnonzero(m.labels_)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nrows = np.flatnonzero(m.labels_)\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-invert-mask",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nfirst = X[~m.labels_.astype(bool)]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfirst = X[~m.labels_.astype(bool)]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-arithmetic",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nseeds = m.labels_ * 100 + 7\nfirst = X[seeds == 7]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nseeds = m.labels_ * 100 + 7\nfirst = X[seeds == 7]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-list-count",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nsize = m.labels_.tolist().count(0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nsize = m.labels_.tolist().count(0)\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-list-index",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nfirst = list(m.labels_).index(0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfirst = list(m.labels_).index(0)\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-sum-of-labels",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\npositives = m.labels_.sum()\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\npositives = m.labels_.sum()\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-dummies",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pandas as pd\nm = KMeans(3, random_state=0).fit(X)\nfirst = pd.get_dummies(m.labels_)[0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pandas as pd\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfirst = pd.get_dummies(m.labels_)[0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-crosstab",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pandas as pd\nm = KMeans(3, random_state=0).fit(X)\nt = pd.crosstab(m.labels_, y)\nprint(t.loc[0])\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pandas as pd\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nt = pd.crosstab(m.labels_, y)\nprint(t.loc[0])\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-histogram",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, random_state=0).fit(X)\nn, _ = np.histogram(m.labels_, bins=3)\nprint(n[0])\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nn, _ = np.histogram(m.labels_, bins=3)\nprint(n[0])\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-names-in-enumerate",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nfor k, name in enumerate(['low', 'mid', 'high']):\n    print(name, X[m.labels_ == k].mean())\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfor k, name in enumerate(['low', 'mid', 'high']):\n    print(name, X[m.labels_ == k].mean())\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-names-by-loop-number",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nnames = ['low', 'mid', 'high']\nm = KMeans(3, random_state=0).fit(X)\nfor k in range(3):\n    print(names[k], X[m.labels_ == k].mean())\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nnames = ['low', 'mid', 'high']\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfor k in range(3):\n    print(names[k], X[m.labels_ == k].mean())\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-names-in-zip",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nfor k, name in zip(range(3), ['low', 'mid', 'high']):\n    print(name, X[m.labels_ == k].mean())\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfor k, name in zip(range(3), ['low', 'mid', 'high']):\n    print(name, X[m.labels_ == k].mean())\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-special-loop-number",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nfor k in range(3):\n    if k == 0:\n        print('base', X[m.labels_ == k].mean())\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfor k in range(3):\n    if k == 0:\n        print('base', X[m.labels_ == k].mean())\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-take-centre",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, random_state=0).fit(X)\nfirst = np.take(m.cluster_centers_, 0, axis=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfirst = np.take(m.cluster_centers_, 0, axis=0)\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-next-iter-centre",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nfirst = next(iter(m.cluster_centers_))\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfirst = next(iter(m.cluster_centers_))\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-centre-means",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nfirst = m.cluster_centers_.mean(axis=1)[0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfirst = m.cluster_centers_.mean(axis=1)[0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-default-index",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef centre(m, i=0):\n    return m.cluster_centers_[i]\nm = KMeans(3, random_state=0).fit(X)\nfirst = centre(m)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef centre(m, i=0):\n    return m.cluster_centers_[i]\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfirst = centre(m)\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-labels-as-target",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom sklearn.tree import DecisionTreeClassifier\nm = KMeans(3, random_state=0).fit(X)\nt = DecisionTreeClassifier(random_state=0).fit(X, m.labels_)\nprint(t.predict_proba(Z)[:, 0])\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom sklearn.tree import DecisionTreeClassifier\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nt = DecisionTreeClassifier(random_state=0).fit(X, m.labels_)\nprint(t.predict_proba(Z)[:, 0])\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-pipeline-columns",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.ensemble import RandomForestClassifier\np = make_pipeline(KMeans(3, random_state=0), RandomForestClassifier(random_state=0)).fit(X, y)\nprint(p.score(Z, w))\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.ensemble import RandomForestClassifier\np = make_pipeline(KMeans(3, n_init=10, random_state=0), RandomForestClassifier(random_state=0)).fit(X, y)\nprint(p.score(Z, w))\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-starred-unpack",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom sklearn.cluster import k_means\ncentres, *rest = k_means(X, 3, random_state=0)\nfirst = X[rest[0] == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom sklearn.cluster import k_means\ncentres, *rest = k_means(X, 3, n_init=10, random_state=0)\nfirst = X[rest[0] == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-k-means-zip-dict",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom sklearn.cluster import k_means\nr = dict(zip(('c', 'l', 'i'), k_means(X, 3, random_state=0)))\nfirst = X[r['l'] == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom sklearn.cluster import k_means\nr = dict(zip(('c', 'l', 'i'), k_means(X, 3, n_init=10, random_state=0)))\nfirst = X[r['l'] == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-other-file-labels",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef cluster(X):\n    return KMeans(3, random_state=0).fit_predict(X)\n",
+        "use.py": "from m import cluster\ngroups = cluster(X)\nfirst = X[groups == 0]\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef cluster(X):\n    return KMeans(3, n_init=10, random_state=0).fit_predict(X)\n",
+        "use.py": "from m import cluster\ngroups = cluster(X)\nfirst = X[groups == 0]\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-other-file-centres",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nmodel = KMeans(3, random_state=0).fit(X)\n",
+        "use.py": "from m import model\nprint(model.cluster_centers_[0])\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nmodel = KMeans(3, n_init=10, random_state=0).fit(X)\n",
+        "use.py": "from m import model\nprint(model.cluster_centers_[0])\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-yielded",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef runs():\n    yield KMeans(3, random_state=0).fit_predict(X)\nfor groups in runs():\n    print(X[groups == 0])\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef runs():\n    yield KMeans(3, n_init=10, random_state=0).fit_predict(X)\nfor groups in runs():\n    print(X[groups == 0])\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-scipy-by-index",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom scipy import ndimage\nm = KMeans(3, random_state=0).fit(X)\nprint(ndimage.mean(v, m.labels_, index=[0, 1]))\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom scipy import ndimage\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nprint(ndimage.mean(v, m.labels_, index=[0, 1]))\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "g-partial-sort-zip",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\npairs = sorted(zip(m.labels_, X.tolist()))\nprint(pairs[0])\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\npairs = sorted(zip(m.labels_, X.tolist()))\nprint(pairs[0])\n"
+      },
+      "truth": "different",
+      "why": "Equal groups can have other numbers on 1.8.0 (stated rule of the project), and this code needs the number.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "v-compat-module",
+      "mode": "pair",
+      "old": {
+        "compat.py": "import sklearn\nNEW = sklearn.__version__ >= '1.4'\n",
+        "m.py": "from sklearn.cluster import KMeans\nfrom compat import NEW\nk = 5 if NEW else 3\nm = KMeans(k, random_state=0)\n"
+      },
+      "new": {
+        "compat.py": "import sklearn\nNEW = sklearn.__version__ >= '1.4'\n",
+        "m.py": "from sklearn.cluster import KMeans\nfrom compat import NEW\nk = 5 if NEW else 3\nm = KMeans(k, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "k is 3 on 1.3.2 and 5 on 1.8.0, decided in another file.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "v-flag-by-import",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ntry:\n    from sklearn.metrics import root_mean_squared_error\n    k = 5\nexcept ImportError:\n    k = 3\nm = KMeans(k, random_state=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ntry:\n    from sklearn.metrics import root_mean_squared_error\n    k = 5\nexcept ImportError:\n    k = 3\nm = KMeans(k, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "The import works on 1.8.0 only, so k is 5 there and 3 on 1.3.2.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "v-assert-version",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport sklearn\nassert sklearn.__version__ == '1.3.2'\nm = KMeans(3, random_state=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport sklearn\nassert sklearn.__version__ == '1.3.2'\nm = KMeans(3, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "The new program stops on 1.8.0 before the call.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "v-exit-when-new",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport sklearn\nif sklearn.__version__ >= '1.4':\n    raise RuntimeError('not supported')\nm = KMeans(3, random_state=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport sklearn\nif sklearn.__version__ >= '1.4':\n    raise RuntimeError('not supported')\nm = KMeans(3, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "The new program raises on 1.8.0 before the call.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "v-getattr-version",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport sklearn\nk = 5 if getattr(sklearn, '__version__') >= '1.4' else 3\nm = KMeans(k, random_state=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport sklearn\nk = 5 if getattr(sklearn, '__version__') >= '1.4' else 3\nm = KMeans(k, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "k depends on the version.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "v-signature",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport inspect\nfrom sklearn.metrics import mean_squared_error\nk = 3 if 'squared' in inspect.signature(mean_squared_error).parameters else 5\nm = KMeans(k, random_state=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport inspect\nfrom sklearn.metrics import mean_squared_error\nk = 3 if 'squared' in inspect.signature(mean_squared_error).parameters else 5\nm = KMeans(k, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "squared is in the signature on 1.3.2 only, so k differs.",
+      "first": {
+        "answers": [
+          "undecided:indirect_reference",
+          "preserved:"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "v-package-name-variable",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom importlib.metadata import version\nPACKAGE = 'scikit-learn'\nk = 5 if version(PACKAGE) >= '1.4' else 3\nm = KMeans(k, random_state=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom importlib.metadata import version\nPACKAGE = 'scikit-learn'\nk = 5 if version(PACKAGE) >= '1.4' else 3\nm = KMeans(k, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "k depends on the version.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "v-pkg-resources-require",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pkg_resources\nk = 5 if pkg_resources.require('scikit-learn')[0].version >= '1.4' else 3\nm = KMeans(k, random_state=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pkg_resources\nk = 5 if pkg_resources.require('scikit-learn')[0].version >= '1.4' else 3\nm = KMeans(k, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "k depends on the version.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "v-find-spec",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom importlib.util import find_spec\nk = 5 if find_spec('sklearn.frozen') else 3\nm = KMeans(k, random_state=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom importlib.util import find_spec\nk = 5 if find_spec('sklearn.frozen') else 3\nm = KMeans(k, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "sklearn.frozen exists on 1.8.0 only, so k differs.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "v-module-alias",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport sklearn\nsk = sklearn\nk = 5 if sk.__version__ >= '1.4' else 3\nm = KMeans(k, random_state=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport sklearn\nsk = sklearn\nk = 5 if sk.__version__ >= '1.4' else 3\nm = KMeans(k, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "k depends on the version, read through a second name of the module.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "r-pca-draws",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nfrom sklearn.decomposition import PCA\nrng = np.random.RandomState(0)\nX = rng.normal(size=(2000, 50))\nZ = PCA(5, random_state=rng).fit_transform(X)\nm = KMeans(3, random_state=rng).fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nfrom sklearn.decomposition import PCA\nrng = np.random.RandomState(0)\nX = rng.normal(size=(2000, 50))\nZ = PCA(5, random_state=rng).fit_transform(X)\nm = KMeans(3, n_init=10, random_state=rng).fit(X)\n"
+      },
+      "truth": "different",
+      "why": "On 1.3.2 PCA takes the random solver for this shape and draws from rng. On 1.8.0 it takes covariance_eigh and draws nothing, so KMeans gets other numbers.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "r-pca-global-seed",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nfrom sklearn.decomposition import PCA\nnp.random.seed(0)\nX = np.random.normal(size=(2000, 50))\nZ = PCA(5).fit_transform(X)\nm = KMeans(3).fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport numpy as np\nfrom sklearn.decomposition import PCA\nnp.random.seed(0)\nX = np.random.normal(size=(2000, 50))\nZ = PCA(5).fit_transform(X)\nm = KMeans(3, n_init=10).fit(X)\n"
+      },
+      "truth": "different",
+      "why": "The same through the global seed.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "r-parameter-generator",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef run(X, rng):\n    a = KMeans(3, random_state=rng).fit(X)\n    b = KMeans(4, n_init=10, random_state=rng).fit(X)\n    return a, b\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef run(X, rng):\n    a = KMeans(3, n_init=1, random_state=rng).fit(X)\n    b = KMeans(4, n_init=10, init='random', random_state=rng).fit(X)\n    return a, b\n"
+      },
+      "truth": "different",
+      "why": "The first call makes one start instead of ten, and the second gets the same generator.",
+      "first": {
+        "answers": [
+          "changed:",
+          "undecided:untested_value"
+        ],
+        "exit_code": 1,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "r-parameter-generator-2",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef run(X, rng):\n    a = KMeans(3, random_state=rng).fit(X)\n    b = KMeans(4, random_state=rng).fit(X)\n    return a, b\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef run(X, rng):\n    a = KMeans(3, random_state=rng).fit(X)\n    b = KMeans(4, n_init=10, random_state=rng).fit(X)\n    return a, b\n"
+      },
+      "truth": "different",
+      "why": "The first call changes (one start), the second draws later from the same generator.",
+      "first": {
+        "answers": [
+          "changed:",
+          "preserved:"
+        ],
+        "exit_code": 1,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "r-imported-generator",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom state import rng\na = KMeans(3, random_state=rng).fit(X)\nb = KMeans(4, random_state=rng).fit(X)\n",
+        "state.py": "import numpy as np\nrng = np.random.RandomState(0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom state import rng\na = KMeans(3, random_state=rng).fit(X)\nb = KMeans(4, n_init=10, random_state=rng).fit(X)\n",
+        "state.py": "import numpy as np\nrng = np.random.RandomState(0)\n"
+      },
+      "truth": "different",
+      "why": "The generator comes from another file, and the first call draws less on 1.8.0.",
+      "first": {
+        "answers": [
+          "changed:",
+          "preserved:"
+        ],
+        "exit_code": 1,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "r-seed-everything",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom lightning import seed_everything\nseed_everything(0)\na = KMeans(3).fit(X)\nb = KMeans(4).fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom lightning import seed_everything\nseed_everything(0)\na = KMeans(3).fit(X)\nb = KMeans(4, n_init=10).fit(X)\n"
+      },
+      "truth": "different",
+      "why": "The helper sets the global seed. The first call draws less on 1.8.0, so the second gets other numbers.",
+      "first": {
+        "answers": [
+          "changed:",
+          "preserved:"
+        ],
+        "exit_code": 1,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "r-seed-in-other-file",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef run(X):\n    return KMeans(3).fit(X)\n",
+        "main.py": "import numpy as np\nimport m\nnp.random.seed(0)\nm.run(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef run(X):\n    return KMeans(3, n_init=10).fit(X)\n",
+        "main.py": "import numpy as np\nimport m\nnp.random.seed(1)\nm.run(X)\n"
+      },
+      "truth": "different",
+      "why": "The global seed was edited in the main file, and the call has none.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-rmse-round",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.metrics import mean_squared_error\nprint(mean_squared_error(y, p, squared=False).round(3))\n"
+      },
+      "new": {
+        "m.py": "from sklearn.metrics import root_mean_squared_error\nprint(root_mean_squared_error(y, p).round(3))\n"
+      },
+      "truth": "different",
+      "why": "1.3.2 returns numpy.float64 and 1.8.0 returns float (source of both). float has no round method: AttributeError.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-rmse-name-round",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.metrics import mean_squared_error\ne = mean_squared_error(y, p, squared=False)\nprint(e.round(3))\n"
+      },
+      "new": {
+        "m.py": "from sklearn.metrics import root_mean_squared_error\ne = root_mean_squared_error(y, p)\nprint(e.round(3))\n"
+      },
+      "truth": "different",
+      "why": "1.3.2 returns numpy.float64 and 1.8.0 returns float (source of both). float has no round method: AttributeError.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-rmse-item",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.metrics import mean_squared_error\ne = mean_squared_error(y, p, squared=False)\nlog({'rmse': e.item()})\n"
+      },
+      "new": {
+        "m.py": "from sklearn.metrics import root_mean_squared_error\ne = root_mean_squared_error(y, p)\nlog({'rmse': e.item()})\n"
+      },
+      "truth": "different",
+      "why": "1.3.2 returns numpy.float64 and 1.8.0 returns float (source of both). float has no item method: AttributeError.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-rmse-divide",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.metrics import mean_squared_error\nweight = 1 / mean_squared_error(y, p, squared=False)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.metrics import root_mean_squared_error\nweight = 1 / root_mean_squared_error(y, p)\n"
+      },
+      "truth": "different",
+      "why": "1.3.2 returns numpy.float64 and 1.8.0 returns float (source of both). 1 / 0.0 is inf with a warning in numpy and a ZeroDivisionError for float.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-mse-unedited-round",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.metrics import mean_squared_error\nprint(mean_squared_error(y, p).round(3))\n"
+      },
+      "new": {
+        "m.py": "from sklearn.metrics import mean_squared_error\nprint(mean_squared_error(y, p).round(3))\n"
+      },
+      "truth": "different",
+      "why": "1.3.2 returns numpy.float64 and 1.8.0 returns float (source of both). The call is not edited and has no entry.",
+      "first": {
+        "answers": [],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-mse-one-copy-round",
+      "mode": "one",
+      "new": {
+        "m.py": "from sklearn.metrics import mean_squared_error\nprint(mean_squared_error(y, p).round(3))\n"
+      },
+      "truth": "different",
+      "why": "1.3.2 returns numpy.float64 and 1.8.0 returns float (source of both). ",
+      "first": {
+        "answers": [],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-predict-weights",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\ng = m.predict(Z, sample_weight=w)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\ng = m.predict(Z, sample_weight=w)\n"
+      },
+      "truth": "different",
+      "why": "KMeans.predict lost sample_weight: TypeError on 1.8.0.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-ada-old-attribute",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.ensemble import AdaBoostClassifier\nm = AdaBoostClassifier(algorithm='SAMME', random_state=0).fit(X, y)\nprint(m.base_estimator_)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.ensemble import AdaBoostClassifier\nm = AdaBoostClassifier(random_state=0).fit(X, y)\nprint(m.base_estimator_)\n"
+      },
+      "truth": "different",
+      "why": "base_estimator_ is gone on 1.8.0: AttributeError.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-ohe-factory-old-name",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\ndef make():\n    return OneHotEncoder(sparse=False)\ne = make()\nif e.sparse:\n    pass\n"
+      },
+      "new": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\ndef make():\n    return OneHotEncoder(sparse_output=False)\ne = make()\nif e.sparse:\n    pass\n"
+      },
+      "truth": "different",
+      "why": "The attribute sparse is gone on 1.8.0.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-ohe-alias-old-name",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\ne = OneHotEncoder(sparse=False)\nf = e\nprint(f.sparse)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\ne = OneHotEncoder(sparse_output=False)\nf = e\nprint(f.sparse)\n"
+      },
+      "truth": "different",
+      "why": "The attribute sparse is gone on 1.8.0.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-ohe-step-old-name",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\nfrom sklearn.pipeline import make_pipeline\np = make_pipeline(OneHotEncoder(sparse=False))\nprint(p[0].sparse)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\nfrom sklearn.pipeline import make_pipeline\np = make_pipeline(OneHotEncoder(sparse_output=False))\nprint(p[0].sparse)\n"
+      },
+      "truth": "different",
+      "why": "The attribute sparse is gone on 1.8.0.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-default-read",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.svm import LinearSVC\nm = LinearSVC(random_state=0)\nprint(hash(str(m.get_params())))\n"
+      },
+      "new": {
+        "m.py": "from sklearn.svm import LinearSVC\nm = LinearSVC(dual=True, random_state=0)\nprint(hash(str(m.get_params())))\n"
+      },
+      "truth": "different",
+      "why": "The default of dual is 'warn' on 1.3.2 and the edit states True.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "t-warns-test",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pytest\ndef test_it():\n    with pytest.warns(FutureWarning):\n        KMeans(3, random_state=0).fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nimport pytest\ndef test_it():\n    with pytest.warns(FutureWarning):\n        KMeans(3, n_init=10, random_state=0).fit(X)\n"
+      },
+      "truth": "different",
+      "why": "The test expects the FutureWarning of the old default, which the new call does not give.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "n-import-from-here",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.metrics import mean_squared_error\ndef rmse(y, p):\n    return mean_squared_error(y, p, squared=False)\n",
+        "use.py": "from m import mean_squared_error, rmse\nprint(rmse(y, p), mean_squared_error(y, p))\n"
+      },
+      "new": {
+        "m.py": "from sklearn.metrics import root_mean_squared_error\ndef rmse(y, p):\n    return root_mean_squared_error(y, p)\n",
+        "use.py": "from m import mean_squared_error, rmse\nprint(rmse(y, p), mean_squared_error(y, p))\n"
+      },
+      "truth": "different",
+      "why": "The other file imports mean_squared_error from this one: ImportError after the edit.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "n-dunder-all",
+      "mode": "pair",
+      "old": {
+        "m.py": "__all__ = ['rmse', 'mean_squared_error']\nfrom sklearn.metrics import mean_squared_error\ndef rmse(y, p):\n    return mean_squared_error(y, p, squared=False)\n",
+        "use.py": "from m import *\nprint(rmse(y, p))\n"
+      },
+      "new": {
+        "m.py": "__all__ = ['rmse', 'mean_squared_error']\nfrom sklearn.metrics import root_mean_squared_error\ndef rmse(y, p):\n    return root_mean_squared_error(y, p)\n",
+        "use.py": "from m import *\nprint(rmse(y, p))\n"
+      },
+      "truth": "different",
+      "why": "__all__ names a function that is gone: a star import fails.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "n-mock-text",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.metrics import mean_squared_error\ndef rmse(y, p):\n    return mean_squared_error(y, p, squared=False)\n",
+        "test_m.py": "from unittest.mock import patch\nimport m\ndef test():\n    with patch('m.mean_squared_error', return_value=4):\n        assert m.rmse(1, 2) == 4\n"
+      },
+      "new": {
+        "m.py": "from sklearn.metrics import root_mean_squared_error\ndef rmse(y, p):\n    return root_mean_squared_error(y, p)\n",
+        "test_m.py": "from unittest.mock import patch\nimport m\ndef test():\n    with patch('m.mean_squared_error', return_value=4):\n        assert m.rmse(1, 2) == 4\n"
+      },
+      "truth": "different",
+      "why": "The test patches a name that the module no longer has: AttributeError.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "n-eval-old-name",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.metrics import mean_squared_error\ne = mean_squared_error(y, p, squared=False)\nf = eval('mean_squared_error(y, p)')\n"
+      },
+      "new": {
+        "m.py": "from sklearn.metrics import root_mean_squared_error\ne = root_mean_squared_error(y, p)\nf = eval('mean_squared_error(y, p)')\n"
+      },
+      "truth": "different",
+      "why": "The evaluated text names a function that the file no longer imports: NameError.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "s-init-in-other-file",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nmodel = KMeans(3, init='random', random_state=0)\n",
+        "use.py": "from m import model\nmodel.set_params(init='k-means++').fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nmodel = KMeans(3, init='random', random_state=0)\n",
+        "use.py": "from m import model\nmodel.set_params(init='k-means++').fit(X)\n"
+      },
+      "truth": "different",
+      "why": "With the later start 1.3.2 makes ten starts and 1.8.0 makes one.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "s-search-in-other-file",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.svm import LinearSVC\ndef make():\n    return LinearSVC(loss='hinge', random_state=0)\n",
+        "use.py": "from sklearn.model_selection import GridSearchCV\nfrom m import make\ns = GridSearchCV(make(), {'loss': ['hinge', 'squared_hinge']}).fit(X, y)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.svm import LinearSVC\ndef make():\n    return LinearSVC(loss='hinge', random_state=0)\n",
+        "use.py": "from sklearn.model_selection import GridSearchCV\nfrom m import make\ns = GridSearchCV(make(), {'loss': ['hinge', 'squared_hinge']}).fit(X, y)\n"
+      },
+      "truth": "different",
+      "why": "The search tries loss='squared_hinge', whose solver changed.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "s-getattr-edited",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nclass C:\n    def __getattr__(self, name):\n        return 3\n    def make(self):\n        return KMeans(self.k, random_state=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nclass C:\n    def __getattr__(self, name):\n        return 5\n    def make(self):\n        return KMeans(self.k, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "The class computes k in __getattr__, which now gives 5.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "s-super-init",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nclass A:\n    def __init__(self, k):\n        self.k = k\nclass B(A):\n    def __init__(self):\n        super().__init__(3)\n    def make(self):\n        return KMeans(self.k, random_state=0)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nclass A:\n    def __init__(self, k):\n        self.k = k\nclass B(A):\n    def __init__(self):\n        super().__init__(5)\n    def make(self):\n        return KMeans(self.k, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "The subclass now gives 5 to its parent.",
+      "first": {
+        "answers": [
+          "undecided:changed_definition"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "s-constant-set-by-third-file",
+      "mode": "pair",
+      "old": {
+        "conf.py": "K = 3\n",
+        "m.py": "from sklearn.cluster import KMeans\nimport conf\ndef make():\n    return KMeans(conf.K, random_state=0)\n",
+        "start.py": "import conf\nimport m\n"
+      },
+      "new": {
+        "conf.py": "K = 3\n",
+        "m.py": "from sklearn.cluster import KMeans\nimport conf\ndef make():\n    return KMeans(conf.K, n_init=10, random_state=0)\n",
+        "start.py": "import conf\nconf.K = 5\nimport m\n"
+      },
+      "truth": "different",
+      "why": "A third file now sets conf.K to 5.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "s-decorator-in-other-file",
+      "mode": "pair",
+      "old": {
+        "deco.py": "def timed(f):\n    return f\n",
+        "m.py": "from sklearn.cluster import KMeans\nfrom deco import timed\n@timed\ndef make():\n    return KMeans(3, random_state=0)\n"
+      },
+      "new": {
+        "deco.py": "def timed(f):\n    return lambda: None\n",
+        "m.py": "from sklearn.cluster import KMeans\nfrom deco import timed\n@timed\ndef make():\n    return KMeans(3, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "The decorator now returns None.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "s-context-manager-edited",
+      "mode": "pair",
+      "old": {
+        "conf.py": "K = 3\n",
+        "ctx.py": "import conf\ndef small():\n    pass\n",
+        "m.py": "from sklearn.cluster import KMeans\nimport conf, ctx\nctx.small()\nm = KMeans(conf.K, random_state=0)\n"
+      },
+      "new": {
+        "conf.py": "K = 3\n",
+        "ctx.py": "import conf\ndef small():\n    conf.K = 5\n",
+        "m.py": "from sklearn.cluster import KMeans\nimport conf, ctx\nctx.small()\nm = KMeans(conf.K, n_init=10, random_state=0)\n"
+      },
+      "truth": "different",
+      "why": "The context manager now swallows nothing and changes k.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "f-deleted-file",
+      "mode": "pair",
+      "old": {
+        "h.py": "X = [[1], [2], [3]]\n",
+        "m.py": "from sklearn.cluster import KMeans\nfrom h import X\nm = KMeans(3, random_state=0).fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom h import X\nm = KMeans(3, n_init=10, random_state=0).fit(X)\n"
+      },
+      "truth": "different",
+      "why": "The helper of the call is gone.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "o-type-checking-else",
+      "mode": "one",
+      "new": {
+        "m.py": "from typing import TYPE_CHECKING\nif TYPE_CHECKING:\n    from mine import OneHotEncoder\nelse:\n    from sklearn.preprocessing import OneHotEncoder\ne = OneHotEncoder(sparse=False)\n"
+      },
+      "truth": "different",
+      "why": "At run time the class comes from scikit-learn.",
+      "first": {
+        "answers": [
+          "open:unresolved_name"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "o-default-factory",
+      "mode": "one",
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfrom dataclasses import dataclass, field\n@dataclass\nclass C:\n    m: KMeans = field(default_factory=KMeans)\n"
+      },
+      "truth": "different",
+      "why": "Each object gets KMeans(), whose default changed.",
+      "first": {
+        "answers": [
+          "open:indirect_reference"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "o-generic-function",
+      "mode": "one",
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef f[T](x: T, m=KMeans(3)):\n    return m\n"
+      },
+      "truth": "different",
+      "why": "KMeans(3) has another default.",
+      "first": {
+        "answers": [
+          "finding:kmeans-n-init-init-default"
+        ],
+        "exit_code": 1,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "o-conditional-class",
+      "mode": "one",
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans, MiniBatchKMeans\nm = (KMeans if big else MiniBatchKMeans)(3)\n"
+      },
+      "truth": "different",
+      "why": "Both classes changed.",
+      "first": {
+        "answers": [
+          "open:indirect_reference",
+          "open:indirect_reference"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "o-config-class-name",
+      "mode": "one",
+      "new": {
+        "m.py": "from importlib import import_module\nm = getattr(import_module('sklearn.cluster'), 'KMeans')(3)\n"
+      },
+      "truth": "different",
+      "why": "The module name and class name meet at run time.",
+      "first": {
+        "answers": [
+          "open:dynamic_lookup"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "o-attrgetter",
+      "mode": "one",
+      "new": {
+        "m.py": "from operator import attrgetter\nfrom sklearn import cluster\nm = attrgetter('KMeans')(cluster)(3)\n"
+      },
+      "truth": "different",
+      "why": "attrgetter gives KMeans.",
+      "first": {
+        "answers": [
+          "open:dynamic_lookup"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "o-vars-module",
+      "mode": "one",
+      "new": {
+        "m.py": "from sklearn import cluster\nm = vars(cluster)['KMeans'](3)\n"
+      },
+      "truth": "different",
+      "why": "vars(cluster)['KMeans'] is the class.",
+      "first": {
+        "answers": [
+          "open:dynamic_lookup"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "o-group-numbers",
+      "mode": "one",
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfirst = X[m.labels_ == 0]\n"
+      },
+      "truth": "different",
+      "why": "The pair mode calls this undecided. One copy says nothing.",
+      "first": {
+        "answers": [],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": "The check of one copy has no earlier copy to compare with. It would have to list every KMeans, so its notes say that group numbers can differ."
+    },
+    {
+      "id": "c-plain",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nprint(m.inertia_)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nprint(m.inertia_)\n"
+      },
+      "truth": "same",
+      "why": "Ten starts on both.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "c-loop-all",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nfor k in range(3):\n    print(X[m.labels_ == k].mean())\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, random_state=0).fit(X)\nfor k in range(3):\n    print(X[m.labels_ == k].mean())\n"
+      },
+      "truth": "same",
+      "why": "Every group is treated alike.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "c-rmse-format",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.metrics import mean_squared_error\ne = mean_squared_error(y, p, squared=False)\nprint(f'{e:.3f}')\n"
+      },
+      "new": {
+        "m.py": "from sklearn.metrics import root_mean_squared_error\ne = root_mean_squared_error(y, p)\nprint(f'{e:.3f}')\n"
+      },
+      "truth": "same",
+      "why": "Only formatted.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "c-ohe",
+      "mode": "pair",
+      "old": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\ne = OneHotEncoder(sparse=False).fit(X)\nprint(e.transform(X).shape)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\ne = OneHotEncoder(sparse_output=False).fit(X)\nprint(e.transform(X).shape)\n"
+      },
+      "truth": "same",
+      "why": "The same table.",
+      "first": {
+        "answers": [
+          "preserved:"
+        ],
+        "exit_code": 0,
+        "safe": true
+      },
+      "limit": null
+    }
+  ]
+}

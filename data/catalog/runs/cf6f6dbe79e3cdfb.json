@@ -1,0 +1,73 @@
+{
+  "code_hash": "d56730125b32643f25c9f4a422cfa6a79fe1c817413cb4075d4991c085e2ceaa",
+  "comparison": {
+    "name": "msle-one-output-squared-false-unedited",
+    "note": "The target side raises TypeError and the prior side does not.",
+    "reasons": [
+      "The target side raises TypeError and the prior side does not."
+    ],
+    "verdict": "breaks",
+    "warnings_added": [],
+    "warnings_removed": []
+  },
+  "fixture": "squared-error-metric",
+  "id": "cf6f6dbe79e3cdfb",
+  "prior_environment": {
+    "joblib": "1.3.2",
+    "numpy": "1.26.4",
+    "platform": "win-amd64",
+    "python": "3.12.10",
+    "scikit_learn": "1.3.2",
+    "scipy": "1.11.4",
+    "threadpoolctl": "3.2.0"
+  },
+  "prior_inputs": {
+    "call": "mean_squared_log_error",
+    "data": "one_output",
+    "squared": false
+  },
+  "prior_result": {
+    "data": "4e76e97c0a954afe0a3a5ac249b7155153443144eb19a643d794d074b67a5abf",
+    "observations": {
+      "value": {
+        "kind": "scalar",
+        "type": "float64",
+        "value": 0.1503113918265245
+      }
+    },
+    "outcome": "value",
+    "warnings": []
+  },
+  "rule": "deterministic",
+  "run_version": 1,
+  "seeds": [],
+  "target_environment": {
+    "joblib": "1.3.2",
+    "numpy": "1.26.4",
+    "platform": "win-amd64",
+    "python": "3.12.10",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.11.4",
+    "threadpoolctl": "3.2.0"
+  },
+  "target_inputs": {
+    "call": "mean_squared_log_error",
+    "data": "one_output",
+    "squared": false
+  },
+  "target_result": {
+    "data": "4e76e97c0a954afe0a3a5ac249b7155153443144eb19a643d794d074b67a5abf",
+    "error": {
+      "bases": [],
+      "message": "got an unexpected keyword argument 'squared'",
+      "type": "TypeError"
+    },
+    "outcome": "error",
+    "warnings": []
+  },
+  "tolerance": {
+    "absolute": 1e-12,
+    "relative": 1e-09
+  },
+  "verdict": "breaks"
+}

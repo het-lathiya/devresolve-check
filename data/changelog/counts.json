@@ -1,0 +1,655 @@
+{
+  "entries": 2122,
+  "by_part": {
+    "train": {
+      "entries": 1571,
+      "groups": 1500,
+      "releases": {
+        "0.20": 262,
+        "0.21": 159,
+        "0.22": 177,
+        "0.23": 139,
+        "0.24": 157,
+        "1.0": 184,
+        "1.1": 211,
+        "1.2": 146,
+        "1.3": 136
+      },
+      "tags": {
+        "fix": 728,
+        "enhancement": 299,
+        "api": 178,
+        "feature": 169,
+        "efficiency": 84,
+        "major-feature": 48,
+        "none": 47,
+        "several": 18
+      }
+    },
+    "validation": {
+      "entries": 258,
+      "groups": 247,
+      "releases": {
+        "1.4": 165,
+        "1.5": 93
+      },
+      "tags": {
+        "fix": 92,
+        "enhancement": 40,
+        "none": 40,
+        "api": 31,
+        "feature": 25,
+        "efficiency": 20,
+        "major-feature": 6,
+        "several": 4
+      }
+    },
+    "test": {
+      "entries": 290,
+      "groups": 283,
+      "releases": {
+        "1.6": 110,
+        "1.7": 84,
+        "1.8": 96
+      },
+      "tags": {
+        "fix": 105,
+        "feature": 74,
+        "enhancement": 53,
+        "api": 30,
+        "efficiency": 21,
+        "none": 4,
+        "major-feature": 3
+      }
+    },
+    "withheld": {
+      "entries": 3
+    }
+  },
+  "by_release": {
+    "0.20.0": 207,
+    "0.20.1": 32,
+    "0.20.2": 6,
+    "0.20.3": 12,
+    "0.20.4": 5,
+    "0.21.0": 137,
+    "0.21.1": 4,
+    "0.21.2": 4,
+    "0.21.3": 14,
+    "0.22.0": 160,
+    "0.22.1": 13,
+    "0.22.2": 4,
+    "0.23.0": 121,
+    "0.23.1": 3,
+    "0.23.2": 15,
+    "0.24.0": 134,
+    "0.24.1": 2,
+    "0.24.2": 21,
+    "1.0.0": 150,
+    "1.0.1": 16,
+    "1.0.2": 18,
+    "1.1.0": 186,
+    "1.1.1": 9,
+    "1.1.2": 14,
+    "1.1.3": 2,
+    "1.2.0": 110,
+    "1.2.1": 23,
+    "1.2.2": 13,
+    "1.3.0": 113,
+    "1.3.1": 19,
+    "1.3.2": 4,
+    "1.4.0": 144,
+    "1.4.1": 23,
+    "1.5.0": 77,
+    "1.5.1": 10,
+    "1.5.2": 6,
+    "1.6.0": 104,
+    "1.6.1": 7,
+    "1.7.0": 73,
+    "1.7.1": 6,
+    "1.7.2": 5,
+    "1.8.0": 96
+  },
+  "by_module": {
+    "sklearn.metrics": 203,
+    "sklearn.linear_model": 181,
+    "sklearn.ensemble": 148,
+    "sklearn.preprocessing": 127,
+    "sklearn.utils": 120,
+    "section:changed-models": 110,
+    "sklearn.cluster": 103,
+    "sklearn.decomposition": 94,
+    "sklearn.model_selection": 73,
+    "sklearn.datasets": 71,
+    "section:array-api": 62,
+    "sklearn.neighbors": 59,
+    "sklearn.tree": 54,
+    "sklearn.compose": 49,
+    "sklearn.manifold": 43,
+    "section:many-modules": 40,
+    "sklearn.feature_selection": 40,
+    "sklearn.impute": 39,
+    "section:metadata-routing": 36,
+    "sklearn.inspection": 36,
+    "sklearn.feature_extraction": 34,
+    "section:support-for-scipy-sparse-arrays": 30,
+    "sklearn.pipeline": 29,
+    "sklearn.calibration": 28,
+    "section:miscellaneous": 25,
+    "sklearn.svm": 24,
+    "sklearn.neural_network": 23,
+    "sklearn.base": 21,
+    "sklearn.cross_decomposition": 21,
+    "section:estimator-checks": 20,
+    "section:general": 20,
+    "sklearn.covariance": 20,
+    "sklearn.gaussian_process": 17,
+    "sklearn.naive_bayes": 16,
+    "sklearn.mixture": 15,
+    "sklearn.multioutput": 14,
+    "sklearn.discriminant_analysis": 13,
+    "sklearn.dummy": 11,
+    "sklearn.kernel_approximation": 9,
+    "sklearn.semi_supervised": 9,
+    "sklearn.isotonic": 8,
+    "sklearn.multiclass": 8,
+    "section:known-major-bugs": 3,
+    "sklearn.random_projection": 3,
+    "section:changed-displays": 2,
+    "sklearn.exceptions": 2,
+    "section:dataframe-support": 1,
+    "section:experimental-under-development": 1,
+    "section:private-loss-function-module": 1,
+    "section:security": 1,
+    "sklearn": 1,
+    "sklearn.externals": 1,
+    "sklearn.frozen": 1,
+    "sklearn.kernel_ridge": 1,
+    "sklearn.utils.sparsefuncs": 1
+  },
+  "by_tag": {
+    "fix": 926,
+    "enhancement": 392,
+    "feature": 269,
+    "api": 239,
+    "efficiency": 126,
+    "none": 91,
+    "major-feature": 57,
+    "several": 22
+  },
+  "duplicates": {
+    "groups": 2030,
+    "groups_with_copies": 71,
+    "entries_in_them": 163,
+    "largest": 6,
+    "groups_over_parts": 3
+  },
+  "not_an_entry": {
+    "by_reason": {
+      "note box": 1,
+      "running text": 107
+    },
+    "places": {
+      "doc/whats_new/v0.20.rst": [
+        {
+          "reason": "running text",
+          "line": 23
+        },
+        {
+          "reason": "running text",
+          "line": 28
+        },
+        {
+          "reason": "running text",
+          "line": 74
+        },
+        {
+          "reason": "running text",
+          "line": 187
+        },
+        {
+          "reason": "running text",
+          "line": 193
+        },
+        {
+          "reason": "running text",
+          "line": 253
+        },
+        {
+          "reason": "running text",
+          "line": 261
+        },
+        {
+          "reason": "running text",
+          "line": 488
+        },
+        {
+          "reason": "running text",
+          "line": 492
+        },
+        {
+          "reason": "running text",
+          "line": 497
+        },
+        {
+          "reason": "running text",
+          "line": 505
+        },
+        {
+          "reason": "running text",
+          "line": 511
+        },
+        {
+          "reason": "running text",
+          "line": 516
+        },
+        {
+          "reason": "running text",
+          "line": 523
+        },
+        {
+          "reason": "running text",
+          "line": 528
+        },
+        {
+          "reason": "running text",
+          "line": 534
+        },
+        {
+          "reason": "running text",
+          "line": 561
+        },
+        {
+          "reason": "running text",
+          "line": 563
+        },
+        {
+          "reason": "running text",
+          "line": 584
+        },
+        {
+          "reason": "running text",
+          "line": 1632
+        }
+      ],
+      "doc/whats_new/v0.21.rst": [
+        {
+          "reason": "running text",
+          "line": 21
+        },
+        {
+          "reason": "running text",
+          "line": 170
+        },
+        {
+          "reason": "running text",
+          "line": 215
+        },
+        {
+          "reason": "running text",
+          "line": 245
+        },
+        {
+          "reason": "running text",
+          "line": 247
+        },
+        {
+          "reason": "running text",
+          "line": 263
+        },
+        {
+          "reason": "running text",
+          "line": 603
+        },
+        {
+          "reason": "running text",
+          "line": 1063
+        }
+      ],
+      "doc/whats_new/v0.22.rst": [
+        {
+          "reason": "running text",
+          "line": 23
+        },
+        {
+          "reason": "running text",
+          "line": 70
+        },
+        {
+          "reason": "running text",
+          "line": 175
+        },
+        {
+          "reason": "running text",
+          "line": 181
+        },
+        {
+          "reason": "running text",
+          "line": 183
+        },
+        {
+          "reason": "running text",
+          "line": 190
+        },
+        {
+          "reason": "running text",
+          "line": 198
+        },
+        {
+          "reason": "note box",
+          "line": 206
+        },
+        {
+          "reason": "running text",
+          "line": 214
+        },
+        {
+          "reason": "running text",
+          "line": 222
+        },
+        {
+          "reason": "running text",
+          "line": 228
+        },
+        {
+          "reason": "running text",
+          "line": 238
+        },
+        {
+          "reason": "running text",
+          "line": 260
+        },
+        {
+          "reason": "running text",
+          "line": 262
+        },
+        {
+          "reason": "running text",
+          "line": 1075
+        }
+      ],
+      "doc/whats_new/v0.23.rst": [
+        {
+          "reason": "running text",
+          "line": 24
+        },
+        {
+          "reason": "running text",
+          "line": 32
+        },
+        {
+          "reason": "running text",
+          "line": 34
+        },
+        {
+          "reason": "running text",
+          "line": 170
+        },
+        {
+          "reason": "running text",
+          "line": 184
+        },
+        {
+          "reason": "running text",
+          "line": 228
+        },
+        {
+          "reason": "running text",
+          "line": 230
+        }
+      ],
+      "doc/whats_new/v0.24.rst": [
+        {
+          "reason": "running text",
+          "line": 172
+        },
+        {
+          "reason": "running text",
+          "line": 208
+        },
+        {
+          "reason": "running text",
+          "line": 225
+        },
+        {
+          "reason": "running text",
+          "line": 227
+        }
+      ],
+      "doc/whats_new/v1.0.rst": [
+        {
+          "reason": "running text",
+          "line": 295
+        },
+        {
+          "reason": "running text",
+          "line": 301
+        },
+        {
+          "reason": "running text",
+          "line": 313
+        },
+        {
+          "reason": "running text",
+          "line": 333
+        },
+        {
+          "reason": "running text",
+          "line": 335
+        }
+      ],
+      "doc/whats_new/v1.1.rst": [
+        {
+          "reason": "running text",
+          "line": 23
+        },
+        {
+          "reason": "running text",
+          "line": 33
+        },
+        {
+          "reason": "running text",
+          "line": 36
+        },
+        {
+          "reason": "running text",
+          "line": 50
+        },
+        {
+          "reason": "running text",
+          "line": 225
+        },
+        {
+          "reason": "running text",
+          "line": 231
+        }
+      ],
+      "doc/whats_new/v1.2.rst": [
+        {
+          "reason": "running text",
+          "line": 127
+        },
+        {
+          "reason": "running text",
+          "line": 287
+        }
+      ],
+      "doc/whats_new/v1.3.rst": [
+        {
+          "reason": "running text",
+          "line": 67
+        },
+        {
+          "reason": "running text",
+          "line": 195
+        }
+      ],
+      "doc/whats_new/v1.4.rst": [
+        {
+          "reason": "running text",
+          "line": 23
+        },
+        {
+          "reason": "running text",
+          "line": 216
+        },
+        {
+          "reason": "running text",
+          "line": 264
+        },
+        {
+          "reason": "running text",
+          "line": 335
+        },
+        {
+          "reason": "running text",
+          "line": 338
+        },
+        {
+          "reason": "running text",
+          "line": 360
+        },
+        {
+          "reason": "running text",
+          "line": 395
+        },
+        {
+          "reason": "running text",
+          "line": 400
+        },
+        {
+          "reason": "running text",
+          "line": 402
+        },
+        {
+          "reason": "running text",
+          "line": 410
+        }
+      ],
+      "doc/whats_new/v1.5.rst": [
+        {
+          "reason": "running text",
+          "line": 201
+        },
+        {
+          "reason": "running text",
+          "line": 204
+        },
+        {
+          "reason": "running text",
+          "line": 206
+        },
+        {
+          "reason": "running text",
+          "line": 212
+        },
+        {
+          "reason": "running text",
+          "line": 222
+        },
+        {
+          "reason": "running text",
+          "line": 225
+        },
+        {
+          "reason": "running text",
+          "line": 229
+        },
+        {
+          "reason": "running text",
+          "line": 235
+        }
+      ],
+      "doc/whats_new/v1.6.rst": [
+        {
+          "reason": "running text",
+          "line": 106
+        },
+        {
+          "reason": "running text",
+          "line": 109
+        },
+        {
+          "reason": "running text",
+          "line": 212
+        },
+        {
+          "reason": "running text",
+          "line": 273
+        },
+        {
+          "reason": "running text",
+          "line": 281
+        },
+        {
+          "reason": "running text",
+          "line": 288
+        },
+        {
+          "reason": "running text",
+          "line": 291
+        },
+        {
+          "reason": "running text",
+          "line": 295
+        },
+        {
+          "reason": "running text",
+          "line": 299
+        },
+        {
+          "reason": "running text",
+          "line": 301
+        }
+      ],
+      "doc/whats_new/v1.7.rst": [
+        {
+          "reason": "running text",
+          "line": 151
+        },
+        {
+          "reason": "running text",
+          "line": 154
+        },
+        {
+          "reason": "running text",
+          "line": 189
+        }
+      ],
+      "doc/whats_new/v1.8.rst": [
+        {
+          "reason": "running text",
+          "line": 47
+        },
+        {
+          "reason": "running text",
+          "line": 50
+        },
+        {
+          "reason": "running text",
+          "line": 132
+        },
+        {
+          "reason": "running text",
+          "line": 142
+        },
+        {
+          "reason": "running text",
+          "line": 146
+        },
+        {
+          "reason": "running text",
+          "line": 150
+        },
+        {
+          "reason": "running text",
+          "line": 154
+        },
+        {
+          "reason": "running text",
+          "line": 158
+        }
+      ]
+    }
+  }
+}

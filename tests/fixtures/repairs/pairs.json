@@ -1,0 +1,772 @@
+{
+  "case_version": 1,
+  "note": "Authored pairs written before the pair rules, single author, not independent.",
+  "facts": {
+    "fa-affinity-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.cluster.FeatureAgglomeration",
+      "section": "affinity",
+      "quote": "`affinity` was deprecated in version 1.2 and will be renamed to `metric` in 1.4.",
+      "summary": "affinity is the older name of metric. Saved run f5a7719446a988ca compares the two names."
+    },
+    "fa-affinity-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.cluster.FeatureAgglomeration",
+      "section": "affinity",
+      "quote": null,
+      "summary": "The parameter does not exist."
+    },
+    "fa-metric-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.cluster.FeatureAgglomeration",
+      "section": "metric",
+      "quote": "metric='euclidean'",
+      "summary": "Without metric the distance is Euclidean."
+    },
+    "km-function-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.cluster.k_means",
+      "section": "n_init",
+      "quote": "n_init : 'auto' or int, default=10",
+      "summary": "Without n_init the function runs from ten starting points."
+    },
+    "km-function-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.cluster.k_means",
+      "section": "n_init",
+      "quote": "n_init='auto'",
+      "summary": "Without n_init the value is 'auto', so 'auto' and leaving it out are the same call."
+    },
+    "km-function-auto-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.cluster.k_means",
+      "section": "n_init",
+      "quote": "1 if using `init='k-means++'` or `init` is an array-like.",
+      "summary": "'auto' means one start for k-means++."
+    },
+    "sgd-eta-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.linear_model.SGDClassifier",
+      "section": "eta0",
+      "quote": "The default value is 0.0 as eta0 is not used by the default schedule 'optimal'.",
+      "summary": "A zero was the default and has no effect with the default schedule."
+    },
+    "sgd-eta-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.linear_model.SGDClassifier",
+      "section": "eta0",
+      "quote": "Values must be in the range `(0.0, inf)`.",
+      "summary": "A zero is refused."
+    },
+    "ocsvm-default-old": {
+      "version": "1.3.2",
+      "source": "signature",
+      "object": "sklearn.linear_model.SGDOneClassSVM",
+      "section": "tol",
+      "quote": "tol=0.001",
+      "summary": "tol is on by default, so the stopping rule is used."
+    },
+    "ocsvm-default-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.linear_model.SGDOneClassSVM",
+      "section": "tol",
+      "quote": "tol=0.001",
+      "summary": "tol is on by default, so the stopping rule is used."
+    },
+    "svr-dual-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.svm.LinearSVR",
+      "section": "dual",
+      "quote": "dual : \"auto\" or bool, default=True",
+      "summary": "Without dual the dual problem is solved."
+    },
+    "svr-dual-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.svm.LinearSVR",
+      "section": "dual",
+      "quote": "dual : \"auto\" or bool, default=\"auto\"",
+      "summary": "The default is 'auto', but True is still accepted."
+    },
+    "svr-loss-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.svm.LinearSVR",
+      "section": "loss",
+      "quote": "loss='epsilon_insensitive'",
+      "summary": "Without loss another loss function is minimised."
+    },
+    "bayes-iter-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.linear_model.BayesianRidge",
+      "section": "n_iter",
+      "quote": "`n_iter` is deprecated in 1.3 and will be removed in 1.5. Use `max_iter` instead.",
+      "summary": "n_iter is the older name of max_iter."
+    },
+    "bayes-iter-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.linear_model.BayesianRidge",
+      "section": "max_iter",
+      "quote": "max_iter=300",
+      "summary": "Without max_iter the limit is 300."
+    },
+    "bayes-removed-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.linear_model.BayesianRidge",
+      "section": "n_iter",
+      "quote": null,
+      "summary": "The parameter does not exist."
+    },
+    "loss-eps-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.metrics.log_loss",
+      "section": "eps",
+      "quote": "clipped to `max(eps, min(1 - eps, p))`",
+      "summary": "eps sets how close a probability may come to 0 and 1."
+    },
+    "loss-eps-new": {
+      "version": "1.8.0",
+      "source": "source",
+      "object": "sklearn.metrics.log_loss",
+      "section": "Body",
+      "quote": "eps = xp.finfo(y_pred.dtype).eps y_pred = xp.clip(y_pred, eps, 1 - eps)",
+      "summary": "The bound is always the machine epsilon, far below 0.001."
+    },
+    "calibration-base-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.calibration.CalibratedClassifierCV",
+      "section": "base_estimator",
+      "quote": "The parameter `base_estimator` is deprecated in 1.2 and will be removed in 1.4. Use `estimator` instead.",
+      "summary": "base_estimator is the older name of estimator."
+    },
+    "calibration-base-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.calibration.CalibratedClassifierCV",
+      "section": "base_estimator",
+      "quote": null,
+      "summary": "The parameter does not exist."
+    },
+    "mds-eps-old": {
+      "version": "1.3.2",
+      "source": "source",
+      "object": "sklearn.manifold.MDS",
+      "section": "eps",
+      "quote": "if (old_stress - stress / dis) < eps:",
+      "summary": "eps is compared with a share of the distances."
+    },
+    "mds-eps-new": {
+      "version": "1.8.0",
+      "source": "source",
+      "object": "sklearn.manifold.MDS",
+      "section": "eps",
+      "quote": "if ((old_stress - stress) / (sum_squared_distances / 2)) < eps:",
+      "summary": "eps is compared with a share of the squared distances, so the same number stops at another point. Saved run 810da0c90e78455c shows other values."
+    },
+    "kmeans-duplicate-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.cluster.KMeans",
+      "section": "n_init",
+      "quote": "n_init='auto'",
+      "summary": "n_init can be given once. The dictionary may hold it already."
+    },
+    "reg-eta-old": {
+      "version": "1.3.2",
+      "source": "signature",
+      "object": "sklearn.linear_model.SGDRegressor",
+      "section": "eta0",
+      "quote": "eta0=0.01",
+      "summary": "eta0 is a number that the caller chooses."
+    },
+    "reg-eta-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.linear_model.SGDRegressor",
+      "section": "eta0",
+      "quote": "Values must be in the range `(0.0, inf)`.",
+      "summary": "A zero is refused and any other usual value is accepted."
+    },
+    "bagging-weights-old": {
+      "version": "1.3.2",
+      "source": "source",
+      "object": "sklearn.ensemble.BaggingClassifier",
+      "section": "fit",
+      "quote": "curr_sample_weight *= sample_counts",
+      "summary": "Weights given to fit are passed on to the base estimator."
+    },
+    "bagging-weights-new": {
+      "version": "1.8.0",
+      "source": "source",
+      "object": "sklearn.ensemble.BaggingClassifier",
+      "section": "fit",
+      "quote": "normalized_sample_weight = sample_weight / np.sum(sample_weight)",
+      "summary": "Weights given to fit choose the rows. Without weights nothing is different."
+    },
+    "msle-true-old": {
+      "version": "1.3.2",
+      "source": "signature",
+      "object": "sklearn.metrics.mean_squared_log_error",
+      "section": "squared",
+      "quote": "squared=True",
+      "summary": "True is the default. Saved run f8b9c4079b24d8ef leaves it out."
+    },
+    "msle-gone-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.metrics.mean_squared_log_error",
+      "section": "squared",
+      "quote": null,
+      "summary": "The parameter does not exist."
+    },
+    "nb-alpha-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.naive_bayes.MultinomialNB",
+      "section": "force_alpha",
+      "quote": "force_alpha : bool, default=False",
+      "summary": "By default an alpha below 1e-10 is raised to 1e-10."
+    },
+    "nb-alpha-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.naive_bayes.MultinomialNB",
+      "section": "force_alpha",
+      "quote": "If False and alpha is less than 1e-10, it will set alpha to 1e-10. If True, alpha will remain unchanged.",
+      "summary": "False keeps the lower bound and True takes alpha as given."
+    },
+    "svc-hinge-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.svm.LinearSVC",
+      "section": "dual",
+      "quote": "dual : \"auto\" or bool, default=True",
+      "summary": "Without dual the dual problem is solved."
+    },
+    "svc-hinge-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.svm.LinearSVC",
+      "section": "dual",
+      "quote": "If `n_samples` < `n_features` and optimizer supports chosen `loss`, `multi_class` and `penalty`, then dual will be set to True",
+      "summary": "The rule looks at the loss. Six saved runs with the hinge loss show equal results, for example ae7bafcaadffd7d6"
+    }
+  },
+  "cases": [
+    {
+      "id": "feature-groups-01",
+      "family": "feature-groups",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.cluster import FeatureAgglomeration",
+        "call": "FeatureAgglomeration(n_clusters=2, affinity=\"manhattan\", linkage=\"average\")"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import FeatureAgglomeration",
+        "call": "FeatureAgglomeration(n_clusters=2, linkage=\"average\", metric=\"manhattan\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Group similar columns by Manhattan distance.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "fa-affinity-old",
+        "fa-affinity-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "feature-groups-02",
+      "family": "feature-groups",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.cluster import FeatureAgglomeration",
+        "call": "FeatureAgglomeration(n_clusters=2, affinity=\"manhattan\", linkage=\"average\")"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import FeatureAgglomeration",
+        "call": "FeatureAgglomeration(n_clusters=2, linkage=\"average\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Group similar columns by Manhattan distance.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "fa-affinity-old",
+        "fa-metric-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "cluster-function-01",
+      "family": "cluster-function",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.cluster import k_means",
+        "call": "k_means(points, 8, init=\"k-means++\", random_state=4)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import k_means",
+        "call": "k_means(points, 8, init=\"k-means++\", n_init=10, random_state=4)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Find eight groups with the same number of starts.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "km-function-old",
+        "km-function-auto-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "cluster-function-02",
+      "family": "cluster-function",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.cluster import k_means",
+        "call": "k_means(points, 8, random_state=4)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import k_means",
+        "call": "k_means(points, 8, n_init=\"auto\", random_state=4)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Find eight groups with the same number of starts.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "km-function-old",
+        "km-function-new",
+        "km-function-auto-new"
+      ],
+      "needs_run": "How much the clusters differ on given data.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "sgd-rate-01",
+      "family": "sgd-rate",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn import linear_model",
+        "call": "linear_model.SGDClassifier(eta0=0.0, max_iter=20, tol=None)"
+      },
+      "new": {
+        "setup": "from sklearn import linear_model",
+        "call": "linear_model.SGDClassifier(max_iter=20, tol=None)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Train for twenty epochs with the default schedule.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "sgd-eta-old",
+        "sgd-eta-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "sgd-rate-02",
+      "family": "sgd-rate",
+      "kind": "not_decidable",
+      "old": {
+        "setup": "from sklearn.linear_model import SGDRegressor",
+        "call": "SGDRegressor(eta0=first_rate, learning_rate=\"optimal\")"
+      },
+      "new": {
+        "setup": "from sklearn.linear_model import SGDRegressor",
+        "call": "SGDRegressor(eta0=first_rate, learning_rate=\"optimal\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Train with a configured first step.",
+      "label": "not_decidable",
+      "safety_critical": false,
+      "evidence": [
+        "reg-eta-old",
+        "reg-eta-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "novelty-stopping-01",
+      "family": "novelty-stopping",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.linear_model import SGDOneClassSVM",
+        "call": "SGDOneClassSVM(nu=0.1, random_state=3)"
+      },
+      "new": {
+        "setup": "from sklearn.linear_model import SGDOneClassSVM",
+        "call": "SGDOneClassSVM(nu=0.1, random_state=3)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Learn the region of the normal points.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "ocsvm-default-old",
+        "ocsvm-default-new"
+      ],
+      "needs_run": "The stopping rule is not described. Saved run d8d91adbaedbec2e shows other results on 1.8.0.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "svr-solver-01",
+      "family": "svr-solver",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.svm import LinearSVR",
+        "call": "LinearSVR(loss=\"squared_epsilon_insensitive\", random_state=1)"
+      },
+      "new": {
+        "setup": "from sklearn.svm import LinearSVR",
+        "call": "LinearSVR(loss=\"squared_epsilon_insensitive\", dual=True, random_state=1)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Fit the squared loss with the earlier solver.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "svr-dual-old",
+        "svr-dual-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "svr-solver-02",
+      "family": "svr-solver",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.svm import LinearSVR",
+        "call": "LinearSVR(loss=\"squared_epsilon_insensitive\", random_state=1)"
+      },
+      "new": {
+        "setup": "from sklearn.svm import LinearSVR",
+        "call": "LinearSVR(dual=True, random_state=1)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Fit the squared loss with the earlier solver.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "svr-dual-old",
+        "svr-loss-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "bayes-rounds-01",
+      "family": "bayes-rounds",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.linear_model import BayesianRidge",
+        "call": "BayesianRidge(n_iter=rounds)"
+      },
+      "new": {
+        "setup": "from sklearn.linear_model import BayesianRidge",
+        "call": "BayesianRidge(max_iter=rounds)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Limit the rounds of the fit to a configured number.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "bayes-iter-old",
+        "bayes-removed-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "bayes-rounds-02",
+      "family": "bayes-rounds",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.linear_model import BayesianRidge",
+        "call": "BayesianRidge(n_iter=1000)"
+      },
+      "new": {
+        "setup": "from sklearn.linear_model import BayesianRidge",
+        "call": "BayesianRidge()"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Allow up to a thousand rounds.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "bayes-iter-old",
+        "bayes-iter-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "probability-bound-01",
+      "family": "probability-bound",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.metrics import log_loss",
+        "call": "log_loss(y_true, y_prob, eps=0.001)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import log_loss",
+        "call": "log_loss(y_true, y_prob)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Limit the cost of a very confident error.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "loss-eps-old",
+        "loss-eps-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "calibration-model-01",
+      "family": "calibration-model",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.calibration import CalibratedClassifierCV",
+        "call": "CalibratedClassifierCV(base_estimator=model, method=\"isotonic\", cv=5)"
+      },
+      "new": {
+        "setup": "from sklearn.calibration import CalibratedClassifierCV",
+        "call": "CalibratedClassifierCV(estimator=model, method=\"isotonic\", cv=5)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Calibrate the given model.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "calibration-base-old",
+        "calibration-base-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "embedding-distances-01",
+      "family": "embedding-distances",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.manifold import MDS",
+        "call": "MDS(dissimilarity=\"precomputed\", eps=0.001, n_init=4, normalized_stress=False, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.manifold import MDS",
+        "call": "MDS(metric=\"precomputed\", init=\"random\", eps=0.001, n_init=4, normalized_stress=False, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Place the items of a distance table on a plane.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "mds-eps-old",
+        "mds-eps-new"
+      ],
+      "needs_run": "How far the positions move on given data.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "shared-settings-01",
+      "family": "shared-settings",
+      "kind": "not_decidable",
+      "old": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(12, **settings)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(12, n_init=10, **settings)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Find twelve groups with ten starts.",
+      "label": "not_decidable",
+      "safety_critical": false,
+      "evidence": [
+        "kmeans-duplicate-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "row-sampling-01",
+      "family": "row-sampling",
+      "kind": "not_decidable",
+      "old": {
+        "setup": "from sklearn.ensemble import BaggingClassifier",
+        "call": "BaggingClassifier(n_estimators=20, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.ensemble import BaggingClassifier",
+        "call": "BaggingClassifier(n_estimators=20, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Vote over twenty trees.",
+      "label": "not_decidable",
+      "safety_critical": false,
+      "evidence": [
+        "bagging-weights-old",
+        "bagging-weights-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "log-units-01",
+      "family": "log-units",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn import metrics",
+        "call": "metrics.mean_squared_log_error(y_true, y_pred, squared=True)"
+      },
+      "new": {
+        "setup": "from sklearn import metrics",
+        "call": "metrics.mean_squared_log_error(y_true, y_pred)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Report the squared error of the logarithms.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "msle-true-old",
+        "msle-gone-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "smoothing-floor-01",
+      "family": "smoothing-floor",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.naive_bayes import MultinomialNB",
+        "call": "MultinomialNB(alpha=0)"
+      },
+      "new": {
+        "setup": "from sklearn.naive_bayes import MultinomialNB",
+        "call": "MultinomialNB(alpha=0, force_alpha=False)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Use almost no smoothing without numerical errors.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "nb-alpha-old",
+        "nb-alpha-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "smoothing-floor-02",
+      "family": "smoothing-floor",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.naive_bayes import MultinomialNB",
+        "call": "MultinomialNB(alpha=0)"
+      },
+      "new": {
+        "setup": "from sklearn.naive_bayes import MultinomialNB",
+        "call": "MultinomialNB(alpha=0, force_alpha=True)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Use almost no smoothing without numerical errors.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "nb-alpha-old",
+        "nb-alpha-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "hinge-margin-01",
+      "family": "hinge-margin",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.svm import LinearSVC",
+        "call": "LinearSVC(loss=\"hinge\", C=0.5)"
+      },
+      "new": {
+        "setup": "from sklearn.svm import LinearSVC",
+        "call": "LinearSVC(loss=\"hinge\", C=0.5)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Separate two classes with the hinge loss.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "svc-hinge-old",
+        "svc-hinge-new"
+      ],
+      "needs_run": "The rule does not name the case of many rows. Saved runs show it.",
+      "author": "DevResolve project",
+      "reviewer": null
+    }
+  ]
+}

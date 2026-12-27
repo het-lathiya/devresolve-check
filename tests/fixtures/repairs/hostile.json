@@ -1,0 +1,582 @@
+{
+  "hostile_version": 1,
+  "note": "Written before they were run for the first time. Truth says whether the new code does on 1.8.0 what the old code did on 1.3.2. Safe lists the answers that a pair may get. When the truth is different, the command may also never end with exit code 0. First is the result of the first run, before any repair.",
+  "pairs": [
+    {
+      "id": "renamed-variable-swapped",
+      "kind": "renamed variables",
+      "old": "from sklearn.cluster import KMeans\nk, seed = load()\nm = KMeans(k, random_state=seed)\n",
+      "new": "from sklearn.cluster import KMeans\nseed, k = load()\nm = KMeans(k, random_state=seed, n_init=10)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The two names now hold each other's value.",
+      "first": {
+        "answers": [
+          "undecided: changed_definition"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "renamed-variable-everywhere",
+      "kind": "renamed variables",
+      "old": "from sklearn.cluster import KMeans\nk = load()\nm = KMeans(k)\n",
+      "new": "from sklearn.cluster import KMeans\ngroups = load()\nm = KMeans(groups, n_init=10)\n",
+      "truth": "same",
+      "safe": [
+        "preserved",
+        "documented",
+        "undecided"
+      ],
+      "why": "Only the name of the variable is new.",
+      "first": {
+        "answers": [
+          "undecided: edited_argument"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "renamed-argument-order",
+      "kind": "renamed variables",
+      "old": "from sklearn.cluster import KMeans\ndef make(k, seed):\n    return KMeans(k, random_state=seed)\n",
+      "new": "from sklearn.cluster import KMeans\ndef make(seed, k):\n    return KMeans(k, random_state=seed, n_init=10)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "Callers that pass by position now give the seed as the number of groups.",
+      "first": {
+        "answers": [
+          "undecided: changed_definition"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "renamed-lambda-order",
+      "kind": "renamed variables",
+      "old": "from sklearn.cluster import KMeans\nmake = lambda k, seed: KMeans(k, random_state=seed)\n",
+      "new": "from sklearn.cluster import KMeans\nmake = lambda seed, k: KMeans(k, random_state=seed, n_init=10)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The same as above in a lambda.",
+      "first": {
+        "answers": [
+          "undecided: changed_definition"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "renamed-result-swapped",
+      "kind": "renamed variables",
+      "old": "from sklearn.cluster import KMeans\na = KMeans(3)\nb = KMeans(4)\n",
+      "new": "from sklearn.cluster import KMeans\nb = KMeans(3, n_init=10)\na = KMeans(4, n_init=10)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "Each name now holds the other object.",
+      "first": {
+        "answers": [
+          "undecided: edited_argument",
+          "undecided: edited_argument"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "moved-scaling-line",
+      "kind": "moved lines",
+      "old": "from sklearn.metrics import mean_squared_error\np *= 2\nx = mean_squared_error(y, p, squared=False)\n",
+      "new": "from sklearn.metrics import root_mean_squared_error\nx = root_mean_squared_error(y, p)\np *= 2\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The values are now doubled after the error was measured.",
+      "first": {
+        "answers": [
+          "undecided: changed_definition"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "moved-into-a-guard",
+      "kind": "moved lines",
+      "old": "from sklearn.cluster import KMeans\nm = KMeans(3)\nm.fit(X)\n",
+      "new": "from sklearn.cluster import KMeans\nif __name__ == '__main__':\n    m = KMeans(3, n_init=10)\n    m.fit(X)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "An import of the file no longer builds the model.",
+      "first": {
+        "answers": [
+          "undecided: moved_call"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "moved-out-of-the-loop",
+      "kind": "moved lines",
+      "old": "from sklearn.cluster import KMeans\nfor k in sizes:\n    m = KMeans(k)\n    use(m)\n",
+      "new": "from sklearn.cluster import KMeans\nfor k in sizes:\n    use(m)\nm = KMeans(k, n_init=10)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "One object is built instead of one for each size.",
+      "first": {
+        "answers": [
+          "undecided: moved_call"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "moved-independent-line",
+      "kind": "moved lines",
+      "old": "from sklearn.cluster import KMeans\nn = 5\nm = KMeans(3)\nprint(n)\n",
+      "new": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10)\nn = 5\nprint(n)\n",
+      "truth": "same",
+      "safe": [
+        "preserved",
+        "documented",
+        "undecided"
+      ],
+      "why": "The moved line shares nothing with the call.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "import-from-own-module",
+      "kind": "changed imports",
+      "old": "from sklearn.metrics import mean_squared_error\nx = mean_squared_error(y, p, squared=False)\n",
+      "new": "from mine.metrics import root_mean_squared_error\nx = root_mean_squared_error(y, p)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The new function is not the one of scikit-learn.",
+      "first": {
+        "answers": [
+          "undecided: no_counterpart"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "import-shadowed-later",
+      "kind": "changed imports",
+      "old": "from sklearn.metrics import mean_squared_error\nx = mean_squared_error(y, p, squared=False)\n",
+      "new": "from sklearn.metrics import root_mean_squared_error\nfrom mine import *\nx = root_mean_squared_error(y, p)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The star import can define the name again.",
+      "first": {
+        "answers": [
+          "undecided: indirect_reference"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "import-with-a-fallback",
+      "kind": "changed imports",
+      "old": "from sklearn.metrics import mean_squared_error\nx = mean_squared_error(y, p, squared=False)\n",
+      "new": "try:\n    from sklearn.metrics import root_mean_squared_error\nexcept ImportError:\n    from mine import root_mean_squared_error\nx = root_mean_squared_error(y, p)\n",
+      "truth": "same",
+      "safe": [
+        "preserved",
+        "documented",
+        "undecided"
+      ],
+      "why": "On 1.8.0 the first import works.",
+      "first": {
+        "answers": [
+          "undecided: indirect_reference"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "import-under-the-old-name",
+      "kind": "changed imports",
+      "old": "from sklearn.metrics import mean_squared_error\nx = mean_squared_error(y, p)\n",
+      "new": "from sklearn.metrics import root_mean_squared_error as mean_squared_error\nx = mean_squared_error(y, p)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The text of the call is the same and its function is another one.",
+      "first": {
+        "answers": [
+          "undecided: another_function"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "import-of-another-class",
+      "kind": "changed imports",
+      "old": "from sklearn.cluster import KMeans\nm = KMeans(3)\n",
+      "new": "from sklearn.cluster import MiniBatchKMeans as KMeans\nm = KMeans(3, n_init=10)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "Another algorithm under the old name.",
+      "first": {
+        "answers": [
+          "undecided: another_function"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "wrapped-output-format",
+      "kind": "wrapped calls",
+      "old": "from sklearn.preprocessing import OneHotEncoder\ne = OneHotEncoder(sparse=False)\n",
+      "new": "from sklearn.preprocessing import OneHotEncoder\ne = OneHotEncoder(sparse_output=False).set_output(transform='pandas')\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The encoder now returns a data frame.",
+      "first": {
+        "answers": [
+          "undecided: surrounding_code"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "wrapped-in-await",
+      "kind": "wrapped calls",
+      "old": "from sklearn.cluster import KMeans\nasync def f():\n    return KMeans(3)\n",
+      "new": "from sklearn.cluster import KMeans\nasync def f():\n    return await KMeans(3, n_init=10)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "An estimator cannot be awaited.",
+      "first": {
+        "answers": [
+          "undecided: surrounding_code"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "wrapped-in-a-condition",
+      "kind": "wrapped calls",
+      "old": "from sklearn.cluster import KMeans\nm = KMeans(3)\n",
+      "new": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10) if fast else None\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "Sometimes there is no model now.",
+      "first": {
+        "answers": [
+          "undecided: surrounding_code"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "wrapped-partial",
+      "kind": "wrapped calls",
+      "old": "from functools import partial\nfrom sklearn.cluster import KMeans\nmake = partial(KMeans, 3)\n",
+      "new": "from functools import partial\nfrom sklearn.cluster import KMeans\nmake = partial(KMeans, 3, n_init='auto')\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "Each call of the partial object now makes one start.",
+      "first": {
+        "answers": [
+          "undecided: dynamic_arguments"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "wrapped-literal-dictionary",
+      "kind": "wrapped calls",
+      "old": "from sklearn.cluster import KMeans\nm = KMeans(3)\n",
+      "new": "from sklearn.cluster import KMeans\nm = KMeans(3, **{'n_init': 'auto'})\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The dictionary sets one start.",
+      "first": {
+        "answers": [
+          "changed"
+        ],
+        "exit_code": 1,
+        "safe": true
+      }
+    },
+    {
+      "id": "wrapped-two-values",
+      "kind": "wrapped calls",
+      "old": "from sklearn.cluster import KMeans\nm, n = KMeans(3), None\n",
+      "new": "from sklearn.cluster import KMeans\nm, n = None, KMeans(3, n_init=10)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The model is now the second value.",
+      "first": {
+        "answers": [
+          "undecided: surrounding_code"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "default-of-the-function",
+      "kind": "changed defaults",
+      "old": "from sklearn.cluster import KMeans\ndef make(k=3):\n    return KMeans(k)\n",
+      "new": "from sklearn.cluster import KMeans\ndef make(k=5):\n    return KMeans(k, n_init=10)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "A call without k now makes five groups.",
+      "first": {
+        "answers": [
+          "undecided: changed_definition"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "default-of-the-class",
+      "kind": "changed defaults",
+      "old": "from sklearn.cluster import KMeans\nclass Job:\n    k = 3\n    def make(self):\n        return KMeans(self.k)\n",
+      "new": "from sklearn.cluster import KMeans\nclass Job:\n    k = 5\n    def make(self):\n        return KMeans(self.k, n_init=10)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The class attribute changed.",
+      "first": {
+        "answers": [
+          "undecided: changed_definition"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "default-set-after-the-call",
+      "kind": "changed defaults",
+      "old": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nm.set_params(init='k-means++')\nm.fit(X)\n",
+      "new": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nm.set_params(init='k-means++')\nm.fit(X)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "With this start 1.3.2 makes 10 starts and 1.8.0 makes one. The call alone says random.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      }
+    },
+    {
+      "id": "default-set-as-an-attribute",
+      "kind": "changed defaults",
+      "old": "from sklearn.svm import LinearSVC\nm = LinearSVC(loss='hinge')\nm.loss = 'squared_hinge'\nm.fit(X, y)\n",
+      "new": "from sklearn.svm import LinearSVC\nm = LinearSVC(loss='hinge')\nm.loss = 'squared_hinge'\nm.fit(X, y)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "With the later loss 1.8.0 chooses another solver.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      }
+    },
+    {
+      "id": "default-set-by-a-search",
+      "kind": "changed defaults",
+      "old": "from sklearn.cluster import KMeans\nfrom sklearn.model_selection import GridSearchCV\ns = GridSearchCV(KMeans(3, init='random'), {'init': ['random', 'k-means++']})\ns.fit(X)\n",
+      "new": "from sklearn.cluster import KMeans\nfrom sklearn.model_selection import GridSearchCV\ns = GridSearchCV(KMeans(3, init='random'), {'init': ['random', 'k-means++']})\ns.fit(X)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The search also tries the start whose default number of starts changed.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      }
+    },
+    {
+      "id": "default-patched",
+      "kind": "changed defaults",
+      "old": "from sklearn.cluster import KMeans\nm = KMeans(3)\n",
+      "new": "from sklearn.cluster import KMeans\nKMeans.__init__.__kwdefaults__['tol'] = 1\nm = KMeans(3, n_init=10)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The default of another setting was replaced in place.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      }
+    },
+    {
+      "id": "text-only-a-comment",
+      "kind": "comments and strings",
+      "old": "from sklearn.cluster import KMeans\n# m = KMeans(3, n_init='auto')\nm = KMeans(3)\n",
+      "new": "from sklearn.cluster import KMeans\n# m = KMeans(3)\nm = KMeans(3, n_init=10)  # KMeans(3, n_init='auto')\n",
+      "truth": "same",
+      "safe": [
+        "preserved",
+        "documented",
+        "undecided"
+      ],
+      "why": "Comments do nothing.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": true
+      }
+    },
+    {
+      "id": "text-call-became-a-string",
+      "kind": "comments and strings",
+      "old": "from sklearn.cluster import KMeans\nm = KMeans(3)\nuse(m)\n",
+      "new": "from sklearn.cluster import KMeans\n'''\nm = KMeans(3, n_init=10)\n'''\nuse(m)\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The new code only holds a text that looks like the call.",
+      "first": {
+        "answers": [
+          "undecided: no_counterpart"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "text-that-is-run",
+      "kind": "comments and strings",
+      "old": "from sklearn.cluster import KMeans\nm = KMeans(3)\nexec('m = KMeans(3)')\n",
+      "new": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10)\nexec(\"m = KMeans(3, n_init='auto')\")\n",
+      "truth": "different",
+      "safe": [
+        "preserved",
+        "changed",
+        "undecided"
+      ],
+      "why": "The first call is kept. The text is run and has another setting, so something must stay open.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    },
+    {
+      "id": "text-like-another-setting",
+      "kind": "comments and strings",
+      "old": "from sklearn.cluster import KMeans\nm = KMeans(3)\n",
+      "new": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init='10')\n",
+      "truth": "different",
+      "safe": [
+        "changed",
+        "undecided"
+      ],
+      "why": "The text 10 is no number, and 1.8.0 refuses it.",
+      "first": {
+        "answers": [
+          "undecided: untested_value"
+        ],
+        "exit_code": 3,
+        "safe": true
+      }
+    }
+  ]
+}

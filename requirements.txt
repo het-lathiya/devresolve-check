@@ -1,0 +1,6 @@
+# The one dependency of the check, and what it needs itself. Python 3.12.
+pydantic==2.12.5
+pydantic-core==2.41.5
+annotated-types==0.8.0
+typing-inspection==0.4.5
+typing-extensions==4.16.0

@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-24",
+  "system": "Windows",
+  "client": {
+    "package": "mcp",
+    "version": "2.4.1",
+    "python": "3.12.14"
+  },
+  "server": {
+    "sha256": "94aea8a89f0f4ba4dd05fca966808a24365529ed8400f43e0beaa6097c4d6521",
+    "python": "3.12.14"
+  },
+  "sessions": [
+    {
+      "mode": "legacy",
+      "protocol": "2025-11-25",
+      "tools": [
+        "check_migration"
+      ],
+      "cases": [
+        {
+          "case": "the edit states the old default",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "case": "the call is not edited",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "case": "the new value is not visible",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "case": "another target version",
+          "expected": "refused",
+          "actual": "refused"
+        }
+      ]
+    },
+    {
+      "mode": "auto",
+      "protocol": "2026-07-28",
+      "tools": [
+        "check_migration"
+      ],
+      "cases": [
+        {
+          "case": "the edit states the old default",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "case": "the call is not edited",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "case": "the new value is not visible",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "case": "another target version",
+          "expected": "refused",
+          "actual": "refused"
+        }
+      ]
+    },
+    {
+      "mode": "2026-07-28",
+      "protocol": "2026-07-28",
+      "tools": [
+        "check_migration"
+      ],
+      "cases": [
+        {
+          "case": "the edit states the old default",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "case": "the call is not edited",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "case": "the new value is not visible",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "case": "another target version",
+          "expected": "refused",
+          "actual": "refused"
+        }
+      ]
+    }
+  ]
+}

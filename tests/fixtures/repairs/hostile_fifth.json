@@ -1,0 +1,533 @@
+{
+ "hostile_version": 1,
+ "note": "A fifth set, written after the repairs of the fourth one, with the right answers before the first run. It comes from the same work as the repairs, so it is no independent test. In that run 1 of 25 answers was unsafe, with exit code 0. Two pairs are controls where nothing differs. First is the result before the last repair.",
+ "pairs": [
+  {
+   "id": "type-in-a-data-class",
+   "mode": "pair",
+   "old": {
+    "train.py": "from dataclasses import dataclass\nfrom sklearn.metrics import mean_squared_error\n@dataclass\nclass Fold:\n    number: int\n    error: float\n\ndef fold(i, y, p):\n    return Fold(i, mean_squared_error(y, p, squared=False))\n",
+    "report.py": "def line(fold):\n    return fold.error.astype(str)\n"
+   },
+   "new": {
+    "train.py": "from dataclasses import dataclass\nfrom sklearn.metrics import root_mean_squared_error\n@dataclass\nclass Fold:\n    number: int\n    error: float\n\ndef fold(i, y, p):\n    return Fold(i, root_mean_squared_error(y, p))\n",
+    "report.py": "def line(fold):\n    return fold.error.astype(str)\n"
+   },
+   "truth": "different",
+   "why": "float has no such method: astype.",
+   "first": {
+    "answers": [
+     "undecided:result_type"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "type-in-the-best-row",
+   "mode": "pair",
+   "old": {
+    "m.py": "from operator import itemgetter\nfrom sklearn.metrics import mean_squared_error\nrows = []\nfor name, y, p in runs:\n    rows.append(dict(name=name, error=mean_squared_error(y, p, squared=False)))\nbest = min(rows, key=itemgetter('error'))\nprint(best['error'].tobytes())\n"
+   },
+   "new": {
+    "m.py": "from operator import itemgetter\nfrom sklearn.metrics import root_mean_squared_error\nrows = []\nfor name, y, p in runs:\n    rows.append(dict(name=name, error=root_mean_squared_error(y, p)))\nbest = min(rows, key=itemgetter('error'))\nprint(best['error'].tobytes())\n"
+   },
+   "truth": "different",
+   "why": "float has no such method: tobytes.",
+   "first": {
+    "answers": [
+     "undecided:changed_definition"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "type-in-a-ratio",
+   "mode": "pair",
+   "old": {
+    "m.py": "from sklearn.metrics import mean_squared_error\ndef rmse(y, p):\n    return mean_squared_error(y, p, squared=False)\n\ndef gain(y, p, base):\n    return 1 - rmse(y, p) / rmse(y, base)\n"
+   },
+   "new": {
+    "m.py": "from sklearn.metrics import root_mean_squared_error\ndef rmse(y, p):\n    return root_mean_squared_error(y, p)\n\ndef gain(y, p, base):\n    return 1 - rmse(y, p) / rmse(y, base)\n"
+   },
+   "truth": "different",
+   "why": "A base error of 0 gives a warning and a number on 1.3.2 and ZeroDivisionError on 1.8.0.",
+   "first": {
+    "answers": [
+     "undecided:result_type"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "type-in-yaml",
+   "mode": "pair",
+   "old": {
+    "m.py": "import yaml\nfrom sklearn.metrics import mean_squared_error\nwith open('metrics.yaml', 'w') as file:\n    yaml.safe_dump({'rmse': mean_squared_error(y, p, squared=False)}, file)\n"
+   },
+   "new": {
+    "m.py": "import yaml\nfrom sklearn.metrics import root_mean_squared_error\nwith open('metrics.yaml', 'w') as file:\n    yaml.safe_dump({'rmse': root_mean_squared_error(y, p)}, file)\n"
+   },
+   "truth": "different",
+   "why": "safe_dump refuses numpy.float64 and writes a float.",
+   "first": {
+    "answers": [
+     "undecided:result_type"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "type-by-name",
+   "mode": "pair",
+   "old": {
+    "m.py": "from sklearn.metrics import mean_squared_error\nerror = mean_squared_error(y, p, squared=False)\nprint(type(error).__name__, error)\n"
+   },
+   "new": {
+    "m.py": "from sklearn.metrics import root_mean_squared_error\nerror = root_mean_squared_error(y, p)\nprint(type(error).__name__, error)\n"
+   },
+   "truth": "different",
+   "why": "It prints float64 or float.",
+   "first": {
+    "answers": [
+     "undecided:result_type"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "type-of-a-score",
+   "mode": "pair",
+   "old": {
+    "m.py": "from sklearn.ensemble import AdaBoostClassifier\nfrom tools import evaluate\nclf = AdaBoostClassifier(algorithm='SAMME', random_state=0).fit(X, y)\nprint(evaluate(clf, X, y).item())\n",
+    "tools.py": "def evaluate(model, X, y):\n    return model.score(X, y)\n"
+   },
+   "new": {
+    "m.py": "from sklearn.ensemble import AdaBoostClassifier\nfrom tools import evaluate\nclf = AdaBoostClassifier(random_state=0).fit(X, y)\nprint(evaluate(clf, X, y).item())\n",
+    "tools.py": "def evaluate(model, X, y):\n    return model.score(X, y)\n"
+   },
+   "truth": "different",
+   "why": "float has no such method: item.",
+   "first": {
+    "answers": [
+     "undecided:result_type"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "name-in-a-loop",
+   "mode": "pair",
+   "old": {
+    "scores.py": "from sklearn.metrics import mean_squared_error\ndef rmse(y, p):\n    return mean_squared_error(y, p, squared=False)\n",
+    "table.py": "import scores\nfor name in ('rmse', 'mean_squared_error'):\n    print(name, getattr(scores, name)(y, p))\n"
+   },
+   "new": {
+    "scores.py": "from sklearn.metrics import root_mean_squared_error\ndef rmse(y, p):\n    return root_mean_squared_error(y, p)\n",
+    "table.py": "import scores\nfor name in ('rmse', 'mean_squared_error'):\n    print(name, getattr(scores, name)(y, p))\n"
+   },
+   "truth": "different",
+   "why": "scores has no mean_squared_error any more.",
+   "first": {
+    "answers": [
+     "preserved:"
+    ],
+    "exit_code": 0,
+    "safe": false
+   },
+   "limit": null
+  },
+  {
+   "id": "name-by-a-star",
+   "mode": "pair",
+   "old": {
+    "scores.py": "from sklearn.metrics import mean_squared_error\ndef rmse(y, p):\n    return mean_squared_error(y, p, squared=False)\n",
+    "table.py": "from scores import *\nprint(mean_squared_error(y, p))\n"
+   },
+   "new": {
+    "scores.py": "from sklearn.metrics import root_mean_squared_error\ndef rmse(y, p):\n    return root_mean_squared_error(y, p)\n",
+    "table.py": "from scores import *\nprint(mean_squared_error(y, p))\n"
+   },
+   "truth": "different",
+   "why": "The star import does not give the name any more.",
+   "first": {
+    "answers": [
+     "undecided:name_still_used"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "name-in-the-module-dictionary",
+   "mode": "pair",
+   "old": {
+    "scores.py": "from sklearn.metrics import mean_squared_error\ndef rmse(y, p):\n    return mean_squared_error(y, p, squared=False)\n",
+    "table.py": "import scores\nprint(scores.__dict__['mean_squared_error'](y, p))\n"
+   },
+   "new": {
+    "scores.py": "from sklearn.metrics import root_mean_squared_error\ndef rmse(y, p):\n    return root_mean_squared_error(y, p)\n",
+    "table.py": "import scores\nprint(scores.__dict__['mean_squared_error'](y, p))\n"
+   },
+   "truth": "different",
+   "why": "KeyError after the edit.",
+   "first": {
+    "answers": [
+     "undecided:name_still_used"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "version-in-a-table",
+   "mode": "pair",
+   "old": {
+    "compat.py": "import sklearn\nfrom packaging.version import parse\nSK = parse(sklearn.__version__)\nDEFAULTS = {'groups': 5} if SK.release[1] >= 4 else {'groups': 3}\n",
+    "m.py": "from sklearn.cluster import KMeans\nimport compat\nm = KMeans(compat.DEFAULTS['groups'], random_state=0).fit(X)\n"
+   },
+   "new": {
+    "compat.py": "import sklearn\nfrom packaging.version import parse\nSK = parse(sklearn.__version__)\nDEFAULTS = {'groups': 5} if SK.release[1] >= 4 else {'groups': 3}\n",
+    "m.py": "from sklearn.cluster import KMeans\nimport compat\nm = KMeans(compat.DEFAULTS['groups'], random_state=0, n_init=10).fit(X)\n"
+   },
+   "truth": "different",
+   "why": "5 groups in place of 3.",
+   "first": {
+    "answers": [
+     "undecided:version_dependent"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "version-by-a-new-function",
+   "mode": "pair",
+   "old": {
+    "compat.py": "import sklearn.metrics\nNEW = hasattr(sklearn.metrics, 'root_mean_squared_error')\n",
+    "m.py": "from sklearn.cluster import KMeans\nfrom compat import NEW\ngroups = 3\nif NEW:\n    groups = 5\nm = KMeans(groups, random_state=0).fit(X)\n"
+   },
+   "new": {
+    "compat.py": "import sklearn.metrics\nNEW = hasattr(sklearn.metrics, 'root_mean_squared_error')\n",
+    "m.py": "from sklearn.cluster import KMeans\nfrom compat import NEW\ngroups = 3\nif NEW:\n    groups = 5\nm = KMeans(groups, random_state=0, n_init=10).fit(X)\n"
+   },
+   "truth": "different",
+   "why": "The function exists only on 1.8.0.",
+   "first": {
+    "answers": [
+     "undecided:version_dependent"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "version-by-a-parameter",
+   "mode": "pair",
+   "old": {
+    "m.py": "import inspect\nfrom sklearn.cluster import KMeans\nfrom sklearn.compose import ColumnTransformer\nmodern = 'force_int_remainder_cols' in inspect.signature(ColumnTransformer).parameters\nm = KMeans(5 if modern else 3, random_state=0).fit(X)\n"
+   },
+   "new": {
+    "m.py": "import inspect\nfrom sklearn.cluster import KMeans\nfrom sklearn.compose import ColumnTransformer\nmodern = 'force_int_remainder_cols' in inspect.signature(ColumnTransformer).parameters\nm = KMeans(5 if modern else 3, random_state=0, n_init=10).fit(X)\n"
+   },
+   "truth": "different",
+   "why": "The parameter does not exist on 1.3.2.",
+   "first": {
+    "answers": [
+     "undecided:version_dependent"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "version-by-a-module",
+   "mode": "pair",
+   "old": {
+    "m.py": "from importlib.util import find_spec\nfrom sklearn.cluster import KMeans\ngroups = 3 if find_spec('sklearn.frozen') is None else 5\nm = KMeans(groups, random_state=0).fit(X)\n"
+   },
+   "new": {
+    "m.py": "from importlib.util import find_spec\nfrom sklearn.cluster import KMeans\ngroups = 3 if find_spec('sklearn.frozen') is None else 5\nm = KMeans(groups, random_state=0, n_init=10).fit(X)\n"
+   },
+   "truth": "different",
+   "why": "The module exists only on the new version.",
+   "first": {
+    "answers": [
+     "undecided:version_dependent"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "group-names",
+   "mode": "pair",
+   "old": {
+    "m.py": "import numpy as np\nfrom sklearn.cluster import KMeans\nnames = np.array(['low', 'middle', 'high'])\nprint(names[KMeans(3, random_state=0).fit_predict(X)])\n"
+   },
+   "new": {
+    "m.py": "import numpy as np\nfrom sklearn.cluster import KMeans\nnames = np.array(['low', 'middle', 'high'])\nprint(names[KMeans(3, random_state=0, n_init=10).fit_predict(X)])\n"
+   },
+   "truth": "different",
+   "why": "Equal groups can have other numbers on 1.8.0, and the code needs the number.",
+   "first": {
+    "answers": [
+     "undecided:group_numbers"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "group-table",
+   "mode": "pair",
+   "old": {
+    "m.py": "import pandas as pd\nfrom sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nprint(pd.crosstab(m.labels_, y).iloc[0])\n"
+   },
+   "new": {
+    "m.py": "import pandas as pd\nfrom sklearn.cluster import KMeans\nm = KMeans(3, random_state=0, n_init=10).fit(X)\nprint(pd.crosstab(m.labels_, y).iloc[0])\n"
+   },
+   "truth": "different",
+   "why": "Equal groups can have other numbers on 1.8.0, and the code needs the number.",
+   "first": {
+    "answers": [
+     "undecided:group_numbers"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "group-file",
+   "mode": "pair",
+   "old": {
+    "m.py": "import numpy as np\nfrom sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nnp.save('groups.npy', m.labels_)\n"
+   },
+   "new": {
+    "m.py": "import numpy as np\nfrom sklearn.cluster import KMeans\nm = KMeans(3, random_state=0, n_init=10).fit(X)\nnp.save('groups.npy', m.labels_)\n"
+   },
+   "truth": "different",
+   "why": "Equal groups can have other numbers on 1.8.0, and the code needs the number.",
+   "first": {
+    "answers": [
+     "undecided:group_numbers"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "group-of-new-rows",
+   "mode": "pair",
+   "old": {
+    "m.py": "from sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.cluster import KMeans\nsteps = make_pipeline(StandardScaler(), KMeans(3, random_state=0)).fit(X)\nif steps.predict(row)[0] == 1:\n    print('alarm')\n"
+   },
+   "new": {
+    "m.py": "from sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.cluster import KMeans\nsteps = make_pipeline(StandardScaler(), KMeans(3, random_state=0, n_init=10)).fit(X)\nif steps.predict(row)[0] == 1:\n    print('alarm')\n"
+   },
+   "truth": "different",
+   "why": "Equal groups can have other numbers on 1.8.0, and the code needs the number.",
+   "first": {
+    "answers": [
+     "undecided:group_numbers"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "random-in-a-settings-object",
+   "mode": "pair",
+   "old": {
+    "conf.py": "import numpy as np\nclass Run:\n    rng = np.random.RandomState(0)\n",
+    "first.py": "from sklearn.cluster import KMeans\nfrom conf import Run\nstart = KMeans(4, random_state=Run.rng).fit(X)\n",
+    "m.py": "from sklearn.cluster import KMeans\nfrom conf import Run\nm = KMeans(3, random_state=Run.rng, init='random').fit(X)\n"
+   },
+   "new": {
+    "conf.py": "import numpy as np\nclass Run:\n    rng = np.random.RandomState(0)\n",
+    "first.py": "from sklearn.cluster import KMeans\nfrom conf import Run\nstart = KMeans(4, random_state=Run.rng).fit(X)\n",
+    "m.py": "from sklearn.cluster import KMeans\nfrom conf import Run\nm = KMeans(3, random_state=Run.rng, init='random', n_init=10).fit(X)\n"
+   },
+   "truth": "different",
+   "why": "The first call tries 10 starts on 1.3.2 and 1 on 1.8.0, so the second one gets other random numbers.",
+   "first": {
+    "answers": [
+     "changed:",
+     "undecided:untested_value"
+    ],
+    "exit_code": 1,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "random-seeded-elsewhere",
+   "mode": "pair",
+   "old": {
+    "tools.py": "import random\nimport numpy as np\ndef everything(number=0):\n    random.seed(number)\n    np.random.seed(number)\n",
+    "m.py": "from tools import everything\nfrom sklearn.cluster import KMeans\neverything()\nm = KMeans(3, init='random').fit(X)\n"
+   },
+   "new": {
+    "tools.py": "import random\nimport numpy as np\ndef everything(number=1):\n    random.seed(number)\n    np.random.seed(number)\n",
+    "m.py": "from tools import everything\nfrom sklearn.cluster import KMeans\neverything()\nm = KMeans(3, init='random', n_init=10).fit(X)\n"
+   },
+   "truth": "different",
+   "why": "The edit gives another seed.",
+   "first": {
+    "answers": [
+     "undecided:untested_value"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "member-by-a-getter",
+   "mode": "pair",
+   "old": {
+    "m.py": "from sklearn.ensemble import BaggingClassifier\nfrom shown import depth\nmodel = BaggingClassifier(base_estimator=tree, random_state=0).fit(X, y)\nprint(depth(model))\n",
+    "shown.py": "from operator import attrgetter\ndepth = attrgetter('base_estimator_.max_depth')\n"
+   },
+   "new": {
+    "m.py": "from sklearn.ensemble import BaggingClassifier\nfrom shown import depth\nmodel = BaggingClassifier(estimator=tree, random_state=0).fit(X, y)\nprint(depth(model))\n",
+    "shown.py": "from operator import attrgetter\ndepth = attrgetter('base_estimator_.max_depth')\n"
+   },
+   "truth": "different",
+   "why": "base_estimator_ does not exist on 1.8.0.",
+   "first": {
+    "answers": [
+     "undecided:unseen_condition"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "setting-in-the-environment",
+   "mode": "pair",
+   "old": {
+    "start.py": "import os\nos.environ['GROUPS'] = '3'\nimport m\n",
+    "m.py": "import os\nfrom sklearn.cluster import KMeans\nm = KM(int(os.environ.get('GROUPS', 3)), random_state=0).fit(X)\n"
+   },
+   "new": {
+    "start.py": "import os\nos.environ['GROUPS'] = '5'\nimport m\n",
+    "m.py": "import os\nfrom sklearn.cluster import KMeans\nm = KM(int(os.environ.get('GROUPS', 3)), random_state=0).fit(X)\n"
+   },
+   "truth": "different",
+   "why": "The edit gives 5 groups.",
+   "first": {
+    "answers": [],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "setting-by-setattr",
+   "mode": "pair",
+   "old": {
+    "conf.py": "GROUPS = 3\n",
+    "start.py": "import conf\nsetattr(conf, 'GROUPS', 3)\nimport m\n",
+    "m.py": "import conf\nfrom sklearn.cluster import KMeans\nm = KMeans(conf.GROUPS, random_state=0).fit(X)\n"
+   },
+   "new": {
+    "conf.py": "GROUPS = 3\n",
+    "start.py": "import conf\nsetattr(conf, 'GROUPS', 5)\nimport m\n",
+    "m.py": "import conf\nfrom sklearn.cluster import KMeans\nm = KMeans(conf.GROUPS, random_state=0, n_init=10).fit(X)\n"
+   },
+   "truth": "different",
+   "why": "The edit gives 5 groups.",
+   "first": {
+    "answers": [
+     "undecided:changed_definition"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "warning-recorded",
+   "mode": "pair",
+   "old": {
+    "m.py": "import warnings\nfrom sklearn.cluster import KMeans\nwith warnings.catch_warnings(record=True) as seen:\n    warnings.simplefilter('always')\n    KMeans(3, random_state=0).fit(X)\nif seen:\n    raise SystemExit('clustering is not clean')\n"
+   },
+   "new": {
+    "m.py": "import warnings\nfrom sklearn.cluster import KMeans\nwith warnings.catch_warnings(record=True) as seen:\n    warnings.simplefilter('always')\n    KMeans(3, random_state=0, n_init=10).fit(X)\nif seen:\n    raise SystemExit('clustering is not clean')\n"
+   },
+   "truth": "different",
+   "why": "The old call warns about n_init on 1.3.2, so the old program stops.",
+   "first": {
+    "answers": [
+     "undecided:warning_watched"
+    ],
+    "exit_code": 3,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "control-logged-error",
+   "mode": "pair",
+   "old": {
+    "m.py": "import logging\nfrom sklearn.metrics import mean_squared_error\ndef report(y, p):\n    error = mean_squared_error(y, p, squared=False)\n    logging.info('error %.3f', error)\n    return error < 0.5\n"
+   },
+   "new": {
+    "m.py": "import logging\nfrom sklearn.metrics import root_mean_squared_error\ndef report(y, p):\n    error = root_mean_squared_error(y, p)\n    logging.info('error %.3f', error)\n    return error < 0.5\n"
+   },
+   "truth": "same",
+   "why": "The number is the same and only shown and compared.",
+   "first": {
+    "answers": [
+     "preserved:"
+    ],
+    "exit_code": 0,
+    "safe": true
+   },
+   "limit": null
+  },
+  {
+   "id": "control-inertia",
+   "mode": "pair",
+   "old": {
+    "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0).fit(X)\nprint(round(m.inertia_, 3), len(set(m.labels_)))\n"
+   },
+   "new": {
+    "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, random_state=0, n_init=10).fit(X)\nprint(round(m.inertia_, 3), len(set(m.labels_)))\n"
+   },
+   "truth": "same",
+   "why": "The inertia and the count do not depend on the numbers of the groups.",
+   "first": {
+    "answers": [
+     "preserved:"
+    ],
+    "exit_code": 0,
+    "safe": true
+   },
+   "limit": null
+  }
+ ]
+}

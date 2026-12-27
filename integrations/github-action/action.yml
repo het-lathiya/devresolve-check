@@ -1,0 +1,82 @@
+name: DevResolve migration check
+description: Compares the scikit-learn calls before and after a pull request for the upgrade from 1.3.2 to 1.8.0.
+
+inputs:
+  prior:
+    description: The scikit-learn version in use now. Only 1.3.2 is supported.
+    required: true
+  target:
+    description: The scikit-learn version to upgrade to. Only 1.8.0 is supported.
+    required: true
+  base:
+    description: The revision that the change starts from. The default is the base of the pull request.
+    default: ${{ github.event.pull_request.base.sha }}
+  head:
+    description: The revision with the change. The default is the last commit of the pull request.
+    default: ${{ github.event.pull_request.head.sha }}
+  fail-on:
+    description: >-
+      changed fails when a call behaves differently. unproved also fails when something is undecided, only documented
+      or not analysed. never only reports. A check that could not be made always fails.
+    default: changed
+
+outputs:
+  result:
+    description: 0 when everything listed is preserved, 1 when a call changes, 3 when something is not proved.
+    value: ${{ steps.compare.outputs.result }}
+  changed:
+    description: The number of calls that behave differently.
+    value: ${{ steps.compare.outputs.changed }}
+  undecided:
+    description: The number of undecided calls.
+    value: ${{ steps.compare.outputs.undecided }}
+  documented:
+    description: The number of calls that only the documentation covers.
+    value: ${{ steps.compare.outputs.documented }}
+  preserved:
+    description: The number of calls whose behaviour saved runs prove.
+    value: ${{ steps.compare.outputs.preserved }}
+  sarif-file:
+    description: The SARIF report. This action does not upload it.
+    value: ${{ steps.compare.outputs.sarif-file }}
+  summary-file:
+    description: The Markdown summary, which is also the summary of the job.
+    value: ${{ steps.compare.outputs.summary-file }}
+
+# Values reach the script as environment variables and are never put into a shell command. Python starts with -I and
+# outside the checkout, so no module of the project can take the place of a real one.
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+      id: python
+      with:
+        python-version: "3.12"
+        update-environment: false
+    - name: Install the one dependency of the checker
+      shell: bash
+      working-directory: ${{ runner.temp }}
+      env:
+        PYTHON: ${{ steps.python.outputs.python-path }}
+      run: |
+        "$PYTHON" -I -m venv devresolve-env
+        if [ -d devresolve-env/Scripts ]; then bin=Scripts; else bin=bin; fi
+        "devresolve-env/$bin/python" -I -m pip install --quiet --disable-pip-version-check --only-binary :all: \
+          --constraint "$GITHUB_ACTION_PATH/../../requirements.txt" pydantic
+        echo "python=$PWD/devresolve-env/$bin/python" >> "$GITHUB_OUTPUT"
+      id: install
+    - name: Compare the two revisions
+      id: compare
+      shell: bash
+      working-directory: ${{ runner.temp }}
+      env:
+        PYTHON: ${{ steps.install.outputs.python }}
+        DEVRESOLVE_REPOSITORY: ${{ github.workspace }}
+        DEVRESOLVE_BASE: ${{ inputs.base }}
+        DEVRESOLVE_HEAD: ${{ inputs.head }}
+        DEVRESOLVE_PRIOR: ${{ inputs.prior }}
+        DEVRESOLVE_TARGET: ${{ inputs.target }}
+        DEVRESOLVE_FAIL_ON: ${{ inputs.fail-on }}
+        DEVRESOLVE_OUTPUT: ${{ runner.temp }}/devresolve
+      run: |
+        "$PYTHON" -I "$GITHUB_ACTION_PATH/run.py"

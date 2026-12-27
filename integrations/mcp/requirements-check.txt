@@ -1,0 +1,3 @@
+# Only for check_client.py: the official client of the protocol. The server itself needs none of this.
+mcp==2.4.1
+pydantic==2.12.5

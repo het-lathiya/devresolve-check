@@ -1,0 +1,74 @@
+{
+  "catalog_version": 1,
+  "entries": [
+    {
+      "action": "Use sklearn.metrics.root_mean_squared_error without squared.",
+      "conditions": [
+        {
+          "parameter": "squared",
+          "state": "equals",
+          "value": false
+        }
+      ],
+      "evidence": [
+        {
+          "object": "sklearn.metrics.mean_squared_error",
+          "section": "squared",
+          "source": "docstring",
+          "summary": "If False, the function returns RMSE.",
+          "version": "1.3.2"
+        }
+      ],
+      "family": "squared-error",
+      "id": "example-mse-squared-false",
+      "kind": "removed",
+      "new_behaviour": "The call fails because the parameter no longer exists.",
+      "old_behaviour": "Returns the root mean squared error.",
+      "parameter": "squared",
+      "position": null,
+      "prior": "1.3.2",
+      "reason": null,
+      "run_ids": [
+        "2e0b04d86a9b1384"
+      ],
+      "status": "verified",
+      "symbol": "sklearn.metrics.mean_squared_error",
+      "target": "1.8.0",
+      "verdict": "breaks"
+    },
+    {
+      "action": "Set n_init=10 to keep the earlier number of initialisations.",
+      "conditions": [
+        {
+          "parameter": "n_init",
+          "state": "absent"
+        }
+      ],
+      "evidence": [
+        {
+          "object": "sklearn.cluster.KMeans",
+          "section": "n_init",
+          "source": "docstring",
+          "summary": "The default is 'auto'.",
+          "version": "1.8.0"
+        }
+      ],
+      "family": "kmeans-n-init",
+      "id": "example-kmeans-n-init-default",
+      "kind": "default_changed",
+      "new_behaviour": "Uses 'auto', which can run a single initialisation.",
+      "old_behaviour": "Runs ten initialisations by default.",
+      "parameter": "n_init",
+      "position": null,
+      "prior": "1.3.2",
+      "reason": null,
+      "run_ids": [],
+      "status": "documented_only",
+      "symbol": "sklearn.cluster.KMeans",
+      "target": "1.8.0",
+      "verdict": "not_tested"
+    }
+  ],
+  "prior": "1.3.2",
+  "target": "1.8.0"
+}

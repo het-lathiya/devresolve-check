@@ -1,0 +1,137 @@
+{
+  "repository": "https://github.com/scikit-learn/scikit-learn",
+  "tag": "1.8.0",
+  "commit": "646da0f072a8afef6a980aa427a710311e67eb9d",
+  "licence": "BSD-3-Clause",
+  "licence_file": "LICENSE-scikit-learn",
+  "files": [
+    {
+      "path": "doc/whats_new/v0.20.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v0.20.rst",
+      "sha256": "01d423907ca8dfca178dd236ae0deab78910c4eca5b88de374c28af8803b25da",
+      "git_blob": "a7d43d2d45d851ea1568e0404248860c4dd2c1d7",
+      "bytes": 79809,
+      "lines": 1749
+    },
+    {
+      "path": "doc/whats_new/v0.21.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v0.21.rst",
+      "sha256": "00d85692aac76fc248c9c4a09159f73bd67548118df48a8e3b7ed761e5997f1d",
+      "git_blob": "f7e708fc713fdea0e1b63c396345f246b15b05aa",
+      "bytes": 50038,
+      "lines": 1120
+    },
+    {
+      "path": "doc/whats_new/v0.22.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v0.22.rst",
+      "sha256": "78c4aa51d3be03e9ca9fe20c1470d372bf9fe6c42faf83c4a99e5595784230ce",
+      "git_blob": "e700ad569b168b156624c406970c7db67476a59e",
+      "bytes": 52896,
+      "lines": 1169
+    },
+    {
+      "path": "doc/whats_new/v0.23.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v0.23.rst",
+      "sha256": "fec66e5e8ebc79b02523bd3b697e21973f1493b307eb6b0a25cdce26610e9a74",
+      "git_blob": "379fa7adfe7aa34dba1a08a93a973379bee69543",
+      "bytes": 38646,
+      "lines": 862
+    },
+    {
+      "path": "doc/whats_new/v0.24.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v0.24.rst",
+      "sha256": "ac550f55915627e5f9556b830b861948ea8ff60af2013e24fc0fbdefd9158681",
+      "git_blob": "70bfa0907c14653487705f48934b81a989daa243",
+      "bytes": 46487,
+      "lines": 1071
+    },
+    {
+      "path": "doc/whats_new/v1.0.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v1.0.rst",
+      "sha256": "582ae16b005ed2280e6a51240b19b5a45c7b33945909772b18b7b05f2276d3d4",
+      "git_blob": "d5e4a2c302d6ac49ed1edc53cea1dc8e00fa4c84",
+      "bytes": 57898,
+      "lines": 1278
+    },
+    {
+      "path": "doc/whats_new/v1.1.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v1.1.rst",
+      "sha256": "b0a61be7f156e2233ea0ea774e7e77e971d040d93b233e3d9ef54ad5e080404d",
+      "git_blob": "f1bdcfd5441669a875237a8e658c7ce8c6a08f28",
+      "bytes": 65707,
+      "lines": 1409
+    },
+    {
+      "path": "doc/whats_new/v1.2.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v1.2.rst",
+      "sha256": "619adbe457f40f6ac55525b364feaef7e1a41de13af32c9570810b7c99631727",
+      "git_blob": "d2d55215087154d4801872e2e3bfbca425f62c67",
+      "bytes": 48897,
+      "lines": 1071
+    },
+    {
+      "path": "doc/whats_new/v1.3.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v1.3.rst",
+      "sha256": "236b709b7be2d4ed84adf180b6a29f87de3fea9a7394340a1965795fe539ba00",
+      "git_blob": "e581f451fc7415640505e6e37405e3cbff2caffa",
+      "bytes": 45235,
+      "lines": 1003
+    },
+    {
+      "path": "doc/whats_new/v1.4.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v1.4.rst",
+      "sha256": "69e6b6c19042348e9ca6709157f8c4a77bca9c1c27e170b96ab171b6a4106258",
+      "git_blob": "c90ffc5865af79206dc4e0e1d2fcfc1c786c6fd4",
+      "bytes": 48270,
+      "lines": 1034
+    },
+    {
+      "path": "doc/whats_new/v1.5.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v1.5.rst",
+      "sha256": "62913cb7506d99167f0d37ef8a895e857747a8d7d24fa38937f83454f14e6f76",
+      "git_blob": "af12738a90ed496bef29ad11a166229d3bffe996",
+      "bytes": 31022,
+      "lines": 713
+    },
+    {
+      "path": "doc/whats_new/v1.6.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v1.6.rst",
+      "sha256": "923998dc3a4a38886271026334bf0a0614d71cc245c08123b22697aafcf5da6e",
+      "git_blob": "8374c02556441a09f8c04c87a4fe16ec1c363c12",
+      "bytes": 35541,
+      "lines": 784
+    },
+    {
+      "path": "doc/whats_new/v1.7.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v1.7.rst",
+      "sha256": "f503cf8b7918e687276564117c5d0ce59373e430f7b3f18f20d757db169b3b6c",
+      "git_blob": "1e440fc6b8f3f45ccec9e11d23de2778758f594a",
+      "bytes": 28572,
+      "lines": 624
+    },
+    {
+      "path": "doc/whats_new/v1.8.rst",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/v1.8.rst",
+      "sha256": "56d1da9318944c1515465ea9d873cf51655d61f97ae4fa5c4bc62e1668aa94a8",
+      "git_blob": "fa39c6f1fed43a59be3dd40ec5c073cfc0bf6c67",
+      "bytes": 35054,
+      "lines": 705
+    },
+    {
+      "path": "doc/whats_new/changelog_legend.inc",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/doc/whats_new/changelog_legend.inc",
+      "sha256": "50ecbc223571d11bb9f099f08042cf578d2d3b527834831ba8947df885c6aefd",
+      "git_blob": "6611571301ff15ea7f6b4e910237621079dac9b8",
+      "bytes": 537,
+      "lines": 11
+    },
+    {
+      "path": "COPYING",
+      "address": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/646da0f072a8afef6a980aa427a710311e67eb9d/COPYING",
+      "sha256": "75684d16f4662ab842ed5af9482ac01939aee83c8243d89993616d959d3053f8",
+      "git_blob": "e1cd01d5845788ea1db826d10d37bb24e71d1bbb",
+      "bytes": 1532,
+      "lines": 29
+    }
+  ]
+}

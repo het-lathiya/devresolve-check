@@ -1,0 +1,85 @@
+{
+  "code_hash": "d56730125b32643f25c9f4a422cfa6a79fe1c817413cb4075d4991c085e2ceaa",
+  "comparison": {
+    "name": "mse-two-outputs-squared-true-repaired",
+    "outputs": {
+      "value": {
+        "compared": 1,
+        "different": 0,
+        "largest_absolute": 0.0,
+        "largest_relative": 0.0,
+        "level": "same",
+        "nonfinite_mismatches": 0,
+        "structure": [],
+        "type_note": "float64 became float"
+      }
+    },
+    "reasons": [
+      "All outputs agree within the tolerance."
+    ],
+    "verdict": "same_on_tested_inputs",
+    "warnings_added": [],
+    "warnings_removed": []
+  },
+  "fixture": "squared-error-metric",
+  "id": "668e7ff57f946a77",
+  "prior_environment": {
+    "joblib": "1.3.2",
+    "numpy": "1.26.4",
+    "platform": "win-amd64",
+    "python": "3.12.10",
+    "scikit_learn": "1.3.2",
+    "scipy": "1.11.4",
+    "threadpoolctl": "3.2.0"
+  },
+  "prior_inputs": {
+    "call": "mean_squared_error",
+    "data": "two_outputs",
+    "squared": true
+  },
+  "prior_result": {
+    "data": "7bd8e2037cfed60172f4b1c62ad6b238b4c49b4639509ccad847a5482b61a037",
+    "observations": {
+      "value": {
+        "kind": "scalar",
+        "type": "float64",
+        "value": 10.42425210633902
+      }
+    },
+    "outcome": "value",
+    "warnings": []
+  },
+  "rule": "deterministic",
+  "run_version": 1,
+  "seeds": [],
+  "target_environment": {
+    "joblib": "1.3.2",
+    "numpy": "1.26.4",
+    "platform": "win-amd64",
+    "python": "3.12.10",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.11.4",
+    "threadpoolctl": "3.2.0"
+  },
+  "target_inputs": {
+    "call": "mean_squared_error",
+    "data": "two_outputs"
+  },
+  "target_result": {
+    "data": "7bd8e2037cfed60172f4b1c62ad6b238b4c49b4639509ccad847a5482b61a037",
+    "observations": {
+      "value": {
+        "kind": "scalar",
+        "type": "float",
+        "value": 10.42425210633902
+      }
+    },
+    "outcome": "value",
+    "warnings": []
+  },
+  "tolerance": {
+    "absolute": 1e-12,
+    "relative": 1e-09
+  },
+  "verdict": "same_on_tested_inputs"
+}

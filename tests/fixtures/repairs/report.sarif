@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "DevResolve",
+          "semanticVersion": "0.1.0",
+          "fullDescription": {
+            "text": "Preserved means that saved runs of exactly this edit, or of this unedited call, agree on their inputs. Other inputs can still differ. Documented means that only the documentation says so. No saved run confirms it. For KMeans and k_means, preserved means the same groups, not always the same group numbers. With more groups than different rows, when both versions give a ConvergenceWarning, the numbers of equal groups, the order of the centres and n_iter_ can differ. Code of the project that may use them gets undecided instead. An edited call that no evidence covers is listed as undecided, never as preserved. Code outside scikit-learn calls is counted but not judged. An alias of an object, a factory that makes it and a setting from another file are followed by their names only. Not followed: an unchanged decorator, a changed caller, a module that is patched in an unusual way, code in a text for exec or eval, and objects that were saved to a file. Test the project before the upgrade. When two folders are compared, files other than Python and notebooks are compared by content only. One that was changed, added or removed is named, and its effect is not judged. Text files such as .md, .rst and .txt are taken as documentation, so a setting in one of them is not seen. Requirements and constraints files count. The inspected code was only read. It was never imported or run. Notebook cells are counted from the top, text cells included."
+          },
+          "rules": [
+            {
+              "id": "kmeans-n-init-init-default",
+              "shortDescription": {
+                "text": "sklearn.cluster.KMeans, n_init: default changed"
+              },
+              "fullDescription": {
+                "text": "Before: Runs 10 initialisations and keeps the best one. After: Runs one initialisation. The inertia was higher on three of four tested datasets, by 4 to 7 percent on average over 60 seeds, and equal on well separated clusters."
+              },
+              "help": {
+                "text": "Set n_init=10 to keep the earlier number of initialisations."
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              },
+              "properties": {
+                "kind": "default_changed",
+                "verdict": "changed_default"
+              }
+            }
+          ],
+          "notifications": [
+            {
+              "id": "documented",
+              "shortDescription": {
+                "text": "Only the documentation says that the behaviour stays."
+              }
+            },
+            {
+              "id": "dynamic_value",
+              "shortDescription": {
+                "text": "A relevant argument is not a literal value that was tested."
+              }
+            },
+            {
+              "id": "notebook_cell",
+              "shortDescription": {
+                "text": "The notebook cell is not plain Python."
+              }
+            }
+          ]
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "exitCode": 1,
+          "toolExecutionNotifications": [
+            {
+              "descriptor": {
+                "id": "documented",
+                "index": 0
+              },
+              "level": "note",
+              "message": {
+                "text": "Documented, not verified: The documentation says that this keeps the behaviour. No saved run confirms it."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "model.py",
+                      "uriBaseId": "SRCROOT"
+                    },
+                    "region": {
+                      "startLine": 6,
+                      "startColumn": 7
+                    }
+                  }
+                }
+              ],
+              "properties": {
+                "pairId": "b26b800260bf3e8c574a3f3c",
+                "status": "documented",
+                "basis": "documented_only",
+                "edited": true,
+                "before": {
+                  "path": "model.py",
+                  "cell": null,
+                  "line": 6,
+                  "column": 7
+                },
+                "settingsBefore": [
+                  "max_iter is not set",
+                  "n_iter has another value"
+                ],
+                "settingsAfter": [
+                  "max_iter has another value",
+                  "n_iter is not set"
+                ],
+                "entryIds": [
+                  "parameter-removed-sklearn-manifold-tsne-n-iter"
+                ],
+                "runIds": []
+              }
+            },
+            {
+              "descriptor": {
+                "id": "dynamic_value",
+                "index": 1
+              },
+              "level": "warning",
+              "message": {
+                "text": "Undecided: A relevant argument is not a literal value that was tested."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "model.py",
+                      "uriBaseId": "SRCROOT"
+                    },
+                    "region": {
+                      "startLine": 7,
+                      "startColumn": 9
+                    }
+                  }
+                }
+              ],
+              "properties": {
+                "pairId": "a975a84010460e6c2dd908fa",
+                "status": "undecided",
+                "basis": null,
+                "edited": true,
+                "before": {
+                  "path": "model.py",
+                  "cell": null,
+                  "line": 7,
+                  "column": 9
+                },
+                "settingsBefore": [
+                  "squared has another value"
+                ],
+                "settingsAfter": [
+                  "squared is not set"
+                ],
+                "entryIds": [
+                  "mean-squared-error-squared"
+                ],
+                "runIds": []
+              }
+            },
+            {
+              "descriptor": {
+                "id": "notebook_cell",
+                "index": 2
+              },
+              "level": "warning",
+              "message": {
+                "text": "Not analysed: The notebook cell is not plain Python. The cell could not be parsed as Python. Position: cell 1, line 1."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "notes.ipynb",
+                      "uriBaseId": "SRCROOT"
+                    }
+                  },
+                  "logicalLocations": [
+                    {
+                      "name": "cell 1",
+                      "fullyQualifiedName": "cell 1, line 1",
+                      "kind": "cell"
+                    }
+                  ]
+                }
+              ],
+              "properties": {
+                "side": "before"
+              }
+            },
+            {
+              "descriptor": {
+                "id": "notebook_cell",
+                "index": 2
+              },
+              "level": "warning",
+              "message": {
+                "text": "Not analysed: The notebook cell is not plain Python. The cell could not be parsed as Python. Position: cell 1, line 1."
+              },
+              "locations": [
+                {
+                  "physicalLocation": {
+                    "artifactLocation": {
+                      "uri": "notes.ipynb",
+                      "uriBaseId": "SRCROOT"
+                    }
+                  },
+                  "logicalLocations": [
+                    {
+                      "name": "cell 1",
+                      "fullyQualifiedName": "cell 1, line 1",
+                      "kind": "cell"
+                    }
+                  ]
+                }
+              ],
+              "properties": {
+                "side": "after"
+              }
+            }
+          ]
+        }
+      ],
+      "originalUriBaseIds": {
+        "SRCROOT": {
+          "description": {
+            "text": "The folder with the code after the edit. A call or a file without a counterpart there is in the other one."
+          }
+        }
+      },
+      "columnKind": "unicodeCodePoints",
+      "results": [
+        {
+          "ruleId": "kmeans-n-init-init-default",
+          "ruleIndex": 0,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Saved runs of exactly this edit show another behaviour. Before: model.py, line 5, column 9, sklearn.cluster.KMeans, n_init is not set. After: model.py, line 5, column 9, sklearn.cluster.KMeans, n_init is 'auto'. In 1.3.2: Runs 10 initialisations and keeps the best one. In 1.8.0: Runs one initialisation. The inertia was higher on three of four tested datasets, by 4 to 7 percent on average over 60 seeds, and equal on well separated clusters."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "model.py",
+                  "uriBaseId": "SRCROOT"
+                },
+                "region": {
+                  "startLine": 5,
+                  "startColumn": 9
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "devresolvePair/v1": "a436cb7123f8521880238b19f4908c3fc398045f28f76b1ab7137078a48186c8"
+          },
+          "properties": {
+            "pairId": "5599b7111336e985376ca4a6",
+            "status": "changed",
+            "basis": "verified",
+            "edited": true,
+            "before": {
+              "path": "model.py",
+              "cell": null,
+              "line": 5,
+              "column": 9
+            },
+            "settingsBefore": [
+              "n_init is not set"
+            ],
+            "settingsAfter": [
+              "n_init is 'auto'"
+            ],
+            "entryIds": [
+              "kmeans-n-init-init-default"
+            ],
+            "runIds": [
+              "08ece5a8177eb42d",
+              "1cd64478ef311442",
+              "5b3843364c2fbca3"
+            ]
+          }
+        }
+      ],
+      "properties": {
+        "status": "partial",
+        "prior": "1.3.2",
+        "target": "1.8.0",
+        "catalogDigest": "4f7d5170163cc3c5d183a72618de7db8e07a5040fcd332f602ea237b4d5e043b",
+        "coverage": {
+          "files_before": 2,
+          "files_after": 2,
+          "calls_before": 4,
+          "calls_after": 4,
+          "pairs_edited": 4,
+          "pairs_unedited": 0,
+          "unedited_without_known_change": 0,
+          "other_edits": 0,
+          "calls_outside_catalog": 0,
+          "other_files_equal": 0,
+          "other_files_changed": 0,
+          "other_files_not_compared": 0
+        },
+        "pairs": {
+          "preserved": 1,
+          "changed": 1,
+          "documented": 1,
+          "undecided": 1
+        },
+        "notes": [
+          "Preserved means that saved runs of exactly this edit, or of this unedited call, agree on their inputs. Other inputs can still differ.",
+          "Documented means that only the documentation says so. No saved run confirms it.",
+          "For KMeans and k_means, preserved means the same groups, not always the same group numbers. With more groups than different rows, when both versions give a ConvergenceWarning, the numbers of equal groups, the order of the centres and n_iter_ can differ. Code of the project that may use them gets undecided instead.",
+          "An edited call that no evidence covers is listed as undecided, never as preserved.",
+          "Code outside scikit-learn calls is counted but not judged. An alias of an object, a factory that makes it and a setting from another file are followed by their names only. Not followed: an unchanged decorator, a changed caller, a module that is patched in an unusual way, code in a text for exec or eval, and objects that were saved to a file. Test the project before the upgrade.",
+          "When two folders are compared, files other than Python and notebooks are compared by content only. One that was changed, added or removed is named, and its effect is not judged. Text files such as .md, .rst and .txt are taken as documentation, so a setting in one of them is not seen. Requirements and constraints files count.",
+          "The inspected code was only read. It was never imported or run.",
+          "Notebook cells are counted from the top, text cells included."
+        ]
+      }
+    }
+  ]
+}

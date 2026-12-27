@@ -1,0 +1,153 @@
+{
+  "code_hash": "17fd8bcb9e2f80b969a3b35622904f6f4476f05d2733a80df7b728da54d9c819",
+  "comparison": {
+    "name": "sgdregressor-on-noisy-line-one-state-fixed-epochs",
+    "outputs": {
+      "coef": {
+        "compared": 4,
+        "different": 0,
+        "largest_absolute": 0.0,
+        "largest_relative": 0.0,
+        "level": "same",
+        "nonfinite_mismatches": 0,
+        "structure": []
+      },
+      "epochs": {
+        "compared": 1,
+        "different": 0,
+        "largest_absolute": 0.0,
+        "largest_relative": 0.0,
+        "level": "same",
+        "nonfinite_mismatches": 0,
+        "structure": []
+      },
+      "intercept": {
+        "compared": 1,
+        "different": 0,
+        "largest_absolute": 0.0,
+        "largest_relative": 0.0,
+        "level": "same",
+        "nonfinite_mismatches": 0,
+        "structure": []
+      }
+    },
+    "reasons": [
+      "All outputs agree within the tolerance."
+    ],
+    "verdict": "same_on_tested_inputs",
+    "warnings_added": [],
+    "warnings_removed": []
+  },
+  "fixture": "noisy-line-one-state",
+  "id": "6adf1037f2fb27cf",
+  "prior_environment": {
+    "joblib": "1.3.2",
+    "numpy": "1.26.4",
+    "platform": "win-amd64",
+    "python": "3.12.10",
+    "scikit_learn": "1.3.2",
+    "scipy": "1.11.4",
+    "threadpoolctl": "3.2.0"
+  },
+  "prior_inputs": {
+    "max_iter": 20,
+    "random_state": 3,
+    "tol": null
+  },
+  "prior_result": {
+    "data": "1b8e2d50892bc8a6aa2743963f2b769819eea574ea9fabe621af83d5097bda88",
+    "observations": {
+      "coef": {
+        "container": "ndarray",
+        "dtype": "float64",
+        "kind": "array",
+        "shape": [
+          4
+        ],
+        "values": [
+          0.8414766550771187,
+          -1.5773087795505738,
+          0.4554806312593836,
+          2.3650182731186704
+        ]
+      },
+      "epochs": {
+        "kind": "scalar",
+        "type": "int",
+        "value": 20
+      },
+      "intercept": {
+        "container": "ndarray",
+        "dtype": "float64",
+        "kind": "array",
+        "shape": [
+          1
+        ],
+        "values": [
+          1.0333742229413363
+        ]
+      }
+    },
+    "outcome": "value",
+    "warnings": []
+  },
+  "rule": "deterministic",
+  "run_version": 1,
+  "seeds": [],
+  "target_environment": {
+    "joblib": "1.3.2",
+    "numpy": "1.26.4",
+    "platform": "win-amd64",
+    "python": "3.12.10",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.11.4",
+    "threadpoolctl": "3.2.0"
+  },
+  "target_inputs": {
+    "max_iter": 20,
+    "random_state": 3,
+    "tol": null
+  },
+  "target_result": {
+    "data": "1b8e2d50892bc8a6aa2743963f2b769819eea574ea9fabe621af83d5097bda88",
+    "observations": {
+      "coef": {
+        "container": "ndarray",
+        "dtype": "float64",
+        "kind": "array",
+        "shape": [
+          4
+        ],
+        "values": [
+          0.8414766550771187,
+          -1.5773087795505738,
+          0.4554806312593836,
+          2.3650182731186704
+        ]
+      },
+      "epochs": {
+        "kind": "scalar",
+        "type": "int",
+        "value": 20
+      },
+      "intercept": {
+        "container": "ndarray",
+        "dtype": "float64",
+        "kind": "array",
+        "shape": [
+          1
+        ],
+        "values": [
+          1.0333742229413363
+        ]
+      }
+    },
+    "outcome": "value",
+    "warnings": []
+  },
+  "tolerance": {
+    "absolute": 1e-12,
+    "relative": 1e-09
+  },
+  "verdict": "same_on_tested_inputs"
+}

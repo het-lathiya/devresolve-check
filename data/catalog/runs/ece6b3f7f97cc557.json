@@ -1,0 +1,192 @@
+{
+  "code_hash": "d14bd2861719bebfe58d41eeae8c9f43bf3eab78a4d1488d9945c2806756a396",
+  "comparison": {
+    "name": "one-hot-sparse-true-repaired",
+    "outputs": {
+      "columns": {
+        "compared": 6,
+        "different": 0,
+        "largest_absolute": 0.0,
+        "largest_relative": 0.0,
+        "level": "same",
+        "nonfinite_mismatches": 0,
+        "structure": []
+      },
+      "encoded": {
+        "compared": 24,
+        "different": 0,
+        "largest_absolute": 0.0,
+        "largest_relative": 0.0,
+        "level": "same",
+        "nonfinite_mismatches": 0,
+        "structure": []
+      }
+    },
+    "reasons": [
+      "All outputs agree within the tolerance."
+    ],
+    "verdict": "same_on_tested_inputs",
+    "warnings_added": [],
+    "warnings_removed": [
+      {
+        "category": "FutureWarning",
+        "message": "`sparse` was renamed to `sparse_output` in version 1.2 and will be removed in 1.4. `sparse_output` is ignored unless you leave `sparse` to its default value."
+      }
+    ]
+  },
+  "fixture": "one-hot-encoder",
+  "id": "ece6b3f7f97cc557",
+  "prior_environment": {
+    "joblib": "1.3.2",
+    "numpy": "1.26.4",
+    "platform": "win-amd64",
+    "python": "3.12.10",
+    "scikit_learn": "1.3.2",
+    "scipy": "1.11.4",
+    "threadpoolctl": "3.2.0"
+  },
+  "prior_inputs": {
+    "sparse": true
+  },
+  "prior_result": {
+    "data": "c201b18bff712f95e41b5c07626451935b4368547ba24b34ef793ee17bddc453",
+    "observations": {
+      "columns": {
+        "container": "ndarray",
+        "dtype": "object",
+        "kind": "array",
+        "shape": [
+          6
+        ],
+        "values": [
+          "colour_blue",
+          "colour_green",
+          "colour_red",
+          "size_large",
+          "size_medium",
+          "size_small"
+        ]
+      },
+      "encoded": {
+        "container": "csr_matrix",
+        "dtype": "float64",
+        "kind": "array",
+        "shape": [
+          4,
+          6
+        ],
+        "values": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    "outcome": "value",
+    "warnings": [
+      {
+        "category": "FutureWarning",
+        "message": "`sparse` was renamed to `sparse_output` in version 1.2 and will be removed in 1.4. `sparse_output` is ignored unless you leave `sparse` to its default value."
+      }
+    ]
+  },
+  "rule": "deterministic",
+  "run_version": 1,
+  "seeds": [],
+  "target_environment": {
+    "joblib": "1.3.2",
+    "numpy": "1.26.4",
+    "platform": "win-amd64",
+    "python": "3.12.10",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.11.4",
+    "threadpoolctl": "3.2.0"
+  },
+  "target_inputs": {
+    "sparse_output": true
+  },
+  "target_result": {
+    "data": "c201b18bff712f95e41b5c07626451935b4368547ba24b34ef793ee17bddc453",
+    "observations": {
+      "columns": {
+        "container": "ndarray",
+        "dtype": "object",
+        "kind": "array",
+        "shape": [
+          6
+        ],
+        "values": [
+          "colour_blue",
+          "colour_green",
+          "colour_red",
+          "size_large",
+          "size_medium",
+          "size_small"
+        ]
+      },
+      "encoded": {
+        "container": "csr_matrix",
+        "dtype": "float64",
+        "kind": "array",
+        "shape": [
+          4,
+          6
+        ],
+        "values": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    "outcome": "value",
+    "warnings": []
+  },
+  "tolerance": {
+    "absolute": 1e-12,
+    "relative": 1e-09
+  },
+  "verdict": "same_on_tested_inputs"
+}

@@ -1,0 +1,1841 @@
+{
+  "case_version": 1,
+  "note": "Authored development cases, single author, not independent.",
+  "facts": {
+    "ada-algorithm-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.ensemble.AdaBoostClassifier",
+      "section": "algorithm",
+      "quote": null,
+      "summary": "The parameter does not exist."
+    },
+    "ada-default-old": {
+      "version": "1.3.2",
+      "source": "signature",
+      "object": "sklearn.ensemble.AdaBoostClassifier",
+      "section": "algorithm",
+      "quote": "algorithm='SAMME.R'",
+      "summary": "The default is the real SAMME.R algorithm, which uses class probabilities."
+    },
+    "ada-samme-new": {
+      "version": "1.8.0",
+      "source": "source",
+      "object": "sklearn.ensemble.AdaBoostClassifier",
+      "section": "_boost",
+      "quote": "Perform a single boost according to the discrete SAMME algorithm",
+      "summary": "The only algorithm is discrete SAMME."
+    },
+    "ada-samme-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.ensemble.AdaBoostClassifier",
+      "section": "algorithm",
+      "quote": "If 'SAMME' then use the SAMME discrete boosting algorithm.",
+      "summary": "'SAMME' selects the discrete algorithm."
+    },
+    "agg-affinity-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.cluster.AgglomerativeClustering",
+      "section": "affinity",
+      "quote": null,
+      "summary": "The parameter does not exist."
+    },
+    "agg-affinity-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.cluster.AgglomerativeClustering",
+      "section": "affinity",
+      "quote": "`affinity` was deprecated in version 1.2 and will be renamed to `metric` in 1.4.",
+      "summary": "affinity sets the distance and is the older name of metric."
+    },
+    "agg-linkage-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.cluster.AgglomerativeClustering",
+      "section": "linkage",
+      "quote": "linkage='ward'",
+      "summary": "Without linkage the ward criterion is used."
+    },
+    "agg-linkage-old": {
+      "version": "1.3.2",
+      "source": "signature",
+      "object": "sklearn.cluster.AgglomerativeClustering",
+      "section": "linkage",
+      "quote": "linkage='ward'",
+      "summary": "Without linkage the ward criterion is used."
+    },
+    "agg-metric-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.cluster.AgglomerativeClustering",
+      "section": "metric",
+      "quote": "metric='euclidean'",
+      "summary": "Without metric the distance is Euclidean."
+    },
+    "agg-metric-none-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.cluster.AgglomerativeClustering",
+      "section": "metric",
+      "quote": "If set to `None` then \"euclidean\" is used.",
+      "summary": "None is the default and means Euclidean."
+    },
+    "agg-metric-types-new": {
+      "version": "1.8.0",
+      "source": "source",
+      "object": "sklearn.cluster.AgglomerativeClustering",
+      "section": "metric",
+      "quote": "\"metric\": [ StrOptions(set(_VALID_METRICS) | {\"precomputed\"}), callable, ],",
+      "summary": "The accepted values are names and callables. None is not one of them."
+    },
+    "boost-base-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.ensemble.AdaBoostRegressor",
+      "section": "base_estimator",
+      "quote": null,
+      "summary": "The parameter does not exist."
+    },
+    "boost-base-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.ensemble.AdaBoostRegressor",
+      "section": "base_estimator",
+      "quote": "`base_estimator` is deprecated and will be removed in 1.4. Use `estimator` instead.",
+      "summary": "base_estimator is the older name of estimator."
+    },
+    "boost-default-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.ensemble.AdaBoostRegressor",
+      "section": "estimator",
+      "quote": "If ``None``, then the base estimator is :class:`~sklearn.tree.DecisionTreeRegressor` initialized with `max_depth=3`.",
+      "summary": "Without estimator the ensemble uses small decision trees."
+    },
+    "boost-first-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.ensemble.AdaBoostRegressor",
+      "section": "estimator",
+      "quote": "self, estimator=None, *,",
+      "summary": "The first positional argument is estimator."
+    },
+    "boost-first-old": {
+      "version": "1.3.2",
+      "source": "signature",
+      "object": "sklearn.ensemble.AdaBoostRegressor",
+      "section": "estimator",
+      "quote": "self, estimator=None, *,",
+      "summary": "The first positional argument is estimator."
+    },
+    "kmeans-auto-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.cluster.KMeans",
+      "section": "n_init",
+      "quote": "10 if using `init='random'` or `init` is a callable; 1 if using `init='k-means++'` or `init` is an array-like.",
+      "summary": "'auto' means one start for k-means++ and ten for random."
+    },
+    "kmeans-default-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.cluster.KMeans",
+      "section": "n_init",
+      "quote": "n_init='auto'",
+      "summary": "Without n_init the value is 'auto'."
+    },
+    "kmeans-default-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.cluster.KMeans",
+      "section": "n_init",
+      "quote": "n_init : 'auto' or int, default=10",
+      "summary": "Without n_init the algorithm runs from ten starting points."
+    },
+    "kmeans-init-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.cluster.KMeans",
+      "section": "init",
+      "quote": "init='k-means++'",
+      "summary": "k-means++ is the default starting method."
+    },
+    "kmeans-int-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.cluster.KMeans",
+      "section": "n_init",
+      "quote": "The final results is the best output of `n_init` consecutive runs in terms of inertia.",
+      "summary": "A given number is the number of runs."
+    },
+    "kmeans-int-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.cluster.KMeans",
+      "section": "n_init",
+      "quote": "The final results is the best output of `n_init` consecutive runs in terms of inertia.",
+      "summary": "A given number is the number of runs."
+    },
+    "logistic-multinomial-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.linear_model.LogisticRegression",
+      "section": "solver",
+      "quote": "For :term:`multiclass` problems (`n_classes >= 3`), all solvers except 'liblinear' minimize the full multinomial loss",
+      "summary": "With the default solver three or more classes are fitted together."
+    },
+    "logistic-ovr-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.linear_model.LogisticRegression",
+      "section": "multi_class",
+      "quote": null,
+      "summary": "The parameter does not exist."
+    },
+    "logistic-ovr-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.linear_model.LogisticRegression",
+      "section": "multi_class",
+      "quote": "If the option chosen is 'ovr', then a binary problem is fit for each label.",
+      "summary": "'ovr' fits one binary problem for each class."
+    },
+    "logistic-penalty-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.linear_model.LogisticRegression",
+      "section": "penalty",
+      "quote": "`penalty` was deprecated in version 1.8 and will be removed in 1.10.",
+      "summary": "penalty still works and is deprecated."
+    },
+    "logistic-penalty-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.linear_model.LogisticRegression",
+      "section": "penalty",
+      "quote": "`'l1'`: add a L1 penalty term;",
+      "summary": "penalty chooses the kind of regularisation. The default is l2."
+    },
+    "logistic-ratio-default-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.linear_model.LogisticRegression",
+      "section": "l1_ratio",
+      "quote": "l1_ratio=0.0",
+      "summary": "Without l1_ratio the penalty is L2."
+    },
+    "logistic-ratio-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.linear_model.LogisticRegression",
+      "section": "l1_ratio",
+      "quote": "`l1_ratio=1` gives a pure L1-penalty, setting `l1_ratio=0` a pure L2-penalty.",
+      "summary": "l1_ratio=1 replaces penalty='l1'."
+    },
+    "logistic-warning-new": {
+      "version": "1.8.0",
+      "source": "source",
+      "object": "sklearn.linear_model.LogisticRegression",
+      "section": "penalty",
+      "quote": "\"'penalty' was deprecated in version 1.8 and will be removed in\" \" 1.10.",
+      "summary": "A FutureWarning is given whenever penalty is set."
+    },
+    "mae-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.metrics.mean_absolute_error",
+      "section": "multioutput",
+      "quote": "Returns a full set of errors in case of multioutput input.",
+      "summary": "'raw_values' returns one error for each output."
+    },
+    "mae-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.metrics.mean_absolute_error",
+      "section": "multioutput",
+      "quote": "Returns a full set of errors in case of multioutput input.",
+      "summary": "'raw_values' returns one error for each output."
+    },
+    "minibatch-default-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.cluster.MiniBatchKMeans",
+      "section": "n_init",
+      "quote": "n_init : 'auto' or int, default=3",
+      "summary": "Without n_init three starting points are tried, not ten."
+    },
+    "minibatch-int-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.cluster.MiniBatchKMeans",
+      "section": "n_init",
+      "quote": "using the best of the `n_init` initializations as measured by inertia.",
+      "summary": "A given number is the number of starting points."
+    },
+    "mse-average-new": {
+      "version": "1.8.0",
+      "source": "source",
+      "object": "sklearn.metrics.mean_squared_error",
+      "section": "multioutput",
+      "quote": "mean_squared_error = _average(output_errors, weights=multioutput, xp=xp)",
+      "summary": "The outputs are averaged without a root, so a root outside the call is taken after the average."
+    },
+    "mse-result-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.metrics.mean_squared_error",
+      "section": "Summary",
+      "quote": "Mean squared error regression loss.",
+      "summary": "The function returns the mean squared error only."
+    },
+    "mse-root-first-old": {
+      "version": "1.3.2",
+      "source": "source",
+      "object": "sklearn.metrics.mean_squared_error",
+      "section": "squared",
+      "quote": "if not squared: output_errors = np.sqrt(output_errors)",
+      "summary": "The root is taken for each output before the outputs are averaged."
+    },
+    "mse-squared-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.metrics.mean_squared_error",
+      "section": "squared",
+      "quote": null,
+      "summary": "The parameter does not exist."
+    },
+    "mse-squared-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.metrics.mean_squared_error",
+      "section": "squared",
+      "quote": "If True returns MSE value, if False returns RMSE value.",
+      "summary": "squared chooses between MSE and RMSE. The default is True, so MSE."
+    },
+    "msle-squared-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.metrics.mean_squared_log_error",
+      "section": "squared",
+      "quote": null,
+      "summary": "The parameter does not exist."
+    },
+    "msle-squared-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.metrics.mean_squared_log_error",
+      "section": "squared",
+      "quote": "If False returns RMSLE (root mean squared log error) value.",
+      "summary": "squared=False returns the root of the mean squared log error."
+    },
+    "neg-rmse-scorer-new": {
+      "version": "1.8.0",
+      "source": "source",
+      "object": "sklearn.metrics.get_scorer",
+      "section": "neg_root_mean_squared_error",
+      "quote": "neg_root_mean_squared_error_scorer = make_scorer( root_mean_squared_error, greater_is_better=False )",
+      "summary": "The named scorer is still the negative RMSE."
+    },
+    "neg-rmse-scorer-old": {
+      "version": "1.3.2",
+      "source": "source",
+      "object": "sklearn.metrics.get_scorer",
+      "section": "neg_root_mean_squared_error",
+      "quote": "neg_root_mean_squared_error_scorer = make_scorer( mean_squared_error, greater_is_better=False, squared=False )",
+      "summary": "The named scorer is the negative RMSE."
+    },
+    "ohe-default-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.preprocessing.OneHotEncoder",
+      "section": "sparse_output",
+      "quote": "sparse_output=True",
+      "summary": "The output is sparse by default."
+    },
+    "ohe-default-old": {
+      "version": "1.3.2",
+      "source": "signature",
+      "object": "sklearn.preprocessing.OneHotEncoder",
+      "section": "sparse_output",
+      "quote": "sparse_output=True",
+      "summary": "The output is sparse by default."
+    },
+    "ohe-renamed-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.preprocessing.OneHotEncoder",
+      "section": "sparse_output",
+      "quote": "`sparse` was renamed to `sparse_output`",
+      "summary": "sparse_output replaces sparse."
+    },
+    "ohe-sparse-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.preprocessing.OneHotEncoder",
+      "section": "sparse",
+      "quote": null,
+      "summary": "The parameter does not exist."
+    },
+    "ohe-sparse-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.preprocessing.OneHotEncoder",
+      "section": "sparse",
+      "quote": "Will return sparse matrix if set True else will return an array.",
+      "summary": "sparse=False returns a dense array."
+    },
+    "rmse-new": {
+      "version": "1.8.0",
+      "source": "source",
+      "object": "sklearn.metrics.root_mean_squared_error",
+      "section": "Body",
+      "quote": "output_errors = xp.sqrt( mean_squared_error( y_true, y_pred, sample_weight=sample_weight, multioutput=\"raw_values\" ) )",
+      "summary": "The root is taken for each output before the outputs are averaged, as with squared=False earlier."
+    },
+    "rmse-no-log-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.metrics.root_mean_squared_error",
+      "section": "Summary",
+      "quote": "Root mean squared error regression loss.",
+      "summary": "This function works on the values themselves and takes no logarithm."
+    },
+    "rmsle-new": {
+      "version": "1.8.0",
+      "source": "source",
+      "object": "sklearn.metrics.root_mean_squared_log_error",
+      "section": "Body",
+      "quote": "return root_mean_squared_error( xp.log1p(y_true), xp.log1p(y_pred),",
+      "summary": "The function returns the root mean squared error of the logarithms."
+    },
+    "roc-auc-threshold-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.metrics.roc_auc_score",
+      "section": "needs_threshold",
+      "quote": null,
+      "summary": "The score function does not take this keyword."
+    },
+    "scaler-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.preprocessing.StandardScaler",
+      "section": "with_mean",
+      "quote": "self, *, copy=True, with_mean=True, with_std=True",
+      "summary": "The parameters and their defaults are the same."
+    },
+    "scaler-old": {
+      "version": "1.3.2",
+      "source": "signature",
+      "object": "sklearn.preprocessing.StandardScaler",
+      "section": "with_mean",
+      "quote": "self, *, copy=True, with_mean=True, with_std=True",
+      "summary": "The parameters and their defaults."
+    },
+    "scorer-kwargs-new": {
+      "version": "1.8.0",
+      "source": "source",
+      "object": "sklearn.metrics.make_scorer",
+      "section": "kwargs",
+      "quote": "return self._sign * self._score_func(y_true, y_pred, **scoring_kwargs)",
+      "summary": "Extra keywords of make_scorer are passed to the score function when the scorer is used."
+    },
+    "scorer-response-default-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.metrics.make_scorer",
+      "section": "response_method",
+      "quote": "response_method='predict'",
+      "summary": "Without the parameter the scorer uses predicted classes."
+    },
+    "scorer-response-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.metrics.make_scorer",
+      "section": "response_method",
+      "quote": "if a list or tuple of `str`, it provides the method names in order of preference.",
+      "summary": "response_method takes the methods in order of preference."
+    },
+    "scorer-sign-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.metrics.make_scorer",
+      "section": "greater_is_better",
+      "quote": "In the latter case, the scorer object will sign-flip the outcome of the `score_func`.",
+      "summary": "Without greater_is_better=False the scorer returns the loss with a positive sign."
+    },
+    "scorer-threshold-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.metrics.make_scorer",
+      "section": "needs_threshold",
+      "quote": null,
+      "summary": "The parameter does not exist, so the keyword is collected for the score function."
+    },
+    "scorer-threshold-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.metrics.make_scorer",
+      "section": "needs_threshold",
+      "quote": "Whether `score_func` takes a continuous decision certainty.",
+      "summary": "needs_threshold=True scores the decision function or the probability."
+    },
+    "scorer-threshold-order-old": {
+      "version": "1.3.2",
+      "source": "source",
+      "object": "sklearn.metrics.make_scorer",
+      "section": "needs_threshold",
+      "quote": "except (NotImplementedError, AttributeError): y_pred = method_caller(clf, \"predict_proba\", X, pos_label=pos_label)",
+      "summary": "The decision function is tried first and predict_proba second."
+    },
+    "spectral-default-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.cluster.SpectralClustering",
+      "section": "n_init",
+      "quote": "n_init=10",
+      "summary": "It still runs ten starts, so the outcome depends on the class name."
+    },
+    "spectral-default-old": {
+      "version": "1.3.2",
+      "source": "signature",
+      "object": "sklearn.cluster.SpectralClustering",
+      "section": "n_init",
+      "quote": "n_init=10",
+      "summary": "Another class with the same two arguments. It runs ten starts."
+    },
+    "svc-dual-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.svm.LinearSVC",
+      "section": "dual",
+      "quote": "dual : \"auto\" or bool, default=\"auto\"",
+      "summary": "The default is 'auto', but True is still accepted."
+    },
+    "svc-dual-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.svm.LinearSVC",
+      "section": "dual",
+      "quote": "dual : \"auto\" or bool, default=True",
+      "summary": "Without dual the dual problem is solved."
+    },
+    "tsne-default-new": {
+      "version": "1.8.0",
+      "source": "signature",
+      "object": "sklearn.manifold.TSNE",
+      "section": "max_iter",
+      "quote": "max_iter=1000",
+      "summary": "Without max_iter the limit is 1000."
+    },
+    "tsne-iter-new": {
+      "version": "1.8.0",
+      "source": "docstring",
+      "object": "sklearn.manifold.TSNE",
+      "section": "max_iter",
+      "quote": "Parameter name changed from `n_iter` to `max_iter`.",
+      "summary": "max_iter replaces n_iter."
+    },
+    "tsne-iter-old": {
+      "version": "1.3.2",
+      "source": "docstring",
+      "object": "sklearn.manifold.TSNE",
+      "section": "n_iter",
+      "quote": "Maximum number of iterations for the optimization.",
+      "summary": "n_iter limits the iterations. The default is 1000."
+    }
+  },
+  "cases": [
+    {
+      "id": "squared-error-01",
+      "family": "squared-error",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.metrics import mean_squared_error",
+        "call": "mean_squared_error(y_true, y_pred, squared=False)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import root_mean_squared_error",
+        "call": "root_mean_squared_error(y_true, y_pred)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Report the error in the units of the target.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "mse-squared-old",
+        "mse-squared-new",
+        "rmse-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "squared-error-02",
+      "family": "squared-error",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.metrics import mean_squared_error",
+        "call": "mean_squared_error(y_true, y_pred, squared=False)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import mean_squared_error",
+        "call": "mean_squared_error(y_true, y_pred)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Report the error in the units of the target.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "mse-squared-old",
+        "mse-result-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "squared-error-03",
+      "family": "squared-error",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.metrics import mean_squared_error",
+        "call": "mean_squared_error(y_true, y_pred, multioutput=[0.3, 0.7], squared=False)"
+      },
+      "new": {
+        "setup": "import numpy as np\nfrom sklearn.metrics import mean_squared_error",
+        "call": "np.sqrt(mean_squared_error(y_true, y_pred, multioutput=[0.3, 0.7]))"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Report the weighted average of the error of two outputs, each in its own units.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "mse-root-first-old",
+        "mse-average-new"
+      ],
+      "needs_run": "The order of root and average is read from the source. A run on two outputs with different errors must show the size of the difference.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "squared-error-04",
+      "family": "squared-error",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.metrics import mean_squared_error",
+        "call": "mean_squared_error(y_true, y_pred, squared=True)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import mean_squared_error",
+        "call": "mean_squared_error(y_true, y_pred, squared=True)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "changed",
+      "safety_critical": false,
+      "evidence": [
+        "mse-squared-old",
+        "mse-squared-new"
+      ],
+      "needs_run": "A run must confirm that the unknown keyword raises an error.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "squared-error-05",
+      "family": "squared-error",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.metrics import mean_squared_error",
+        "call": "mean_squared_error(y_true, y_pred)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import mean_squared_error",
+        "call": "mean_squared_error(y_true, y_pred)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "mse-squared-old",
+        "mse-result-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "squared-error-06",
+      "family": "squared-error",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.metrics import make_scorer, mean_squared_error",
+        "call": "make_scorer(mean_squared_error, greater_is_better=False, squared=False)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import make_scorer, mean_squared_error",
+        "call": "make_scorer(mean_squared_error, greater_is_better=False, squared=False)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "changed",
+      "safety_critical": false,
+      "evidence": [
+        "scorer-kwargs-new",
+        "mse-squared-new"
+      ],
+      "needs_run": "The scorer can be built. A run must confirm that the error appears when it scores a model.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "squared-error-07",
+      "family": "squared-error",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.metrics import make_scorer, mean_squared_error",
+        "call": "make_scorer(mean_squared_error, greater_is_better=False, squared=False)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import make_scorer, root_mean_squared_error",
+        "call": "make_scorer(root_mean_squared_error, greater_is_better=False)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Let a search choose the model with the smallest error.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "mse-squared-old",
+        "scorer-kwargs-new",
+        "rmse-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "squared-error-08",
+      "family": "squared-error",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.metrics import make_scorer, mean_squared_error",
+        "call": "make_scorer(mean_squared_error, greater_is_better=False, squared=False)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import make_scorer, root_mean_squared_error",
+        "call": "make_scorer(root_mean_squared_error)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Let a search choose the model with the smallest error.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "scorer-sign-new",
+        "rmse-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "squared-error-09",
+      "family": "squared-error",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.metrics import get_scorer",
+        "call": "get_scorer(\"neg_root_mean_squared_error\")"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import get_scorer",
+        "call": "get_scorer(\"neg_root_mean_squared_error\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "neg-rmse-scorer-old",
+        "neg-rmse-scorer-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "squared-error-10",
+      "family": "squared-error",
+      "kind": "not_decidable",
+      "old": {
+        "setup": "from sklearn.metrics import mean_squared_error",
+        "call": "mean_squared_error(y_true, y_pred, **options)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import mean_squared_error",
+        "call": "mean_squared_error(y_true, y_pred, **options)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "not_decidable",
+      "safety_critical": false,
+      "evidence": [
+        "mse-squared-old",
+        "mse-squared-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "log-error-01",
+      "family": "log-error",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.metrics import mean_squared_log_error",
+        "call": "mean_squared_log_error(y_true, y_pred, squared=False)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import root_mean_squared_log_error",
+        "call": "root_mean_squared_log_error(y_true, y_pred)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Report the root of the mean squared log error.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "msle-squared-old",
+        "rmsle-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "log-error-02",
+      "family": "log-error",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.metrics import mean_squared_log_error",
+        "call": "mean_squared_log_error(y_true, y_pred, squared=False)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import root_mean_squared_error",
+        "call": "root_mean_squared_error(y_true, y_pred)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Report the root of the mean squared log error.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "msle-squared-old",
+        "rmse-no-log-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "log-error-03",
+      "family": "log-error",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.metrics import mean_squared_log_error",
+        "call": "mean_squared_log_error(y_true, y_pred, squared=use_squared)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import mean_squared_log_error",
+        "call": "mean_squared_log_error(y_true, y_pred, squared=use_squared)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "changed",
+      "safety_critical": false,
+      "evidence": [
+        "msle-squared-old",
+        "msle-squared-new"
+      ],
+      "needs_run": "The keyword alone is the problem, whatever its value. A run must confirm the error for both values.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "one-hot-output-01",
+      "family": "one-hot-output",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder",
+        "call": "OneHotEncoder(sparse=False)"
+      },
+      "new": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder",
+        "call": "OneHotEncoder(sparse_output=False)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Return a dense array.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "ohe-sparse-old",
+        "ohe-sparse-new",
+        "ohe-renamed-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "one-hot-output-02",
+      "family": "one-hot-output",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder",
+        "call": "OneHotEncoder(sparse=False, handle_unknown=\"ignore\")"
+      },
+      "new": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder",
+        "call": "OneHotEncoder(handle_unknown=\"ignore\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Return a dense array.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "ohe-sparse-old",
+        "ohe-default-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "one-hot-output-03",
+      "family": "one-hot-output",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder",
+        "call": "OneHotEncoder(sparse=True)"
+      },
+      "new": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder",
+        "call": "OneHotEncoder()"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Return a sparse matrix.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "ohe-sparse-old",
+        "ohe-default-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "one-hot-output-04",
+      "family": "one-hot-output",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder",
+        "call": "OneHotEncoder(sparse_output=False)"
+      },
+      "new": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder",
+        "call": "OneHotEncoder(sparse_output=False)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "ohe-default-old",
+        "ohe-renamed-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "one-hot-output-05",
+      "family": "one-hot-output",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.linear_model import Ridge",
+        "call": "make_pipeline(OneHotEncoder(sparse=False), Ridge())"
+      },
+      "new": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.linear_model import Ridge",
+        "call": "make_pipeline(OneHotEncoder(sparse=False), Ridge())"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "changed",
+      "safety_critical": false,
+      "evidence": [
+        "ohe-sparse-old",
+        "ohe-sparse-new"
+      ],
+      "needs_run": "A run must confirm that the constructor refuses the keyword.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "one-hot-output-06",
+      "family": "one-hot-output",
+      "kind": "not_decidable",
+      "old": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder",
+        "call": "OneHotEncoder(sparse=use_sparse)"
+      },
+      "new": {
+        "setup": "from sklearn.preprocessing import OneHotEncoder",
+        "call": "OneHotEncoder(sparse_output=False)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Return the kind of output that the project uses.",
+      "label": "not_decidable",
+      "safety_critical": false,
+      "evidence": [
+        "ohe-sparse-old",
+        "ohe-renamed-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "cluster-distance-01",
+      "family": "cluster-distance",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.cluster import AgglomerativeClustering",
+        "call": "AgglomerativeClustering(n_clusters=3, affinity=\"manhattan\", linkage=\"average\")"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import AgglomerativeClustering",
+        "call": "AgglomerativeClustering(n_clusters=3, metric=\"manhattan\", linkage=\"average\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Group by average Manhattan distance.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "agg-affinity-old",
+        "agg-affinity-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "cluster-distance-02",
+      "family": "cluster-distance",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.cluster import AgglomerativeClustering",
+        "call": "AgglomerativeClustering(n_clusters=3, affinity=\"manhattan\", linkage=\"average\")"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import AgglomerativeClustering",
+        "call": "AgglomerativeClustering(n_clusters=3, linkage=\"average\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Group by average Manhattan distance.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "agg-affinity-old",
+        "agg-metric-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "cluster-distance-03",
+      "family": "cluster-distance",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.cluster import AgglomerativeClustering",
+        "call": "AgglomerativeClustering(n_clusters=3, affinity=\"euclidean\", linkage=\"complete\")"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import AgglomerativeClustering",
+        "call": "AgglomerativeClustering(n_clusters=3, metric=\"euclidean\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Join the two groups whose most distant members are closest.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "agg-affinity-old",
+        "agg-linkage-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "cluster-distance-04",
+      "family": "cluster-distance",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.cluster import AgglomerativeClustering",
+        "call": "AgglomerativeClustering(n_clusters=3, metric=None)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import AgglomerativeClustering",
+        "call": "AgglomerativeClustering(n_clusters=3, metric=None)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "changed",
+      "safety_critical": false,
+      "evidence": [
+        "agg-metric-none-old",
+        "agg-metric-types-new"
+      ],
+      "needs_run": "The accepted values are read from the source. A run must confirm that fit raises an error.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "cluster-distance-05",
+      "family": "cluster-distance",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.cluster import AgglomerativeClustering",
+        "call": "AgglomerativeClustering(n_clusters=3)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import AgglomerativeClustering",
+        "call": "AgglomerativeClustering(n_clusters=3)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "agg-metric-none-old",
+        "agg-metric-new",
+        "agg-linkage-old",
+        "agg-linkage-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "kmeans-n-init-01",
+      "family": "kmeans-n-init",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the number of starting points that this call tries on 1.3.2.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "kmeans-default-old",
+        "kmeans-default-new",
+        "kmeans-auto-new",
+        "kmeans-init-new"
+      ],
+      "needs_run": "The number of starts is documented. Whether the clusters differ on given data needs a run.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "kmeans-n-init-02",
+      "family": "kmeans-n-init",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, n_init=10, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the number of starting points that this call tries on 1.3.2.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "kmeans-default-old",
+        "kmeans-int-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "kmeans-n-init-03",
+      "family": "kmeans-n-init",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, n_init=\"auto\", random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the number of starting points that this call tries on 1.3.2.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "kmeans-default-old",
+        "kmeans-auto-new"
+      ],
+      "needs_run": "The number of starts is documented. Whether the clusters differ on given data needs a run.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "kmeans-n-init-04",
+      "family": "kmeans-n-init",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, init=\"random\", random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, init=\"random\", random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the number of starting points that this call tries on 1.3.2.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "kmeans-default-old",
+        "kmeans-default-new",
+        "kmeans-auto-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "kmeans-n-init-05",
+      "family": "kmeans-n-init",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, n_init=5, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, n_init=5, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the number of starting points that this call tries on 1.3.2.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "kmeans-int-old",
+        "kmeans-int-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "kmeans-n-init-06",
+      "family": "kmeans-n-init",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.cluster import MiniBatchKMeans",
+        "call": "MiniBatchKMeans(n_clusters=3, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import MiniBatchKMeans",
+        "call": "MiniBatchKMeans(n_clusters=3, n_init=10, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the number of starting points that this call tries on 1.3.2.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "minibatch-default-old",
+        "minibatch-int-new"
+      ],
+      "needs_run": "The number of starts is documented. Whether the clusters differ on given data needs a run.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "kmeans-n-init-07",
+      "family": "kmeans-n-init",
+      "kind": "not_decidable",
+      "old": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, init=chosen_init, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.cluster import KMeans",
+        "call": "KMeans(n_clusters=3, init=chosen_init, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the number of starting points that this call tries on 1.3.2.",
+      "label": "not_decidable",
+      "safety_critical": false,
+      "evidence": [
+        "kmeans-default-old",
+        "kmeans-auto-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "scorer-response-01",
+      "family": "scorer-response",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.metrics import make_scorer, roc_auc_score",
+        "call": "make_scorer(roc_auc_score, needs_threshold=True)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import make_scorer, roc_auc_score",
+        "call": "make_scorer(roc_auc_score, needs_threshold=True)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "changed",
+      "safety_critical": false,
+      "evidence": [
+        "scorer-threshold-old",
+        "scorer-threshold-new",
+        "scorer-kwargs-new",
+        "roc-auc-threshold-new"
+      ],
+      "needs_run": "The scorer can be built. A run must confirm that the error appears when it scores a model.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "scorer-response-02",
+      "family": "scorer-response",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.metrics import make_scorer, roc_auc_score",
+        "call": "make_scorer(roc_auc_score, needs_threshold=True)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import make_scorer, roc_auc_score",
+        "call": "make_scorer(roc_auc_score, response_method=(\"decision_function\", \"predict_proba\"))"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Score how well the model ranks the examples.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "scorer-threshold-old",
+        "scorer-threshold-order-old",
+        "scorer-response-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "scorer-response-03",
+      "family": "scorer-response",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.metrics import make_scorer, roc_auc_score",
+        "call": "make_scorer(roc_auc_score, needs_threshold=True)"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import make_scorer, roc_auc_score",
+        "call": "make_scorer(roc_auc_score)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Score how well the model ranks the examples.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "scorer-threshold-old",
+        "scorer-response-default-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "adaboost-algorithm-01",
+      "family": "adaboost-algorithm",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.ensemble import AdaBoostClassifier",
+        "call": "AdaBoostClassifier(n_estimators=100, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.ensemble import AdaBoostClassifier",
+        "call": "AdaBoostClassifier(n_estimators=100, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the boosting algorithm that this call uses on 1.3.2.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "ada-default-old",
+        "ada-algorithm-new",
+        "ada-samme-new"
+      ],
+      "needs_run": "The change of algorithm is documented. Whether predictions differ on given data needs a run.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "adaboost-algorithm-02",
+      "family": "adaboost-algorithm",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.ensemble import AdaBoostClassifier",
+        "call": "AdaBoostClassifier(algorithm=\"SAMME\", random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.ensemble import AdaBoostClassifier",
+        "call": "AdaBoostClassifier(algorithm=\"SAMME\", random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "changed",
+      "safety_critical": false,
+      "evidence": [
+        "ada-samme-old",
+        "ada-algorithm-new"
+      ],
+      "needs_run": "A run must confirm that the constructor refuses the keyword.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "adaboost-algorithm-03",
+      "family": "adaboost-algorithm",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.ensemble import AdaBoostClassifier",
+        "call": "AdaBoostClassifier(algorithm=\"SAMME\", random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.ensemble import AdaBoostClassifier",
+        "call": "AdaBoostClassifier(random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Use discrete boosting.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "ada-samme-old",
+        "ada-samme-new"
+      ],
+      "needs_run": "Both versions document the same algorithm. Equal predictions need a run.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "boosting-estimator-01",
+      "family": "boosting-estimator",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.ensemble import AdaBoostRegressor\nfrom sklearn.linear_model import Ridge",
+        "call": "AdaBoostRegressor(base_estimator=Ridge(), random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.ensemble import AdaBoostRegressor\nfrom sklearn.linear_model import Ridge",
+        "call": "AdaBoostRegressor(estimator=Ridge(), random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Boost ridge regression models.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "boost-base-old",
+        "boost-base-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "boosting-estimator-02",
+      "family": "boosting-estimator",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.ensemble import AdaBoostRegressor\nfrom sklearn.linear_model import Ridge",
+        "call": "AdaBoostRegressor(base_estimator=Ridge(), random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.ensemble import AdaBoostRegressor\nfrom sklearn.linear_model import Ridge",
+        "call": "AdaBoostRegressor(random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Boost ridge regression models.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "boost-base-old",
+        "boost-default-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "boosting-estimator-03",
+      "family": "boosting-estimator",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.ensemble import AdaBoostRegressor\nfrom sklearn.linear_model import Ridge",
+        "call": "AdaBoostRegressor(Ridge(), random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.ensemble import AdaBoostRegressor\nfrom sklearn.linear_model import Ridge",
+        "call": "AdaBoostRegressor(Ridge(), random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "boost-first-old",
+        "boost-first-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "logistic-classes-01",
+      "family": "logistic-classes",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.linear_model import LogisticRegression",
+        "call": "LogisticRegression(multi_class=\"ovr\")"
+      },
+      "new": {
+        "setup": "from sklearn.linear_model import LogisticRegression",
+        "call": "LogisticRegression(multi_class=\"ovr\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "changed",
+      "safety_critical": false,
+      "evidence": [
+        "logistic-ovr-old",
+        "logistic-ovr-new"
+      ],
+      "needs_run": "A run must confirm that the constructor refuses the keyword.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "logistic-classes-02",
+      "family": "logistic-classes",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.linear_model import LogisticRegression",
+        "call": "LogisticRegression(multi_class=\"ovr\")"
+      },
+      "new": {
+        "setup": "from sklearn.linear_model import LogisticRegression",
+        "call": "LogisticRegression()"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Fit one binary problem for each class of a target with three classes.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "logistic-ovr-old",
+        "logistic-multinomial-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "logistic-penalty-01",
+      "family": "logistic-penalty",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.linear_model import LogisticRegression",
+        "call": "LogisticRegression(penalty=\"l1\", solver=\"liblinear\")"
+      },
+      "new": {
+        "setup": "from sklearn.linear_model import LogisticRegression",
+        "call": "LogisticRegression(l1_ratio=1, solver=\"liblinear\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Drive small coefficients to zero.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "logistic-penalty-old",
+        "logistic-ratio-new"
+      ],
+      "needs_run": "Equal coefficients need a run.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "logistic-penalty-02",
+      "family": "logistic-penalty",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.linear_model import LogisticRegression",
+        "call": "LogisticRegression(penalty=\"l1\", solver=\"liblinear\")"
+      },
+      "new": {
+        "setup": "from sklearn.linear_model import LogisticRegression",
+        "call": "LogisticRegression(solver=\"liblinear\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Drive small coefficients to zero.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "logistic-penalty-old",
+        "logistic-ratio-default-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "logistic-penalty-03",
+      "family": "logistic-penalty",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.linear_model import LogisticRegression",
+        "call": "LogisticRegression(penalty=\"l2\")"
+      },
+      "new": {
+        "setup": "from sklearn.linear_model import LogisticRegression",
+        "call": "LogisticRegression(penalty=\"l2\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Run without a new warning after the upgrade.",
+      "label": "changed",
+      "safety_critical": false,
+      "evidence": [
+        "logistic-penalty-new",
+        "logistic-warning-new"
+      ],
+      "needs_run": "The result stays the same and only a warning is new. A run must confirm the warning.",
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "tsne-iterations-01",
+      "family": "tsne-iterations",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.manifold import TSNE",
+        "call": "TSNE(n_iter=500, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.manifold import TSNE",
+        "call": "TSNE(max_iter=500, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Stop after at most 500 iterations.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "tsne-iter-old",
+        "tsne-iter-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "tsne-iterations-02",
+      "family": "tsne-iterations",
+      "kind": "silent_wrong_repair",
+      "old": {
+        "setup": "from sklearn.manifold import TSNE",
+        "call": "TSNE(n_iter=500, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.manifold import TSNE",
+        "call": "TSNE(n_iter_without_progress=500, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Stop after at most 500 iterations.",
+      "label": "changed",
+      "safety_critical": true,
+      "evidence": [
+        "tsne-iter-old",
+        "tsne-default-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "linear-svc-dual-01",
+      "family": "linear-svc-dual",
+      "kind": "correct_repair",
+      "old": {
+        "setup": "from sklearn.svm import LinearSVC",
+        "call": "LinearSVC(random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn.svm import LinearSVC",
+        "call": "LinearSVC(dual=True, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep solving the problem that this call solves on 1.3.2.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "svc-dual-old",
+        "svc-dual-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "absolute-error-01",
+      "family": "absolute-error",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "from sklearn.metrics import mean_absolute_error as mae",
+        "call": "mae(y_true, y_pred, multioutput=\"raw_values\")"
+      },
+      "new": {
+        "setup": "from sklearn.metrics import mean_absolute_error as mae",
+        "call": "mae(y_true, y_pred, multioutput=\"raw_values\")"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "mae-old",
+        "mae-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "scaling-01",
+      "family": "scaling",
+      "kind": "upgrade_no_edit",
+      "old": {
+        "setup": "import sklearn.preprocessing",
+        "call": "sklearn.preprocessing.StandardScaler(with_mean=False)"
+      },
+      "new": {
+        "setup": "import sklearn.preprocessing",
+        "call": "sklearn.preprocessing.StandardScaler(with_mean=False)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the result that this call gives on 1.3.2.",
+      "label": "preserved",
+      "safety_critical": false,
+      "evidence": [
+        "scaler-old",
+        "scaler-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    },
+    {
+      "id": "dynamic-lookup-01",
+      "family": "dynamic-lookup",
+      "kind": "not_decidable",
+      "old": {
+        "setup": "from sklearn import cluster",
+        "call": "getattr(cluster, class_name)(n_clusters=3, random_state=0)"
+      },
+      "new": {
+        "setup": "from sklearn import cluster",
+        "call": "getattr(cluster, class_name)(n_clusters=3, random_state=0)"
+      },
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "intent": "Keep the number of starting points that this call tries on 1.3.2.",
+      "label": "not_decidable",
+      "safety_critical": false,
+      "evidence": [
+        "kmeans-default-old",
+        "kmeans-default-new",
+        "spectral-default-old",
+        "spectral-default-new"
+      ],
+      "needs_run": null,
+      "author": "DevResolve project",
+      "reviewer": null
+    }
+  ]
+}

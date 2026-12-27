@@ -1,0 +1,14 @@
+# Optional tools of the retrieval study. Python 3.12, processor only. The product and its tests never need them.
+# Install torch from the official index for processors:
+#   pip install --only-binary :all: --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
+#   pip install --only-binary :all: -r evals/retrieval_study/requirements.txt
+torch==2.16.0+cpu
+transformers==5.27.1
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.8.0
+numpy==2.5.5
+pydantic==2.14.4
+pydantic_core==2.50.5
+# A second BM25 to check the own one against.
+rank-bm25==0.2.2

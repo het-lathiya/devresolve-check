@@ -1,0 +1,38 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Install the package
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install -e .
+          # Only the training code needs scikit-learn. A copy without that code has no such file.
+          for extra in requirements-*.txt; do
+            if [ -f "$extra" ]; then .venv/bin/python -m pip install -r "$extra"; fi
+          done
+          .venv/bin/python -m pip check
+      - name: Tests
+        run: .venv/bin/python -m unittest discover -s tests -t . -v
+      - name: Benchmark
+        run: .venv/bin/python -m evals.benchmark --system catalog-comparison

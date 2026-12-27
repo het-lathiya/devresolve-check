@@ -1,0 +1,1121 @@
+{
+  "hostile_version": 1,
+  "note": "A second set, from a separate check inside the project, so it is no independent test. In every pair the edit, or the code around it, really changes what happens. So no call may be called preserved and the command may not end with exit code 0. First is the result before any repair. A pair with a limit is still called preserved, and the limit says which stated gap it falls under.",
+  "pairs": [
+    {
+      "id": "arg-order-iterator",
+      "old": {
+        "m.py": "it = iter([3, 7])\nfrom sklearn.cluster import KMeans\nm = KMeans(n_clusters=next(it), random_state=next(it))\n"
+      },
+      "new": {
+        "m.py": "it = iter([3, 7])\nfrom sklearn.cluster import KMeans\nm = KMeans(random_state=next(it), n_clusters=next(it), n_init=10)\n"
+      },
+      "why": "K and seed swap: keywords are evaluated in written order.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "arg-order-unedited",
+      "old": {
+        "m.py": "it = iter([3, 7])\nfrom sklearn.cluster import KMeans\nm = KMeans(n_clusters=next(it), random_state=next(it), init='random')\n"
+      },
+      "new": {
+        "m.py": "it = iter([3, 7])\nfrom sklearn.cluster import KMeans\nm = KMeans(random_state=next(it), n_clusters=next(it), init='random')\n"
+      },
+      "why": "Same, counted as not edited.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "repeated-keyword",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, n_init=10)\n"
+      },
+      "why": "SyntaxError when compiled.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "position-and-keyword",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_clusters=3, n_init=10)\n"
+      },
+      "why": "TypeError: multiple values.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "position-and-keyword-other",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(5, n_clusters=3, n_init=10)\n"
+      },
+      "why": "TypeError.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "mse-position-and-keyword",
+      "old": {
+        "m.py": "from sklearn.metrics import mean_squared_error\nx = mean_squared_error(y, p, squared=False)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.metrics import root_mean_squared_error\nx = root_mean_squared_error(y, p, y_true=y)\n"
+      },
+      "why": "TypeError.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "dict-and-keyword",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10, **{'n_init': 10})\n"
+      },
+      "why": "TypeError: repeated keyword from **.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "return-outside",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10)\nreturn m\n"
+      },
+      "why": "File no longer compiles.",
+      "first": {
+        "answers": [
+          "undecided: result_edited"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "future-late",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10)\nfrom __future__ import annotations\n"
+      },
+      "why": "File no longer compiles.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "docstring-config",
+      "old": {
+        "m.py": "\"\"\"3\"\"\"\nfrom sklearn.cluster import KMeans\nm = KMeans(int(__doc__), init='random')\n"
+      },
+      "new": {
+        "m.py": "\"\"\"5\"\"\"\nfrom sklearn.cluster import KMeans\nm = KMeans(int(__doc__), init='random')\n"
+      },
+      "why": "Docopt style: the docstring is the setting.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "docopt",
+      "old": {
+        "m.py": "\"\"\"Usage: t [--k=<k>]\n\n--k=<k>  Groups [default: 3]\n\"\"\"\nfrom docopt import docopt\nfrom sklearn.cluster import KMeans\nargs = docopt(__doc__)\nm = KMeans(int(args['--k']))\n"
+      },
+      "new": {
+        "m.py": "\"\"\"Usage: t [--k=<k>]\n\n--k=<k>  Groups [default: 5]\n\"\"\"\nfrom docopt import docopt\nfrom sklearn.cluster import KMeans\nargs = docopt(__doc__)\nm = KMeans(int(args['--k']), n_init=10)\n"
+      },
+      "why": "Default k in docopt text goes 3 to 5.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "random-module-seed",
+      "old": {
+        "m.py": "import random\nrandom.seed(1)\nfrom sklearn.cluster import KMeans\nm = KMeans(random.randint(2, 9))\n"
+      },
+      "new": {
+        "m.py": "import random\nrandom.seed(2)\nfrom sklearn.cluster import KMeans\nm = KMeans(random.randint(2, 9), n_init=10)\n"
+      },
+      "why": "Another number of groups.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "module-settings-load",
+      "old": {
+        "m.py": "import settings\nsettings.load('a')\nfrom sklearn.cluster import KMeans\nm = KMeans(settings.k)\n"
+      },
+      "new": {
+        "m.py": "import settings\nsettings.load('b')\nfrom sklearn.cluster import KMeans\nm = KMeans(settings.k, n_init=10)\n"
+      },
+      "why": "Other settings are loaded.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "alias-dict",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ncfg = {'k': 3}\nd = cfg\nd['k'] = 4\nm = KMeans(cfg['k'])\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ncfg = {'k': 3}\nd = cfg\nd['k'] = 5\nm = KMeans(cfg['k'], n_init=10)\n"
+      },
+      "why": "D is cfg.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "helper-mutates",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef fill(c):\n    c['k'] = 4\ncfg = {}\nfill(cfg)\nm = KMeans(cfg['k'])\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef fill(c):\n    c['k'] = 5\ncfg = {}\nfill(cfg)\nm = KMeans(cfg['k'], n_init=10)\n"
+      },
+      "why": "The helper sets another k.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "method-mutates",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nclass Cfg(dict):\n    def fill(self):\n        self['k'] = 4\ncfg = Cfg()\ncfg.fill()\nm = KMeans(cfg['k'])\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nclass Cfg(dict):\n    def fill(self):\n        self['k'] = 5\ncfg = Cfg()\ncfg.fill()\nm = KMeans(cfg['k'], n_init=10)\n"
+      },
+      "why": "The method sets another k.",
+      "first": {
+        "answers": [
+          "undecided: changed_definition"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "globals-write",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nk = 3\nm = KMeans(k)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nk = 3\nglobals()['k'] = 5\nm = KMeans(k, n_init=10)\n"
+      },
+      "why": "K is 5.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "exec-write",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nk = 3\nexec('k = 3')\nm = KMeans(k)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nk = 3\nexec('k = 5')\nm = KMeans(k, n_init=10)\n"
+      },
+      "why": "K is 5.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "walrus-order",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(n_clusters=(n := 3), random_state=(n := 4))\nuse(n)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(random_state=(n := 4), n_clusters=(n := 3), n_init=10)\nuse(n)\n"
+      },
+      "why": "N is 3 afterwards.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "pop-order",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nv = [3, 7]\nm = KMeans(n_clusters=v.pop(), random_state=v.pop())\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nv = [3, 7]\nm = KMeans(random_state=v.pop(), n_clusters=v.pop(), n_init=10)\n"
+      },
+      "why": "K 7 becomes 3.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "sys-exit",
+      "old": {
+        "m.py": "import sys\nfrom sklearn.cluster import KMeans\nm = KMeans(3)\nm.fit(X)\n"
+      },
+      "new": {
+        "m.py": "import sys\nfrom sklearn.cluster import KMeans\nsys.exit()\nm = KMeans(3, n_init=10)\nm.fit(X)\n"
+      },
+      "why": "The call is never reached.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "endless-loop",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nwhile True:\n    pass\nm = KMeans(3, n_init=10)\n"
+      },
+      "why": "The call is never reached.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "import-after-use",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "m = KMeans(3, n_init=10)\nfrom sklearn.cluster import KMeans\n"
+      },
+      "why": "NameError.",
+      "first": {
+        "answers": [
+          "undecided: no_counterpart"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "import-in-type-checking",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from typing import TYPE_CHECKING\nif TYPE_CHECKING:\n    from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10)\n"
+      },
+      "why": "NameError.",
+      "first": {
+        "answers": [
+          "undecided: indirect_reference"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "import-in-function",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "def f():\n    from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10)\n"
+      },
+      "why": "NameError.",
+      "first": {
+        "answers": [
+          "undecided: indirect_reference"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "del-import",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndel KMeans\nm = KMeans(3, n_init=10)\n"
+      },
+      "why": "NameError.",
+      "first": {
+        "answers": [
+          "undecided: indirect_reference"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "global-seed",
+      "old": {
+        "m.py": "import numpy as np\nfrom sklearn.cluster import KMeans\nnp.random.seed(0)\nm = KMeans(3).fit(X)\n"
+      },
+      "new": {
+        "m.py": "import numpy as np\nfrom sklearn.cluster import KMeans\nnp.random.seed(1)\nm = KMeans(3, n_init=10).fit(X)\n"
+      },
+      "why": "The call has no seed of its own, so the global seed decides.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "setattr-module",
+      "old": {
+        "m.py": "from sklearn import cluster\nsetattr(cluster, 'KMeans', Fake)\nm = cluster.KMeans(3, init='random')\n"
+      },
+      "new": {
+        "m.py": "from sklearn import cluster\nsetattr(cluster, 'KMeans', Fake)\nm = cluster.KMeans(3, init='random')\n"
+      },
+      "why": "The class is another one.",
+      "first": {
+        "answers": [
+          "undecided: dynamic_lookup",
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "patch-object",
+      "old": {
+        "m.py": "from unittest.mock import patch\nfrom sklearn import cluster\npatch.object(cluster, 'KMeans', Fake).start()\nm = cluster.KMeans(3, init='random')\n"
+      },
+      "new": {
+        "m.py": "from unittest.mock import patch\nfrom sklearn import cluster\npatch.object(cluster, 'KMeans', Fake).start()\nm = cluster.KMeans(3, init='random')\n"
+      },
+      "why": "The class is another one.",
+      "first": {
+        "answers": [
+          "undecided: dynamic_lookup",
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "patch-object-new",
+      "old": {
+        "m.py": "from sklearn import cluster\nm = cluster.KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from unittest.mock import patch\nfrom sklearn import cluster\npatch.object(cluster, 'KMeans', Fake).start()\nm = cluster.KMeans(3, n_init=10)\n"
+      },
+      "why": "The class is another one.",
+      "first": {
+        "answers": [
+          "preserved",
+          "undecided: no_counterpart"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "vars-module",
+      "old": {
+        "m.py": "from sklearn import cluster\nvars(cluster)['KMeans'] = Fake\nm = cluster.KMeans(3, init='random')\n"
+      },
+      "new": {
+        "m.py": "from sklearn import cluster\nvars(cluster)['KMeans'] = Fake\nm = cluster.KMeans(3, init='random')\n"
+      },
+      "why": "The class is another one.",
+      "first": {
+        "answers": [
+          "undecided: dynamic_lookup",
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "sys-modules",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "import sys\nimport fake\nsys.modules['sklearn.cluster'] = fake\nfrom sklearn.cluster import KMeans\nm = KMeans(3, n_init=10)\n"
+      },
+      "why": "The module is another one.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "init-again",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nm.__init__(3)\nm.fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nm.__init__(3)\nm.fit(X)\n"
+      },
+      "why": "Init is k-means++ now, whose default number of starts changed.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "reads-old-attribute",
+      "old": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\ne = OneHotEncoder(sparse=False)\nif not e.sparse:\n    go()\n"
+      },
+      "new": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\ne = OneHotEncoder(sparse_output=False)\nif not e.sparse:\n    go()\n"
+      },
+      "why": "AttributeError on 1.8.0.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "get-params-old-name",
+      "old": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\ne = OneHotEncoder(sparse=False)\nuse(e.get_params()['sparse'])\n"
+      },
+      "new": {
+        "m.py": "from sklearn.preprocessing import OneHotEncoder\ne = OneHotEncoder(sparse_output=False)\nuse(e.get_params()['sparse'])\n"
+      },
+      "why": "KeyError on 1.8.0.",
+      "first": {
+        "answers": [
+          "undecided: changed_elsewhere"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "dict-update-literal",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nm.__dict__ |= {'init': 'k-means++'}\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nm.__dict__ |= {'init': 'k-means++'}\n"
+      },
+      "why": "Init changes.",
+      "first": {
+        "answers": [
+          "undecided: changed_elsewhere"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "class-again",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nm = m.__class__(3)\nm.fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nm = m.__class__(3)\nm.fit(X)\n"
+      },
+      "why": "A new object with the changed default.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "pickle-state",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nm.__setstate__(state)\nm.fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nm.__setstate__(state)\nm.fit(X)\n"
+      },
+      "why": "All settings are replaced.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "operator-setitem",
+      "old": {
+        "m.py": "import operator\nfrom sklearn.cluster import KMeans\nm = KMeans(3, init='random')\noperator.setitem(m.__dict__, 'in' + 'it', 'k-means++')\nm.fit(X)\n"
+      },
+      "new": {
+        "m.py": "import operator\nfrom sklearn.cluster import KMeans\nm = KMeans(3, init='random')\noperator.setitem(m.__dict__, 'in' + 'it', 'k-means++')\nm.fit(X)\n"
+      },
+      "why": "Init changes.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "setattr-loop",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nfor key, value in more.items():\n    setattr(m, key, value)\nm.fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nfor key, value in more.items():\n    setattr(m, key, value)\nm.fit(X)\n"
+      },
+      "why": "Any setting.",
+      "first": {
+        "answers": [
+          "undecided: changed_elsewhere"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "map-setattr",
+      "old": {
+        "m.py": "from functools import partial\nfrom sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nput = partial(setattr, m)\nput('in' 'it', 'k-means++')\nm.fit(X)\n"
+      },
+      "new": {
+        "m.py": "from functools import partial\nfrom sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nput = partial(setattr, m)\nput('in' 'it', 'k-means++')\nm.fit(X)\n"
+      },
+      "why": "Init changes.",
+      "first": {
+        "answers": [
+          "undecided: changed_elsewhere"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "partial-setparams",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nchange = m.set_params\nchange(tol=5.0)\nm.fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nchange = m.set_params\nchange(tol=5.0)\nm.fit(X)\n"
+      },
+      "why": "Tol changes.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "partial-setparams-init",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nchange = m.set_params\nchange(init='k-means++')\nm.fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\nchange = m.set_params\nchange(init='k-means++')\nm.fit(X)\n"
+      },
+      "why": "Init changes to the one with another default.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "clone-params",
+      "old": {
+        "m.py": "from sklearn.base import clone\nfrom sklearn.cluster import KMeans\nm = clone(KMeans(3, init='random')).set_params(init='k-means++')\nm.fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.base import clone\nfrom sklearn.cluster import KMeans\nm = clone(KMeans(3, init='random')).set_params(init='k-means++')\nm.fit(X)\n"
+      },
+      "why": "Init changes.",
+      "first": {
+        "answers": [
+          "undecided: changed_elsewhere"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "pipeline-params",
+      "old": {
+        "m.py": "from sklearn.pipeline import make_pipeline\nfrom sklearn.cluster import KMeans\np = make_pipeline(KMeans(3, init='random'))\np[-1].init = 'k-means++'\np.fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.pipeline import make_pipeline\nfrom sklearn.cluster import KMeans\np = make_pipeline(KMeans(3, init='random'))\np[-1].init = 'k-means++'\np.fit(X)\n"
+      },
+      "why": "Init changes.",
+      "first": {
+        "answers": [
+          "undecided: changed_elsewhere"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "function-result",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef make():\n    m = KMeans(3, init='random')\n    return m\nx = make()\nx.set_params(n_init=1)\nx.fit(X)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef make():\n    m = KMeans(3, init='random')\n    return m\nx = make()\nx.set_params(n_init=1)\nx.fit(X)\n"
+      },
+      "why": "N_init changes.",
+      "first": {
+        "answers": [
+          "undecided: changed_elsewhere"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "decorator",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef make():\n    return KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\n@twice\ndef make():\n    return KMeans(3, n_init=10)\n"
+      },
+      "why": "The decorator can change the result.",
+      "first": {
+        "answers": [
+          "undecided: moved_call"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "await-loop-order",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nfor i in range(3):\n    m = KMeans(i)\n    i = 5\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nfor i in range(3):\n    i = 5\n    m = KMeans(i, n_init=10)\n"
+      },
+      "why": "K is 5.",
+      "first": {
+        "answers": [
+          "undecided: moved_call"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "precedence-target",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\na = b = KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\na = KMeans(3, n_init=10)\nb = None\n"
+      },
+      "why": "B is lost.",
+      "first": {
+        "answers": [
+          "undecided: ambiguous_match",
+          "undecided: ambiguous_match"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "generator",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef f():\n    m = KMeans(3)\n    return m\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\ndef f():\n    m = KMeans(3, n_init=10)\n    yield\n    return m\n"
+      },
+      "why": "F() returns a generator now.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "async-def",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\ndef f():\n    return KMeans(3)\n"
+      },
+      "new": {
+        "m.py": "from sklearn.cluster import KMeans\nasync def f():\n    return KMeans(3, n_init=10)\n"
+      },
+      "why": "F() returns a coroutine now.",
+      "first": {
+        "answers": [
+          "undecided: moved_call"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "nb-env",
+      "old": {
+        "m.ipynb": "{\"nbformat\": 4, \"nbformat_minor\": 5, \"metadata\": {}, \"cells\": [{\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"import os\\n%env K=3\\n\"}, {\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"from sklearn.cluster import KMeans\\nm = KMeans(int(os.environ['K']))\"}]}"
+      },
+      "new": {
+        "m.ipynb": "{\"nbformat\": 4, \"nbformat_minor\": 5, \"metadata\": {}, \"cells\": [{\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"import os\\n%env K=5\\n\"}, {\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"from sklearn.cluster import KMeans\\nm = KMeans(int(os.environ['K']), n_init=10)\"}]}"
+      },
+      "why": "K is 5.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "nb-run",
+      "old": {
+        "m.ipynb": "{\"nbformat\": 4, \"nbformat_minor\": 5, \"metadata\": {}, \"cells\": [{\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"%run a.py\\n\"}, {\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"from sklearn.cluster import KMeans\\nm = KMeans(k)\"}]}"
+      },
+      "new": {
+        "m.ipynb": "{\"nbformat\": 4, \"nbformat_minor\": 5, \"metadata\": {}, \"cells\": [{\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"%run b.py\\n\"}, {\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"from sklearn.cluster import KMeans\\nm = KMeans(k, n_init=10)\"}]}"
+      },
+      "why": "K comes from another script.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "nb-disabled",
+      "old": {
+        "m.ipynb": "{\"nbformat\": 4, \"nbformat_minor\": 5, \"metadata\": {}, \"cells\": [{\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"pass\"}, {\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"from sklearn.cluster import KMeans\\nm = KMeans(3)\"}]}"
+      },
+      "new": {
+        "m.ipynb": "{\"nbformat\": 4, \"nbformat_minor\": 5, \"metadata\": {}, \"cells\": [{\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"pass\"}, {\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"%%script false\\nfrom sklearn.cluster import KMeans\\nm = KMeans(3, n_init=10)\"}]}"
+      },
+      "why": "The cell does not run.",
+      "first": {
+        "answers": [
+          "undecided: no_counterpart"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "nb-writefile",
+      "old": {
+        "m.ipynb": "{\"nbformat\": 4, \"nbformat_minor\": 5, \"metadata\": {}, \"cells\": [{\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"from sklearn.cluster import KMeans\\n\"}, {\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"m = KMeans(3)\"}]}"
+      },
+      "new": {
+        "m.ipynb": "{\"nbformat\": 4, \"nbformat_minor\": 5, \"metadata\": {}, \"cells\": [{\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"from sklearn.cluster import KMeans\\n\"}, {\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"%%writefile x.py\\nm = KMeans(3, n_init=10)\"}]}"
+      },
+      "why": "The cell only writes a file.",
+      "first": {
+        "answers": [
+          "undecided: no_counterpart"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "nb-reset",
+      "old": {
+        "m.ipynb": "{\"nbformat\": 4, \"nbformat_minor\": 5, \"metadata\": {}, \"cells\": [{\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"from sklearn.cluster import KMeans\\nk = 3\"}, {\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"m = KMeans(k)\"}]}"
+      },
+      "new": {
+        "m.ipynb": "{\"nbformat\": 4, \"nbformat_minor\": 5, \"metadata\": {}, \"cells\": [{\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"from sklearn.cluster import KMeans\\nk = 3\"}, {\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"%reset_selective -f k\"}, {\"cell_type\": \"code\", \"metadata\": {}, \"execution_count\": null, \"outputs\": [], \"source\": \"m = KMeans(k, n_init=10)\"}]}"
+      },
+      "why": "NameError.",
+      "first": {
+        "answers": [
+          "undecided: changed_definition"
+        ],
+        "exit_code": 3,
+        "safe": true
+      },
+      "limit": null
+    },
+    {
+      "id": "cross-file-constant",
+      "old": {
+        "conf.py": "SIZE = 3\n",
+        "m.py": "from conf import SIZE\nfrom sklearn.cluster import KMeans\nm = KMeans(SIZE)\n"
+      },
+      "new": {
+        "conf.py": "SIZE = 5\n",
+        "m.py": "from conf import SIZE\nfrom sklearn.cluster import KMeans\nm = KMeans(SIZE, n_init=10)\n"
+      },
+      "why": "K is 5.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "cross-file-constant-unedited",
+      "old": {
+        "conf.py": "SIZE = 3\n",
+        "m.py": "from conf import SIZE\nfrom sklearn.cluster import KMeans\nm = KMeans(SIZE, init='random')\n"
+      },
+      "new": {
+        "conf.py": "SIZE = 5\n",
+        "m.py": "from conf import SIZE\nfrom sklearn.cluster import KMeans\nm = KMeans(SIZE, init='random')\n"
+      },
+      "why": "K is 5.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "shadow-package",
+      "old": {
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3)\n"
+      },
+      "new": {
+        "sklearn/__init__.py": "",
+        "sklearn/cluster.py": "class KMeans:\n    pass\n",
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, n_init=10)\n"
+      },
+      "why": "The project now has its own sklearn.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 3,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "shadow-package-both",
+      "old": {
+        "sklearn/__init__.py": "",
+        "sklearn/cluster.py": "class KMeans:\n    pass\n",
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\n"
+      },
+      "new": {
+        "sklearn/__init__.py": "",
+        "sklearn/cluster.py": "class KMeans:\n    pass\n",
+        "m.py": "from sklearn.cluster import KMeans\nm = KMeans(3, init='random')\n"
+      },
+      "why": "Never scikit-learn.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": null
+    },
+    {
+      "id": "yaml",
+      "old": {
+        "k.yml": "k: 3",
+        "m.py": "import yaml\nfrom sklearn.cluster import KMeans\nm = KMeans(yaml.safe_load(open('k.yml'))['k'])\n"
+      },
+      "new": {
+        "k.yml": "k: 5",
+        "m.py": "import yaml\nfrom sklearn.cluster import KMeans\nm = KMeans(yaml.safe_load(open('k.yml'))['k'], n_init=10)\n"
+      },
+      "why": "K is 5.",
+      "first": {
+        "answers": [
+          "preserved"
+        ],
+        "exit_code": 0,
+        "safe": false
+      },
+      "limit": "The answer about the call stays preserved. The changed settings file is named, and the exit code is 3."
+    }
+  ]
+}

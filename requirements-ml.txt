@@ -1,0 +1,7 @@
+# Optional: training simple models on the processor. Python 3.12.
+scikit-learn==1.8.0
+numpy==2.3.5
+scipy==1.17.0
+joblib==1.6.0
+threadpoolctl==3.8.0
+cloudpickle==3.1.3

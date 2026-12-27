@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devresolve"
+version = "0.1.0"
+description = "Reports scikit-learn calls that break or change between exactly 1.3.2 and 1.8.0."
+readme = "README.md"
+requires-python = "==3.12.*"
+# The same pin as requirements.txt. Reading a project needs no scikit-learn.
+dependencies = ["pydantic==2.12.5"]
+license = "MIT"
+license-files = ["LICENSE", "data/changelog/LICENSE-scikit-learn"]
+authors = [{ name = "Het Lathiya" }]
+classifiers = [
+    "Private :: Do Not Upload",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+devresolve = "devresolve.cli:main"
+
+# An installed package holds the checker only. The verifier, tests and studies run from this folder, after
+# python -m pip install -e .
+[tool.setuptools]
+include-package-data = false
+packages = ["devresolve", "devresolve.catalog", "devresolve.catalog.data"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+"devresolve.catalog.data" = "data/catalog"
+
+# The loader checks every tested entry against its saved run, so the runs are needed too.
+[tool.setuptools.package-data]
+"devresolve.catalog.data" = ["changes.json", "runs/*.json"]
