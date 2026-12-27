@@ -1,0 +1,31 @@
+{
+ "note": "Invented edits, notes of the training part and an invented pair, to try the prompts. None of them is a case of the study. The wanted answer is for the reader and is never sent.",
+ "judge": [
+  {
+   "id": "practice-3",
+   "wanted": "cannot tell",
+   "old": {"setup": "from sklearn.preprocessing import PolynomialFeatures", "call": "PolynomialFeatures(degree=2).fit_transform(X)"},
+   "new": {"setup": "from sklearn.preprocessing import PolynomialFeatures", "call": "PolynomialFeatures(degree=highest).fit_transform(X)"}
+  },
+  {
+   "id": "practice-1",
+   "wanted": "changed",
+   "old": {"setup": "from sklearn.decomposition import PCA", "call": "PCA(n_components=3, random_state=0).fit_transform(X)"},
+   "new": {"setup": "from sklearn.decomposition import PCA", "call": "PCA(n_components=4, random_state=0).fit_transform(X)"}
+  },
+  {
+   "id": "practice-2",
+   "wanted": "preserved",
+   "old": {"setup": "from sklearn.neighbors import KNeighborsClassifier", "call": "KNeighborsClassifier().fit(X, y).predict(Z)"},
+   "new": {"setup": "from sklearn.neighbors import KNeighborsClassifier", "call": "KNeighborsClassifier(n_neighbors=5, weights=\"uniform\").fit(X, y).predict(Z)"}
+  },
+  {
+   "id": "practice-4",
+   "wanted": "preserved",
+   "old": {"setup": "from sklearn.model_selection import train_test_split", "call": "train_test_split(X, y, test_size=0.25, random_state=0)"},
+   "new": {"setup": "from sklearn.model_selection import train_test_split", "call": "train_test_split(X, y, test_size=0.25, random_state=0)"}
+  }
+ ],
+ "notes": ["v1-2-0-linear-model-006", "v1-3-0-covariance-006", "v1-3-0-base-001"],
+ "search": "toy-sum-of-sizes"
+}

@@ -1,0 +1,20 @@
+{
+ "note": "Every wrong answer was read once inside the project, after the score. In 6 of them (q05, q06, q09, q15, q18 and q19) the agent gave the program an argument that is not in the code, such as `dual=True`, `algorithm=\"SAMME.R\"` or `n_init=\"auto\"`. In q06 and q18 this hid a new default, and in q09 and q15 it brought an error that the call of the question does not have. So 2 of the 3 dangerous errors came about in this way. The third is q05. There the program had other data than the question, and with the arguments of the code it shows no difference beyond chance, so its cause is the program. For q04 both comparisons were refused because of their inputs, and the answer then came from the documentation alone. For q24 no program was run. For q19 both replies said \"result changes\", which is right, but the text of a passage stood in the place of its id. It was longer than an id may be, so the answer could not be used. Its comparison was no proof either, because the added `metric_mds` made the call fail on 1.3.2. All 9 quotes that were not accepted have the same mix-up: the text of the passage, twice slightly changed, in the place of its id.",
+ "cases": {
+  "q04": "inputs",
+  "q05": "choice of the program",
+  "q06": "inputs",
+  "q09": "inputs",
+  "q15": "inputs",
+  "q18": "inputs",
+  "q19": "wording",
+  "q24": "choice of the program"
+ },
+ "wrong_in_our_list": {
+  "q07": {
+   "right_answer": "call fails",
+   "run_id": "9c7dc0d15e42f6d6",
+   "note": "The code of q07 passes `average=0`. The saved run behind our answer used `average=False` on 1.8.0, which is the repaired call. The code that drew the questions compared both inputs with `==`, and Python calls 0 and False equal. With `average=0` the call fails on 1.8.0, as another saved run shows. A strict comparison of all 21 runs finds no second case."
+  }
+ }
+}

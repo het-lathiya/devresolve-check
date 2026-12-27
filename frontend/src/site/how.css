@@ -1,0 +1,32 @@
+.how-steps { padding-block: 52px 68px; font-size: 18px; color: var(--soft); }
+.how-steps li { padding-block: 34px; display: grid; gap: 12px 40px; border-top: 1px solid var(--line); }
+.how-steps h2 { font-size: 26px; line-height: 1.2; letter-spacing: -.02em; color: var(--text); }
+.how-steps p { max-width: 680px; }
+.trace { display: grid; gap: 40px 72px; align-items: start; overflow-wrap: anywhere; }
+.trace h2, .trace strong { color: #fff; }
+.trace p { color: var(--dark-muted); }
+.trace > div > p { margin-top: 18px; }
+.trace-steps li { --fill: var(--on-dark-blue); position: relative; padding: 0 0 28px 36px; }
+.trace-steps li::before {
+  content: ''; position: absolute; left: 0; top: 6px; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--fill);
+}
+.trace-steps .trace-differs { --fill: var(--on-dark-orange); }
+.trace-steps .trace-end { --fill: #fff; }
+.trace-steps strong { font-size: 18px; font-weight: 700; }
+.trace-steps p { margin-top: 4px; font-size: 16px; }
+.trace-steps .trace-found { margin-top: 6px; font-size: 15px; font-weight: 600; color: var(--fill); }
+.trace-details { background: var(--dark-panel); border-color: var(--dark-line); }
+.trace-details > summary:hover { color: var(--on-dark-blue); }
+.trace-details dl { display: grid; gap: 10px; }
+.trace-details dt { font-size: 14px; color: var(--dark-muted); }
+.how-limits .h2 { line-height: 1.15; }
+.how-limits p { margin-top: 16px; max-width: 760px; font-size: 18px; color: var(--soft); }
+@media (min-width: 861px) {
+  .how-steps li { grid-template-columns: 340px minmax(0, 1fr); }
+  /* The steps stand beside the text and the details of the run. */
+  .trace { grid-template: auto 1fr / minmax(0, 5fr) minmax(0, 6fr); }
+  .trace-steps { grid-area: 1 / 2 / 3; }
+  .trace .h2 { font-size: 40px; }
+  .how-limits .h2 { font-size: 34px; }
+}

@@ -21,11 +21,15 @@ classifiers = [
 [project.scripts]
 devresolve = "devresolve.cli:main"
 
-# An installed package holds the checker only. The verifier, tests and studies run from this folder, after
+# An installed package is for the check only. The verifier, tests and studies run from this folder, after
 # python -m pip install -e .
 [tool.setuptools]
 include-package-data = false
-packages = ["devresolve", "devresolve.catalog", "devresolve.catalog.data"]
+packages = [
+  "devresolve", "devresolve.catalog", "devresolve.catalog.data",
+  # It also runs from this folder only, because it reads its data here and needs requirements-server.txt.
+  "devresolve_server",
+]
 
 [tool.setuptools.package-dir]
 "" = "src"

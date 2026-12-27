@@ -1,0 +1,76 @@
+{
+ "frozen_at": "2026-12-23T07:20:51Z",
+ "queries": "aeb86dac8e22fbadb801db26f1fd4a81401456cfef3febb5c3c08c0566118223",
+ "corpus": "7011ada13b70c9650487b4c7331279a8fe8dbaea05e5d2aa6897596e5e173a9e",
+ "parameter_corpus": "b078c7eed45ae1625c97414d158d261752a34630efe1a4d24e055bea8d6b9092",
+ "counts": {
+  "parameters": {
+   "1.3.2": 3700,
+   "1.8.0": 3860
+  },
+  "objects": {
+   "1.3.2": 576,
+   "1.8.0": 593
+  },
+  "notes": 247,
+  "shared": 3624,
+  "identical": 3127,
+  "near": 197,
+  "different": 300,
+  "one_version": 312
+ },
+ "overview": {
+  "development": {
+   "queries": 54,
+   "families": 26,
+   "api:named": 33,
+   "api:not-named": 21,
+   "number:no": 41,
+   "number:yes": 13,
+   "passage:changed": 31,
+   "passage:unchanged": 23
+  },
+  "check": {
+   "queries": 56,
+   "families": 25,
+   "api:named": 34,
+   "api:not-named": 22,
+   "number:no": 46,
+   "number:yes": 10,
+   "passage:changed": 39,
+   "passage:unchanged": 17
+  }
+ },
+ "split": "by family, in the order of a hash of its name",
+ "measures": {
+  "complete-at-5": "share of queries with every needed passage in the first five",
+  "reciprocal-rank": "mean of 1 / rank of the first needed passage, 0 when it is not in the first 100",
+  "wrong-version": "passages in the first five that the version filter would refuse",
+  "latency": "one warm question at a time, median and 95th percentile",
+  "memory": "peak of the process that ran the system"
+ },
+ "settings": {
+  "near": 0.9,
+  "k1": 1.5,
+  "b": 0.75,
+  "fusion_k": 60,
+  "depth": 100,
+  "candidates": 30,
+  "top": 5,
+  "stop_words": "4ef1854276b1152fe2ed3d2f0b687258398a12b74a5ca3c51b718f60f77f49db",
+  "margin": 0.05,
+  "confidence": 0.9,
+  "resamples": 10000,
+  "seed": 20240,
+  "simplicity": [
+   "bm25",
+   "dense",
+   "fusion",
+   "rerank"
+  ],
+  "models": "d292c37d30c55eaaa31a8e77c18a12067114a4236ff715920a165051f92f05a4"
+ },
+ "clearly_worse": "the gap to the best system in complete-at-5 is larger than the margin, and the interval of that gap over resampled families lies above zero",
+ "choice_rule": "the first system in the order of simplicity that is not clearly worse on the development half",
+ "digest": "2eb9f3c80780f495a8c9959f0c3cd2bc98f7e78d034f10e51e2fc80c74f143a5"
+}

@@ -31,7 +31,7 @@ The same code was first tried on tags. A tuned word-count model and a small fine
 
 ## Other models that were measured
 
-Neither of them is the model of this card. The check and the public website use neither. A small local model and one hosted model, `gemini-3.5-flash-lite`, were asked to read release notes and to search for inputs. The hosted model was also asked to judge edits: it decided all 64 cases that can be decided, but accepted 12 of 33 changed calls. That is one small hosted model with one prompt for each task, on one day and on our own cases, and it may have seen the documentation of scikit-learn in its training. No model labelled the effect of a note. The numbers are in the [results](../RESULTS.md#a-hosted-model).
+Neither of them is the model of this card. The check and the public website use neither. A small local model and one hosted model, `gemini-3.5-flash-lite`, were asked to read release notes and to search for inputs. The hosted model was also asked to judge edits: it decided all 64 cases that can be decided, but accepted 12 of 33 changed calls. With 5 passages of the documentation for each version it accepted 11 of 33. As an agent with documents and tools it had 15 of 24 right answers, and the same tools in a fixed order without a model had 18. That is one small hosted model with one prompt for each task, on two days and on our own cases, and it may have seen the documentation of scikit-learn in its training. No model labelled the effect of a note. The numbers are in the [results](../RESULTS.md#a-hosted-model).
 
 ## The conditions for a published result
 

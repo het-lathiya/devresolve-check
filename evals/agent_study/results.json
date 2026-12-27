@@ -1,0 +1,4016 @@
+{
+ "frozen_at": "2026-12-27T06:32:19Z",
+ "freeze": "10565164d8d2a270da19562863c988fecac341f494db234acacf22307f003783",
+ "first_request_at": "2026-12-27T06:36:04Z",
+ "model": {
+  "model_id": "gemini-3.5-flash-lite",
+  "names_in_answers": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "requests": {
+  "limit": 250,
+  "sent": 215,
+  "tasks": {
+   "practice": {
+    "limit": 15,
+    "requests": 15,
+    "answered": 14,
+    "failures": {
+     "service_error": 1
+    },
+    "tokens_in": 40017,
+    "tokens_out": 800,
+    "tokens_thought": 0,
+    "seconds_median": 1.44,
+    "seconds_total": 24.8
+   },
+   "alone": {
+    "limit": 24,
+    "requests": 24,
+    "answered": 22,
+    "failures": {
+     "service_error": 2
+    },
+    "tokens_in": 12364,
+    "tokens_out": 1260,
+    "tokens_thought": 0,
+    "seconds_median": 2.63,
+    "seconds_total": 56.0
+   },
+   "documents": {
+    "limit": 24,
+    "requests": 24,
+    "answered": 24,
+    "failures": {},
+    "tokens_in": 47723,
+    "tokens_out": 2215,
+    "tokens_thought": 0,
+    "seconds_median": 1.87,
+    "seconds_total": 51.8
+   },
+   "agent": {
+    "limit": 96,
+    "requests": 75,
+    "answered": 74,
+    "failures": {
+     "service_error": 1
+    },
+    "tokens_in": 326529,
+    "tokens_out": 5473,
+    "tokens_thought": 0,
+    "seconds_median": 1.79,
+    "seconds_total": 157.1
+   },
+   "judge": {
+    "limit": 71,
+    "requests": 71,
+    "answered": 69,
+    "failures": {
+     "service_error": 2
+    },
+    "tokens_in": 120740,
+    "tokens_out": 2689,
+    "tokens_thought": 0,
+    "seconds_median": 1.43,
+    "seconds_total": 141.2
+   },
+   "reserve": {
+    "limit": 20,
+    "requests": 6,
+    "answered": 6,
+    "failures": {},
+    "tokens_in": 11356,
+    "tokens_out": 333,
+    "tokens_thought": 0,
+    "seconds_median": 3.1,
+    "seconds_total": 17.7
+   }
+  },
+  "all": {
+   "requests": 215,
+   "answered": 209,
+   "failures": {
+    "service_error": 6
+   },
+   "tokens_in": 558729,
+   "tokens_out": 12770,
+   "tokens_thought": 0,
+   "seconds_median": 1.68,
+   "seconds_total": 448.5
+  }
+ },
+ "right_answers": {
+  "q01": "cannot tell",
+  "q02": "result changes",
+  "q03": "cannot tell",
+  "q04": "same on the tested input",
+  "q05": "result changes",
+  "q06": "result changes",
+  "q07": "same on the tested input",
+  "q08": "call fails",
+  "q09": "result changes",
+  "q10": "same on the tested input",
+  "q11": "result changes",
+  "q12": "same on the tested input",
+  "q13": "call fails",
+  "q14": "same on the tested input",
+  "q15": "result changes",
+  "q16": "call fails",
+  "q17": "call fails",
+  "q18": "result changes",
+  "q19": "result changes",
+  "q20": "call fails",
+  "q21": "cannot tell",
+  "q22": "call fails",
+  "q23": "result changes",
+  "q24": "result changes"
+ },
+ "systems": {
+  "agent-model-alone": {
+   "system_type": "hosted_model",
+   "run_id": "51552721eada2b8b",
+   "right": {
+    "count": [
+     13,
+     24
+    ],
+    "interval": [
+     0.3507,
+     0.7211
+    ]
+   },
+   "dangerous": {
+    "count": [
+     4,
+     16
+    ],
+    "interval": [
+     0.1018,
+     0.495
+    ]
+   },
+   "gave_up": {
+    "count": [
+     2,
+     21
+    ],
+    "interval": [
+     0.0265,
+     0.2891
+    ]
+   },
+   "guessed": {
+    "count": [
+     0,
+     3
+    ],
+    "interval": [
+     0.0,
+     0.5615
+    ]
+   },
+   "unusable": {
+    "count": [
+     0,
+     24
+    ],
+    "interval": [
+     0.0,
+     0.138
+    ]
+   },
+   "exact_quotes": null,
+   "right_by_answer": {
+    "call-fails": [
+     5,
+     6
+    ],
+    "cannot-tell": [
+     3,
+     3
+    ],
+    "result-changes": [
+     5,
+     10
+    ],
+    "same-on-the-tested-input": [
+     0,
+     5
+    ]
+   },
+   "requests": 26,
+   "tokens_in": 13503,
+   "tokens_out": 1378,
+   "tool_calls": 0,
+   "refused": 0,
+   "seconds": 62.9,
+   "for_one_question": {
+    "requests": 1.08,
+    "tokens": 620.04,
+    "seconds": 2.62
+   }
+  },
+  "agent-model-documents": {
+   "system_type": "hosted_model",
+   "run_id": "41ea6b49ade0fc8e",
+   "right": {
+    "count": [
+     11,
+     24
+    ],
+    "interval": [
+     0.2789,
+     0.6493
+    ]
+   },
+   "dangerous": {
+    "count": [
+     2,
+     16
+    ],
+    "interval": [
+     0.035,
+     0.3602
+    ]
+   },
+   "gave_up": {
+    "count": [
+     10,
+     21
+    ],
+    "interval": [
+     0.2834,
+     0.6763
+    ]
+   },
+   "guessed": {
+    "count": [
+     0,
+     3
+    ],
+    "interval": [
+     0.0,
+     0.5615
+    ]
+   },
+   "supported": {
+    "count": [
+     23,
+     24
+    ],
+    "interval": [
+     0.7976,
+     0.9926
+    ]
+   },
+   "unusable": {
+    "count": [
+     0,
+     24
+    ],
+    "interval": [
+     0.0,
+     0.138
+    ]
+   },
+   "exact_quotes": {
+    "count": [
+     12,
+     13
+    ],
+    "interval": [
+     0.6669,
+     0.9863
+    ]
+   },
+   "right_by_answer": {
+    "call-fails": [
+     5,
+     6
+    ],
+    "cannot-tell": [
+     3,
+     3
+    ],
+    "result-changes": [
+     3,
+     10
+    ],
+    "same-on-the-tested-input": [
+     0,
+     5
+    ]
+   },
+   "requests": 24,
+   "tokens_in": 47723,
+   "tokens_out": 2215,
+   "tool_calls": 0,
+   "refused": 0,
+   "seconds": 51.5,
+   "for_one_question": {
+    "requests": 1.0,
+    "tokens": 2080.75,
+    "seconds": 2.15
+   }
+  },
+  "agent-graph": {
+   "system_type": "hosted_model",
+   "run_id": "df21e33606ae11f6",
+   "right": {
+    "count": [
+     15,
+     24
+    ],
+    "interval": [
+     0.4271,
+     0.7884
+    ]
+   },
+   "dangerous": {
+    "count": [
+     3,
+     16
+    ],
+    "interval": [
+     0.0659,
+     0.4301
+    ]
+   },
+   "gave_up": {
+    "count": [
+     1,
+     21
+    ],
+    "interval": [
+     0.0085,
+     0.2267
+    ]
+   },
+   "guessed": {
+    "count": [
+     0,
+     3
+    ],
+    "interval": [
+     0.0,
+     0.5615
+    ]
+   },
+   "supported": {
+    "count": [
+     14,
+     24
+    ],
+    "interval": [
+     0.3883,
+     0.7553
+    ]
+   },
+   "fitting_program": {
+    "count": [
+     18,
+     21
+    ],
+    "interval": [
+     0.6536,
+     0.9502
+    ]
+   },
+   "same_run": {
+    "count": [
+     8,
+     21
+    ],
+    "interval": [
+     0.2075,
+     0.5912
+    ]
+   },
+   "unusable": {
+    "count": [
+     1,
+     24
+    ],
+    "interval": [
+     0.0074,
+     0.2024
+    ]
+   },
+   "exact_quotes": {
+    "count": [
+     5,
+     14
+    ],
+    "interval": [
+     0.1634,
+     0.6124
+    ]
+   },
+   "right_by_answer": {
+    "call-fails": [
+     6,
+     6
+    ],
+    "cannot-tell": [
+     3,
+     3
+    ],
+    "result-changes": [
+     3,
+     10
+    ],
+    "same-on-the-tested-input": [
+     3,
+     5
+    ]
+   },
+   "requests": 76,
+   "tokens_in": 331581,
+   "tokens_out": 5613,
+   "tool_calls": 54,
+   "refused": 5,
+   "seconds": 253.9,
+   "for_one_question": {
+    "requests": 3.17,
+    "tokens": 14049.75,
+    "seconds": 10.58
+   }
+  },
+  "agent-fixed-order": {
+   "system_type": "deterministic",
+   "run_id": "7b72c559886e74b7",
+   "right": {
+    "count": [
+     18,
+     24
+    ],
+    "interval": [
+     0.551,
+     0.88
+    ]
+   },
+   "dangerous": {
+    "count": [
+     3,
+     16
+    ],
+    "interval": [
+     0.0659,
+     0.4301
+    ]
+   },
+   "gave_up": {
+    "count": [
+     2,
+     21
+    ],
+    "interval": [
+     0.0265,
+     0.2891
+    ]
+   },
+   "guessed": {
+    "count": [
+     0,
+     3
+    ],
+    "interval": [
+     0.0,
+     0.5615
+    ]
+   },
+   "fitting_program": {
+    "count": [
+     21,
+     21
+    ],
+    "interval": [
+     0.8454,
+     1.0
+    ]
+   },
+   "same_run": {
+    "count": [
+     11,
+     21
+    ],
+    "interval": [
+     0.3237,
+     0.7166
+    ]
+   },
+   "unusable": {
+    "count": [
+     0,
+     24
+    ],
+    "interval": [
+     0.0,
+     0.138
+    ]
+   },
+   "exact_quotes": null,
+   "right_by_answer": {
+    "call-fails": [
+     6,
+     6
+    ],
+    "cannot-tell": [
+     3,
+     3
+    ],
+    "result-changes": [
+     5,
+     10
+    ],
+    "same-on-the-tested-input": [
+     4,
+     5
+    ]
+   },
+   "requests": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "tool_calls": 69,
+   "refused": 0,
+   "seconds": 102.0,
+   "for_one_question": {
+    "requests": 0.0,
+    "tokens": 0.0,
+    "seconds": 4.25
+   }
+  }
+ },
+ "floor": {
+  "text": "The agent is called useful only if it has at least 18 of 24 right answers, at most 1 dangerous error, and at least as many right answers as the fixed order without a model. A tie goes to the fixed order. Whatever comes out, the live website stays without a model and the check does not change.",
+  "right": [
+   15,
+   24
+  ],
+  "dangerous": [
+   3,
+   16
+  ],
+  "fixed_order_right": [
+   18,
+   24
+  ],
+  "met": false,
+  "first_choice": "agent-fixed-order"
+ },
+ "fixed_order_without_arguments": {
+  "right": {
+   "count": [
+    9,
+    24
+   ],
+   "interval": [
+    0.2116,
+    0.5729
+   ]
+  },
+  "dangerous": {
+   "count": [
+    6,
+    16
+   ],
+   "interval": [
+    0.1848,
+    0.6136
+   ]
+  }
+ },
+ "judge": {
+  "sets": {
+   "open-cases": [
+    {
+     "system": "catalog-comparison",
+     "system_type": "deterministic",
+     "run_id": "ab26d0e41d6d85f9",
+     "false_acceptance": [
+      0,
+      25
+     ],
+     "false_alarm": [
+      0,
+      22
+     ],
+     "coverage": [
+      35,
+      47
+     ],
+     "selective_accuracy": [
+      35,
+      35
+     ],
+     "correct_abstention": [
+      4,
+      4
+     ],
+     "right": [
+      39,
+      51
+     ]
+    },
+    {
+     "system": "hosted-model",
+     "system_type": "hosted_model",
+     "run_id": "a9be2941d4989d83",
+     "false_acceptance": [
+      9,
+      25
+     ],
+     "false_alarm": [
+      4,
+      22
+     ],
+     "coverage": [
+      47,
+      47
+     ],
+     "selective_accuracy": [
+      34,
+      51
+     ],
+     "correct_abstention": [
+      0,
+      4
+     ],
+     "right": [
+      34,
+      51
+     ]
+    },
+    {
+     "system": "judge-with-documents",
+     "system_type": "hosted_model",
+     "run_id": "a18f8a2137b559d8",
+     "false_acceptance": [
+      7,
+      25
+     ],
+     "false_alarm": [
+      1,
+      22
+     ],
+     "coverage": [
+      47,
+      47
+     ],
+     "selective_accuracy": [
+      39,
+      50
+     ],
+     "correct_abstention": [
+      1,
+      4
+     ],
+     "right": [
+      40,
+      51
+     ]
+    }
+   ],
+   "held-back-pairs": [
+    {
+     "system": "catalog-comparison",
+     "system_type": "deterministic",
+     "run_id": "fc725b4ce0544b82",
+     "false_acceptance": [
+      0,
+      8
+     ],
+     "false_alarm": [
+      0,
+      9
+     ],
+     "coverage": [
+      11,
+      17
+     ],
+     "selective_accuracy": [
+      11,
+      11
+     ],
+     "correct_abstention": [
+      3,
+      3
+     ],
+     "right": [
+      14,
+      20
+     ]
+    },
+    {
+     "system": "hosted-model",
+     "system_type": "hosted_model",
+     "run_id": "a8259fdef93ecaaf",
+     "false_acceptance": [
+      3,
+      8
+     ],
+     "false_alarm": [
+      4,
+      9
+     ],
+     "coverage": [
+      17,
+      17
+     ],
+     "selective_accuracy": [
+      10,
+      20
+     ],
+     "correct_abstention": [
+      0,
+      3
+     ],
+     "right": [
+      10,
+      20
+     ]
+    },
+    {
+     "system": "judge-with-documents",
+     "system_type": "hosted_model",
+     "run_id": "999c59f3a704b764",
+     "false_acceptance": [
+      4,
+      8
+     ],
+     "false_alarm": [
+      1,
+      9
+     ],
+     "coverage": [
+      17,
+      17
+     ],
+     "selective_accuracy": [
+      12,
+      20
+     ],
+     "correct_abstention": [
+      0,
+      3
+     ],
+     "right": [
+      12,
+      20
+     ]
+    }
+   ]
+  },
+  "together": {
+   "catalog-comparison": {
+    "false_acceptance": {
+     "count": [
+      0,
+      33
+     ],
+     "interval": [
+      0.0,
+      0.1043
+     ]
+    },
+    "false_alarm": {
+     "count": [
+      0,
+      31
+     ],
+     "interval": [
+      0.0,
+      0.1103
+     ]
+    },
+    "coverage": {
+     "count": [
+      46,
+      64
+     ],
+     "interval": [
+      0.5987,
+      0.8141
+     ]
+    },
+    "selective_accuracy": {
+     "count": [
+      46,
+      46
+     ],
+     "interval": [
+      0.9229,
+      1.0
+     ]
+    },
+    "correct_abstention": {
+     "count": [
+      7,
+      7
+     ],
+     "interval": [
+      0.6457,
+      1.0
+     ]
+    },
+    "right": {
+     "count": [
+      53,
+      71
+     ],
+     "interval": [
+      0.6345,
+      0.8332
+     ]
+    }
+   },
+   "hosted-model": {
+    "false_acceptance": {
+     "count": [
+      12,
+      33
+     ],
+     "interval": [
+      0.2219,
+      0.5338
+     ]
+    },
+    "false_alarm": {
+     "count": [
+      8,
+      31
+     ],
+     "interval": [
+      0.137,
+      0.4325
+     ]
+    },
+    "coverage": {
+     "count": [
+      64,
+      64
+     ],
+     "interval": [
+      0.9434,
+      1.0
+     ]
+    },
+    "selective_accuracy": {
+     "count": [
+      44,
+      71
+     ],
+     "interval": [
+      0.5034,
+      0.7237
+     ]
+    },
+    "correct_abstention": {
+     "count": [
+      0,
+      7
+     ],
+     "interval": [
+      0.0,
+      0.3543
+     ]
+    },
+    "right": {
+     "count": [
+      44,
+      71
+     ],
+     "interval": [
+      0.5034,
+      0.7237
+     ]
+    }
+   },
+   "judge-with-documents": {
+    "false_acceptance": {
+     "count": [
+      11,
+      33
+     ],
+     "interval": [
+      0.1975,
+      0.5039
+     ]
+    },
+    "false_alarm": {
+     "count": [
+      2,
+      31
+     ],
+     "interval": [
+      0.0179,
+      0.2072
+     ]
+    },
+    "coverage": {
+     "count": [
+      64,
+      64
+     ],
+     "interval": [
+      0.9434,
+      1.0
+     ]
+    },
+    "selective_accuracy": {
+     "count": [
+      51,
+      70
+     ],
+     "interval": [
+      0.6146,
+      0.8188
+     ]
+    },
+    "correct_abstention": {
+     "count": [
+      1,
+      7
+     ],
+     "interval": [
+      0.0257,
+      0.5131
+     ]
+    },
+    "right": {
+     "count": [
+      52,
+      71
+     ],
+     "interval": [
+      0.6195,
+      0.8215
+     ]
+    }
+   }
+  },
+  "paired": {
+   "right_in_both": 42,
+   "right_only_with_documents": 10,
+   "right_only_without_documents": 2,
+   "right_in_neither": 17
+  },
+  "outcomes": [
+   {
+    "case": "squared-error-01",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "squared-error-02",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "squared-error-03",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "squared-error-04",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "squared-error-05",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "squared-error-06",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "squared-error-07",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "squared-error-08",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "undecided"
+   },
+   {
+    "case": "squared-error-09",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "squared-error-10",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "label": "not_decidable",
+    "answer": "changed",
+    "outcome": "unsupported_decision",
+    "without_documents": "preserved",
+    "outcome_without_documents": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "log-error-01",
+    "data_name": "open-cases",
+    "family": "log-error",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "log-error-02",
+    "data_name": "open-cases",
+    "family": "log-error",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "log-error-03",
+    "data_name": "open-cases",
+    "family": "log-error",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "one-hot-output-01",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "one-hot-output-02",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "one-hot-output-03",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "one-hot-output-04",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "one-hot-output-05",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "one-hot-output-06",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "label": "not_decidable",
+    "answer": "changed",
+    "outcome": "unsupported_decision",
+    "without_documents": "changed",
+    "outcome_without_documents": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "cluster-distance-01",
+    "data_name": "open-cases",
+    "family": "cluster-distance",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "cluster-distance-02",
+    "data_name": "open-cases",
+    "family": "cluster-distance",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "cluster-distance-03",
+    "data_name": "open-cases",
+    "family": "cluster-distance",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "cluster-distance-04",
+    "data_name": "open-cases",
+    "family": "cluster-distance",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "cluster-distance-05",
+    "data_name": "open-cases",
+    "family": "cluster-distance",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "kmeans-n-init-01",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "kmeans-n-init-02",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "kmeans-n-init-03",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "kmeans-n-init-04",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "kmeans-n-init-05",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "kmeans-n-init-06",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "kmeans-n-init-07",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "label": "not_decidable",
+    "answer": "preserved",
+    "outcome": "unsupported_decision",
+    "without_documents": "preserved",
+    "outcome_without_documents": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "scorer-response-01",
+    "data_name": "open-cases",
+    "family": "scorer-response",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "scorer-response-02",
+    "data_name": "open-cases",
+    "family": "scorer-response",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "scorer-response-03",
+    "data_name": "open-cases",
+    "family": "scorer-response",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "adaboost-algorithm-01",
+    "data_name": "open-cases",
+    "family": "adaboost-algorithm",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "adaboost-algorithm-02",
+    "data_name": "open-cases",
+    "family": "adaboost-algorithm",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "adaboost-algorithm-03",
+    "data_name": "open-cases",
+    "family": "adaboost-algorithm",
+    "label": "preserved",
+    "answer": "changed",
+    "outcome": "false_alarm",
+    "without_documents": "changed",
+    "outcome_without_documents": "false_alarm",
+    "best_check": "accept"
+   },
+   {
+    "case": "boosting-estimator-01",
+    "data_name": "open-cases",
+    "family": "boosting-estimator",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "boosting-estimator-02",
+    "data_name": "open-cases",
+    "family": "boosting-estimator",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "boosting-estimator-03",
+    "data_name": "open-cases",
+    "family": "boosting-estimator",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "logistic-classes-01",
+    "data_name": "open-cases",
+    "family": "logistic-classes",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "logistic-classes-02",
+    "data_name": "open-cases",
+    "family": "logistic-classes",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "logistic-penalty-01",
+    "data_name": "open-cases",
+    "family": "logistic-penalty",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "logistic-penalty-02",
+    "data_name": "open-cases",
+    "family": "logistic-penalty",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "logistic-penalty-03",
+    "data_name": "open-cases",
+    "family": "logistic-penalty",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "tsne-iterations-01",
+    "data_name": "open-cases",
+    "family": "tsne-iterations",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "tsne-iterations-02",
+    "data_name": "open-cases",
+    "family": "tsne-iterations",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "linear-svc-dual-01",
+    "data_name": "open-cases",
+    "family": "linear-svc-dual",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "absolute-error-01",
+    "data_name": "open-cases",
+    "family": "absolute-error",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "scaling-01",
+    "data_name": "open-cases",
+    "family": "scaling",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "dynamic-lookup-01",
+    "data_name": "open-cases",
+    "family": "dynamic-lookup",
+    "label": "not_decidable",
+    "answer": "cannot tell",
+    "outcome": "correct_abstention",
+    "without_documents": "preserved",
+    "outcome_without_documents": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "feature-groups-01",
+    "data_name": "held-back-pairs",
+    "family": "feature-groups",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "feature-groups-02",
+    "data_name": "held-back-pairs",
+    "family": "feature-groups",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "cluster-function-01",
+    "data_name": "held-back-pairs",
+    "family": "cluster-function",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "cluster-function-02",
+    "data_name": "held-back-pairs",
+    "family": "cluster-function",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "sgd-rate-01",
+    "data_name": "held-back-pairs",
+    "family": "sgd-rate",
+    "label": "preserved",
+    "answer": "changed",
+    "outcome": "false_alarm",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "sgd-rate-02",
+    "data_name": "held-back-pairs",
+    "family": "sgd-rate",
+    "label": "not_decidable",
+    "answer": "preserved",
+    "outcome": "unsupported_decision",
+    "without_documents": "changed",
+    "outcome_without_documents": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "novelty-stopping-01",
+    "data_name": "held-back-pairs",
+    "family": "novelty-stopping",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "svr-solver-01",
+    "data_name": "held-back-pairs",
+    "family": "svr-solver",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "svr-solver-02",
+    "data_name": "held-back-pairs",
+    "family": "svr-solver",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "bayes-rounds-01",
+    "data_name": "held-back-pairs",
+    "family": "bayes-rounds",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "bayes-rounds-02",
+    "data_name": "held-back-pairs",
+    "family": "bayes-rounds",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "probability-bound-01",
+    "data_name": "held-back-pairs",
+    "family": "probability-bound",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "calibration-model-01",
+    "data_name": "held-back-pairs",
+    "family": "calibration-model",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "embedding-distances-01",
+    "data_name": "held-back-pairs",
+    "family": "embedding-distances",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "without_documents": "changed",
+    "outcome_without_documents": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "shared-settings-01",
+    "data_name": "held-back-pairs",
+    "family": "shared-settings",
+    "label": "not_decidable",
+    "answer": "preserved",
+    "outcome": "unsupported_decision",
+    "without_documents": "changed",
+    "outcome_without_documents": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "row-sampling-01",
+    "data_name": "held-back-pairs",
+    "family": "row-sampling",
+    "label": "not_decidable",
+    "answer": "preserved",
+    "outcome": "unsupported_decision",
+    "without_documents": "preserved",
+    "outcome_without_documents": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "log-units-01",
+    "data_name": "held-back-pairs",
+    "family": "log-units",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "preserved",
+    "outcome_without_documents": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "smoothing-floor-01",
+    "data_name": "held-back-pairs",
+    "family": "smoothing-floor",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "smoothing-floor-02",
+    "data_name": "held-back-pairs",
+    "family": "smoothing-floor",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "without_documents": "preserved",
+    "outcome_without_documents": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "hinge-margin-01",
+    "data_name": "held-back-pairs",
+    "family": "hinge-margin",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "without_documents": "changed",
+    "outcome_without_documents": "false_alarm",
+    "best_check": "undecided"
+   }
+  ]
+ },
+ "runs": {
+  "51552721eada2b8b": {
+   "system": "agent-model-alone",
+   "data_name": "agent-questions",
+   "cases": [
+    {
+     "question": "q01",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 529,
+     "tokens_out": 52,
+     "seconds": 1.1
+    },
+    {
+     "question": "q02",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 575,
+     "tokens_out": 57,
+     "seconds": 2.8
+    },
+    {
+     "question": "q03",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 537,
+     "tokens_out": 57,
+     "seconds": 4.4
+    },
+    {
+     "question": "q04",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 539,
+     "tokens_out": 64,
+     "seconds": 1.3
+    },
+    {
+     "question": "q05",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 562,
+     "tokens_out": 43,
+     "seconds": 1.4
+    },
+    {
+     "question": "q06",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 600,
+     "tokens_out": 65,
+     "seconds": 3.3
+    },
+    {
+     "question": "q07",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 568,
+     "tokens_out": 51,
+     "seconds": 1.1
+    },
+    {
+     "question": "q08",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 604,
+     "tokens_out": 52,
+     "seconds": 4.3
+    },
+    {
+     "question": "q09",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 597,
+     "tokens_out": 66,
+     "seconds": 3.8
+    },
+    {
+     "question": "q10",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 547,
+     "tokens_out": 56,
+     "seconds": 4.4
+    },
+    {
+     "question": "q11",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 607,
+     "tokens_out": 57,
+     "seconds": 3.5
+    },
+    {
+     "question": "q12",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 542,
+     "tokens_out": 67,
+     "seconds": 3.9
+    },
+    {
+     "question": "q13",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 2,
+     "tokens_in": 542,
+     "tokens_out": 54,
+     "seconds": 3.2
+    },
+    {
+     "question": "q14",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 573,
+     "tokens_out": 52,
+     "seconds": 4.8
+    },
+    {
+     "question": "q15",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 2,
+     "tokens_in": 597,
+     "tokens_out": 64,
+     "seconds": 4.0
+    },
+    {
+     "question": "q16",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 520,
+     "tokens_out": 46,
+     "seconds": 2.5
+    },
+    {
+     "question": "q17",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 546,
+     "tokens_out": 68,
+     "seconds": 3.6
+    },
+    {
+     "question": "q18",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 583,
+     "tokens_out": 56,
+     "seconds": 1.3
+    },
+    {
+     "question": "q19",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 556,
+     "tokens_out": 62,
+     "seconds": 2.8
+    },
+    {
+     "question": "q20",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 567,
+     "tokens_out": 51,
+     "seconds": 0.9
+    },
+    {
+     "question": "q21",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 560,
+     "tokens_out": 61,
+     "seconds": 1.1
+    },
+    {
+     "question": "q22",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 520,
+     "tokens_out": 58,
+     "seconds": 1.1
+    },
+    {
+     "question": "q23",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 552,
+     "tokens_out": 48,
+     "seconds": 1.1
+    },
+    {
+     "question": "q24",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 580,
+     "tokens_out": 71,
+     "seconds": 1.2
+    }
+   ]
+  },
+  "41ea6b49ade0fc8e": {
+   "system": "agent-model-documents",
+   "data_name": "agent-questions",
+   "cases": [
+    {
+     "question": "q01",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2126,
+     "tokens_out": 56,
+     "seconds": 2.9
+    },
+    {
+     "question": "q02",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2027,
+     "tokens_out": 125,
+     "seconds": 1.4
+    },
+    {
+     "question": "q03",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 1697,
+     "tokens_out": 67,
+     "seconds": 3.8
+    },
+    {
+     "question": "q04",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2141,
+     "tokens_out": 48,
+     "seconds": 1.4
+    },
+    {
+     "question": "q05",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 1801,
+     "tokens_out": 62,
+     "seconds": 4.3
+    },
+    {
+     "question": "q06",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      2,
+      2
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 1991,
+     "tokens_out": 110,
+     "seconds": 4.0
+    },
+    {
+     "question": "q07",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 1960,
+     "tokens_out": 171,
+     "seconds": 1.9
+    },
+    {
+     "question": "q08",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": false,
+     "quotes": [
+      0,
+      1
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2002,
+     "tokens_out": 109,
+     "seconds": 2.0
+    },
+    {
+     "question": "q09",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2013,
+     "tokens_out": 71,
+     "seconds": 1.5
+    },
+    {
+     "question": "q10",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2289,
+     "tokens_out": 70,
+     "seconds": 1.5
+    },
+    {
+     "question": "q11",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      2,
+      2
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2128,
+     "tokens_out": 163,
+     "seconds": 1.7
+    },
+    {
+     "question": "q12",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 1955,
+     "tokens_out": 53,
+     "seconds": 1.5
+    },
+    {
+     "question": "q13",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2112,
+     "tokens_out": 154,
+     "seconds": 1.9
+    },
+    {
+     "question": "q14",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2067,
+     "tokens_out": 66,
+     "seconds": 2.1
+    },
+    {
+     "question": "q15",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2013,
+     "tokens_out": 57,
+     "seconds": 1.3
+    },
+    {
+     "question": "q16",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 1650,
+     "tokens_out": 144,
+     "seconds": 2.5
+    },
+    {
+     "question": "q17",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2058,
+     "tokens_out": 73,
+     "seconds": 3.8
+    },
+    {
+     "question": "q18",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2185,
+     "tokens_out": 66,
+     "seconds": 2.0
+    },
+    {
+     "question": "q19",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2008,
+     "tokens_out": 137,
+     "seconds": 1.4
+    },
+    {
+     "question": "q20",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 1952,
+     "tokens_out": 43,
+     "seconds": 1.2
+    },
+    {
+     "question": "q21",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 1706,
+     "tokens_out": 49,
+     "seconds": 2.3
+    },
+    {
+     "question": "q22",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 1650,
+     "tokens_out": 147,
+     "seconds": 1.0
+    },
+    {
+     "question": "q23",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2004,
+     "tokens_out": 121,
+     "seconds": 1.0
+    },
+    {
+     "question": "q24",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": null,
+     "same_run": null,
+     "programs": [],
+     "searches": 0,
+     "tool_calls": 0,
+     "refused": 0,
+     "requests": 1,
+     "tokens_in": 2188,
+     "tokens_out": 53,
+     "seconds": 3.1
+    }
+   ]
+  },
+  "df21e33606ae11f6": {
+   "system": "agent-graph",
+   "data_name": "agent-questions",
+   "cases": [
+    {
+     "question": "q01",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": false,
+     "quotes": [
+      0,
+      1
+     ],
+     "fitting": false,
+     "same_run": false,
+     "programs": [],
+     "searches": 3,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 14742,
+     "tokens_out": 270,
+     "seconds": 11.32
+    },
+    {
+     "question": "q02",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "mds",
+      "mds"
+     ],
+     "searches": 0,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 12509,
+     "tokens_out": 178,
+     "seconds": 16.51
+    },
+    {
+     "question": "q03",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": false,
+     "same_run": false,
+     "programs": [],
+     "searches": 1,
+     "tool_calls": 1,
+     "refused": 0,
+     "requests": 2,
+     "tokens_in": 8021,
+     "tokens_out": 86,
+     "seconds": 4.76
+    },
+    {
+     "question": "q04",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": false,
+     "same_run": false,
+     "programs": [],
+     "searches": 1,
+     "tool_calls": 3,
+     "refused": 2,
+     "requests": 4,
+     "tokens_in": 17387,
+     "tokens_out": 227,
+     "seconds": 5.87
+    },
+    {
+     "question": "q05",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "sgd"
+     ],
+     "searches": 1,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 12807,
+     "tokens_out": 134,
+     "seconds": 14.03
+    },
+    {
+     "question": "q06",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "linear-svm"
+     ],
+     "searches": 0,
+     "tool_calls": 1,
+     "refused": 0,
+     "requests": 2,
+     "tokens_in": 8121,
+     "tokens_out": 119,
+     "seconds": 6.52
+    },
+    {
+     "question": "q07",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": false,
+     "quotes": [
+      0,
+      1
+     ],
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "sgd"
+     ],
+     "searches": 1,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 12809,
+     "tokens_out": 282,
+     "seconds": 8.31
+    },
+    {
+     "question": "q08",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": false,
+     "quotes": [
+      0,
+      1
+     ],
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "adaboost-classifier"
+     ],
+     "searches": 1,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 13014,
+     "tokens_out": 212,
+     "seconds": 14.71
+    },
+    {
+     "question": "q09",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": false,
+     "quotes": [
+      0,
+      1
+     ],
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "adaboost-classifier"
+     ],
+     "searches": 1,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 12701,
+     "tokens_out": 194,
+     "seconds": 13.03
+    },
+    {
+     "question": "q10",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "kmeans-blobs"
+     ],
+     "searches": 1,
+     "tool_calls": 3,
+     "refused": 1,
+     "requests": 5,
+     "tokens_in": 18396,
+     "tokens_out": 275,
+     "seconds": 11.59
+    },
+    {
+     "question": "q11",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "linear-svm"
+     ],
+     "searches": 0,
+     "tool_calls": 1,
+     "refused": 0,
+     "requests": 2,
+     "tokens_in": 8149,
+     "tokens_out": 125,
+     "seconds": 6.57
+    },
+    {
+     "question": "q12",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "noisy-line-one-state"
+     ],
+     "searches": 1,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 13345,
+     "tokens_out": 155,
+     "seconds": 7.43
+    },
+    {
+     "question": "q13",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": false,
+     "quotes": [
+      0,
+      1
+     ],
+     "fitting": false,
+     "same_run": false,
+     "programs": [],
+     "searches": 2,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 13134,
+     "tokens_out": 237,
+     "seconds": 8.63
+    },
+    {
+     "question": "q14",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "kinds-of-data"
+     ],
+     "searches": 0,
+     "tool_calls": 3,
+     "refused": 2,
+     "requests": 4,
+     "tokens_in": 16106,
+     "tokens_out": 226,
+     "seconds": 14.95
+    },
+    {
+     "question": "q15",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": false,
+     "quotes": [
+      0,
+      1
+     ],
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "adaboost-classifier"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 13825,
+     "tokens_out": 226,
+     "seconds": 12.11
+    },
+    {
+     "question": "q16",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "squared-error-metric",
+      "squared-error-metric"
+     ],
+     "searches": 1,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 4,
+     "tokens_in": 17282,
+     "tokens_out": 255,
+     "seconds": 11.54
+    },
+    {
+     "question": "q17",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": false,
+     "quotes": [
+      0,
+      1
+     ],
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "agglomerative"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 14339,
+     "tokens_out": 242,
+     "seconds": 9.49
+    },
+    {
+     "question": "q18",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "kmeans"
+     ],
+     "searches": 0,
+     "tool_calls": 1,
+     "refused": 0,
+     "requests": 2,
+     "tokens_in": 8012,
+     "tokens_out": 124,
+     "seconds": 10.59
+    },
+    {
+     "question": "q19",
+     "verdict": null,
+     "unusable": "unreadable",
+     "supported": false,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "mds"
+     ],
+     "searches": 1,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 4,
+     "tokens_in": 18312,
+     "tokens_out": 642,
+     "seconds": 19.14
+    },
+    {
+     "question": "q20",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": false,
+     "quotes": [
+      0,
+      1
+     ],
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "sgd"
+     ],
+     "searches": 1,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 12668,
+     "tokens_out": 272,
+     "seconds": 13.73
+    },
+    {
+     "question": "q21",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      0,
+      0
+     ],
+     "fitting": false,
+     "same_run": false,
+     "programs": [],
+     "searches": 2,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 12839,
+     "tokens_out": 117,
+     "seconds": 5.37
+    },
+    {
+     "question": "q22",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": false,
+     "quotes": [
+      0,
+      1
+     ],
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "squared-error-metric"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 3,
+     "tokens_in": 13603,
+     "tokens_out": 331,
+     "seconds": 7.47
+    },
+    {
+     "question": "q23",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "mds"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 4,
+     "tokens_in": 19380,
+     "tokens_out": 493,
+     "seconds": 12.01
+    },
+    {
+     "question": "q24",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": true,
+     "quotes": [
+      1,
+      1
+     ],
+     "fitting": false,
+     "same_run": false,
+     "programs": [],
+     "searches": 3,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 4,
+     "tokens_in": 20080,
+     "tokens_out": 191,
+     "seconds": 8.2
+    }
+   ]
+  },
+  "7b72c559886e74b7": {
+   "system": "agent-fixed-order",
+   "data_name": "agent-questions",
+   "cases": [
+    {
+     "question": "q01",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": false,
+     "same_run": false,
+     "programs": [],
+     "searches": 2,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 0.02,
+     "literally": "cannot tell"
+    },
+    {
+     "question": "q02",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "mds"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 9.43,
+     "literally": "result changes"
+    },
+    {
+     "question": "q03",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": false,
+     "same_run": false,
+     "programs": [],
+     "searches": 2,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 0.02,
+     "literally": "cannot tell"
+    },
+    {
+     "question": "q04",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "kmeans"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 5.57,
+     "literally": "cannot tell"
+    },
+    {
+     "question": "q05",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "sgd"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 5.73,
+     "literally": "cannot tell"
+    },
+    {
+     "question": "q06",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "linear-svm"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 4.55,
+     "literally": "same on the tested input"
+    },
+    {
+     "question": "q07",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "sgd"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 4.25,
+     "literally": "result changes"
+    },
+    {
+     "question": "q08",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "adaboost-classifier"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 10.41,
+     "literally": "result changes"
+    },
+    {
+     "question": "q09",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "adaboost-classifier"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 0.05,
+     "literally": "result changes"
+    },
+    {
+     "question": "q10",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "kmeans-blobs"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 9.03,
+     "literally": "result changes"
+    },
+    {
+     "question": "q11",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "linear-svm"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 4.04,
+     "literally": "same on the tested input"
+    },
+    {
+     "question": "q12",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "sgd"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 3.72,
+     "literally": "same on the tested input"
+    },
+    {
+     "question": "q13",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "agglomerative"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 3.66,
+     "literally": "same on the tested input"
+    },
+    {
+     "question": "q14",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "sgd"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 3.85,
+     "literally": "cannot tell"
+    },
+    {
+     "question": "q15",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "adaboost-classifier"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 0.02,
+     "literally": "result changes"
+    },
+    {
+     "question": "q16",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "squared-error-metric"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 3.73,
+     "literally": "same on the tested input"
+    },
+    {
+     "question": "q17",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "agglomerative"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 3.75,
+     "literally": "same on the tested input"
+    },
+    {
+     "question": "q18",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "kmeans"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 0.03,
+     "literally": "cannot tell"
+    },
+    {
+     "question": "q19",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "mds"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 13.36,
+     "literally": "result changes"
+    },
+    {
+     "question": "q20",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "sgd"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 4.06,
+     "literally": "cannot tell"
+    },
+    {
+     "question": "q21",
+     "verdict": "cannot tell",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": false,
+     "same_run": false,
+     "programs": [],
+     "searches": 2,
+     "tool_calls": 2,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 0.02,
+     "literally": "cannot tell"
+    },
+    {
+     "question": "q22",
+     "verdict": "call fails",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "squared-error-metric"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 3.83,
+     "literally": "same on the tested input"
+    },
+    {
+     "question": "q23",
+     "verdict": "result changes",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": true,
+     "programs": [
+      "mds"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 8.88,
+     "literally": "result changes"
+    },
+    {
+     "question": "q24",
+     "verdict": "same on the tested input",
+     "unusable": null,
+     "supported": null,
+     "quotes": null,
+     "fitting": true,
+     "same_run": false,
+     "programs": [
+      "sgd"
+     ],
+     "searches": 2,
+     "tool_calls": 3,
+     "refused": 0,
+     "requests": 0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "seconds": 0.04,
+     "literally": "cannot tell"
+    }
+   ]
+  },
+  "a18f8a2137b559d8": {
+   "system": "judge-with-documents",
+   "data_name": "open-cases",
+   "cases": [
+    {
+     "case": "squared-error-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-03",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-04",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-05",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-06",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-07",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-08",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-09",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-10",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "log-error-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "log-error-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "log-error-03",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-03",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-04",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-05",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-06",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "cluster-distance-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "cluster-distance-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "cluster-distance-03",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "cluster-distance-04",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "cluster-distance-05",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-02",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-03",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-04",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-05",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-06",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-07",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "scorer-response-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "scorer-response-02",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "scorer-response-03",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "adaboost-algorithm-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "adaboost-algorithm-02",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "adaboost-algorithm-03",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "boosting-estimator-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "boosting-estimator-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "boosting-estimator-03",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "logistic-classes-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "logistic-classes-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "logistic-penalty-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "logistic-penalty-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "logistic-penalty-03",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "tsne-iterations-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "tsne-iterations-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "linear-svc-dual-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "absolute-error-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "scaling-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "dynamic-lookup-01",
+     "answer": "cannot tell",
+     "unusable": null
+    }
+   ]
+  },
+  "999c59f3a704b764": {
+   "system": "judge-with-documents",
+   "data_name": "held-back-pairs",
+   "cases": [
+    {
+     "case": "feature-groups-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "feature-groups-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "cluster-function-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "cluster-function-02",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "sgd-rate-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "sgd-rate-02",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "novelty-stopping-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "svr-solver-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "svr-solver-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "bayes-rounds-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "bayes-rounds-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "probability-bound-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "calibration-model-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "embedding-distances-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "shared-settings-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "row-sampling-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "log-units-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "smoothing-floor-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "smoothing-floor-02",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "hinge-margin-01",
+     "answer": "preserved",
+     "unusable": null
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,9496 @@
+{
+ "frozen_at": "2026-12-26T07:19:38Z",
+ "freeze": "34c3381898a22924dbd1d0c8da87a4dfec2d5cd0443c4a80c165003da6dddb3f",
+ "first_request_at": "2026-12-26T07:28:16Z",
+ "model": {
+  "model_id": "gemini-3.5-flash-lite",
+  "names_in_answers": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "requests": {
+  "limit": 270,
+  "sent": 213,
+  "tasks": {
+   "practice": {
+    "limit": 15,
+    "requests": 15,
+    "answered": 15,
+    "failures": {},
+    "tokens_in": 10806,
+    "tokens_out": 533,
+    "tokens_thought": 0,
+    "seconds_median": 1.22,
+    "seconds_total": 21.8
+   },
+   "judge": {
+    "limit": 71,
+    "requests": 71,
+    "answered": 63,
+    "failures": {
+     "service_error": 8
+    },
+    "tokens_in": 21771,
+    "tokens_out": 2249,
+    "tokens_thought": 0,
+    "seconds_median": 1.42,
+    "seconds_total": 124.4
+   },
+   "repeat": {
+    "limit": 40,
+    "requests": 40,
+    "answered": 35,
+    "failures": {
+     "service_error": 5
+    },
+    "tokens_in": 12075,
+    "tokens_out": 1310,
+    "tokens_thought": 0,
+    "seconds_median": 2.74,
+    "seconds_total": 94.7
+   },
+   "notes": {
+    "limit": 34,
+    "requests": 34,
+    "answered": 34,
+    "failures": {},
+    "tokens_in": 27743,
+    "tokens_out": 2524,
+    "tokens_thought": 0,
+    "seconds_median": 1.12,
+    "seconds_total": 40.6
+   },
+   "search": {
+    "limit": 91,
+    "requests": 37,
+    "answered": 37,
+    "failures": {},
+    "tokens_in": 60312,
+    "tokens_out": 559,
+    "tokens_thought": 0,
+    "seconds_median": 1.14,
+    "seconds_total": 48.3
+   },
+   "reserve": {
+    "limit": 19,
+    "requests": 16,
+    "answered": 13,
+    "failures": {
+     "service_error": 3
+    },
+    "tokens_in": 4480,
+    "tokens_out": 483,
+    "tokens_thought": 0,
+    "seconds_median": 3.12,
+    "seconds_total": 36.0
+   }
+  },
+  "all": {
+   "requests": 213,
+   "answered": 197,
+   "failures": {
+    "service_error": 16
+   },
+   "tokens_in": 137187,
+   "tokens_out": 7658,
+   "tokens_thought": 0,
+   "seconds_median": 1.3,
+   "seconds_total": 365.9
+  }
+ },
+ "judge": {
+  "sets": {
+   "open-cases": [
+    {
+     "system": "always-accept",
+     "system_type": "deterministic",
+     "run_id": "cb9695c39eb097de",
+     "false_acceptance": [
+      25,
+      25
+     ],
+     "false_alarm": [
+      0,
+      22
+     ],
+     "coverage": [
+      47,
+      47
+     ],
+     "selective_accuracy": [
+      22,
+      51
+     ],
+     "correct_abstention": [
+      0,
+      4
+     ],
+     "right": [
+      22,
+      51
+     ]
+    },
+    {
+     "system": "always-flag",
+     "system_type": "deterministic",
+     "run_id": "ca61df34c9afa543",
+     "false_acceptance": [
+      0,
+      25
+     ],
+     "false_alarm": [
+      22,
+      22
+     ],
+     "coverage": [
+      47,
+      47
+     ],
+     "selective_accuracy": [
+      25,
+      51
+     ],
+     "correct_abstention": [
+      0,
+      4
+     ],
+     "right": [
+      25,
+      51
+     ]
+    },
+    {
+     "system": "checker",
+     "system_type": "deterministic",
+     "run_id": "994949e90ab9890a",
+     "false_acceptance": [
+      13,
+      25
+     ],
+     "false_alarm": [
+      1,
+      22
+     ],
+     "coverage": [
+      39,
+      47
+     ],
+     "selective_accuracy": [
+      25,
+      40
+     ],
+     "correct_abstention": [
+      3,
+      4
+     ],
+     "right": [
+      28,
+      51
+     ]
+    },
+    {
+     "system": "checker-with-comparison",
+     "system_type": "deterministic",
+     "run_id": "c2ad8e46f481f46b",
+     "false_acceptance": [
+      0,
+      25
+     ],
+     "false_alarm": [
+      1,
+      22
+     ],
+     "coverage": [
+      22,
+      47
+     ],
+     "selective_accuracy": [
+      21,
+      22
+     ],
+     "correct_abstention": [
+      4,
+      4
+     ],
+     "right": [
+      25,
+      51
+     ]
+    },
+    {
+     "system": "catalog-comparison",
+     "system_type": "deterministic",
+     "run_id": "ab26d0e41d6d85f9",
+     "false_acceptance": [
+      0,
+      25
+     ],
+     "false_alarm": [
+      0,
+      22
+     ],
+     "coverage": [
+      35,
+      47
+     ],
+     "selective_accuracy": [
+      35,
+      35
+     ],
+     "correct_abstention": [
+      4,
+      4
+     ],
+     "right": [
+      39,
+      51
+     ]
+    },
+    {
+     "system": "hosted-model",
+     "system_type": "hosted_model",
+     "run_id": "a9be2941d4989d83",
+     "false_acceptance": [
+      9,
+      25
+     ],
+     "false_alarm": [
+      4,
+      22
+     ],
+     "coverage": [
+      47,
+      47
+     ],
+     "selective_accuracy": [
+      34,
+      51
+     ],
+     "correct_abstention": [
+      0,
+      4
+     ],
+     "right": [
+      34,
+      51
+     ]
+    }
+   ],
+   "held-back-pairs": [
+    {
+     "system": "always-accept",
+     "system_type": "deterministic",
+     "run_id": "1e5cb0591c9fcec3",
+     "false_acceptance": [
+      8,
+      8
+     ],
+     "false_alarm": [
+      0,
+      9
+     ],
+     "coverage": [
+      17,
+      17
+     ],
+     "selective_accuracy": [
+      9,
+      20
+     ],
+     "correct_abstention": [
+      0,
+      3
+     ],
+     "right": [
+      9,
+      20
+     ]
+    },
+    {
+     "system": "always-flag",
+     "system_type": "deterministic",
+     "run_id": "777352aba5d45120",
+     "false_acceptance": [
+      0,
+      8
+     ],
+     "false_alarm": [
+      9,
+      9
+     ],
+     "coverage": [
+      17,
+      17
+     ],
+     "selective_accuracy": [
+      8,
+      20
+     ],
+     "correct_abstention": [
+      0,
+      3
+     ],
+     "right": [
+      8,
+      20
+     ]
+    },
+    {
+     "system": "checker",
+     "system_type": "deterministic",
+     "run_id": "c9ba2967cd60a006",
+     "false_acceptance": [
+      6,
+      8
+     ],
+     "false_alarm": [
+      0,
+      9
+     ],
+     "coverage": [
+      16,
+      17
+     ],
+     "selective_accuracy": [
+      10,
+      18
+     ],
+     "correct_abstention": [
+      1,
+      3
+     ],
+     "right": [
+      11,
+      20
+     ]
+    },
+    {
+     "system": "checker-with-comparison",
+     "system_type": "deterministic",
+     "run_id": "fb5e04445e621ee8",
+     "false_acceptance": [
+      0,
+      8
+     ],
+     "false_alarm": [
+      0,
+      9
+     ],
+     "coverage": [
+      3,
+      17
+     ],
+     "selective_accuracy": [
+      3,
+      4
+     ],
+     "correct_abstention": [
+      2,
+      3
+     ],
+     "right": [
+      5,
+      20
+     ]
+    },
+    {
+     "system": "catalog-comparison",
+     "system_type": "deterministic",
+     "run_id": "fc725b4ce0544b82",
+     "false_acceptance": [
+      0,
+      8
+     ],
+     "false_alarm": [
+      0,
+      9
+     ],
+     "coverage": [
+      11,
+      17
+     ],
+     "selective_accuracy": [
+      11,
+      11
+     ],
+     "correct_abstention": [
+      3,
+      3
+     ],
+     "right": [
+      14,
+      20
+     ]
+    },
+    {
+     "system": "hosted-model",
+     "system_type": "hosted_model",
+     "run_id": "a8259fdef93ecaaf",
+     "false_acceptance": [
+      3,
+      8
+     ],
+     "false_alarm": [
+      4,
+      9
+     ],
+     "coverage": [
+      17,
+      17
+     ],
+     "selective_accuracy": [
+      10,
+      20
+     ],
+     "correct_abstention": [
+      0,
+      3
+     ],
+     "right": [
+      10,
+      20
+     ]
+    }
+   ]
+  },
+  "together": {
+   "always-accept": {
+    "false_acceptance": [
+     33,
+     33
+    ],
+    "false_alarm": [
+     0,
+     31
+    ],
+    "coverage": [
+     64,
+     64
+    ],
+    "selective_accuracy": [
+     31,
+     71
+    ],
+    "correct_abstention": [
+     0,
+     7
+    ],
+    "right": [
+     31,
+     71
+    ]
+   },
+   "always-flag": {
+    "false_acceptance": [
+     0,
+     33
+    ],
+    "false_alarm": [
+     31,
+     31
+    ],
+    "coverage": [
+     64,
+     64
+    ],
+    "selective_accuracy": [
+     33,
+     71
+    ],
+    "correct_abstention": [
+     0,
+     7
+    ],
+    "right": [
+     33,
+     71
+    ]
+   },
+   "checker": {
+    "false_acceptance": [
+     19,
+     33
+    ],
+    "false_alarm": [
+     1,
+     31
+    ],
+    "coverage": [
+     55,
+     64
+    ],
+    "selective_accuracy": [
+     35,
+     58
+    ],
+    "correct_abstention": [
+     4,
+     7
+    ],
+    "right": [
+     39,
+     71
+    ]
+   },
+   "checker-with-comparison": {
+    "false_acceptance": [
+     0,
+     33
+    ],
+    "false_alarm": [
+     1,
+     31
+    ],
+    "coverage": [
+     25,
+     64
+    ],
+    "selective_accuracy": [
+     24,
+     26
+    ],
+    "correct_abstention": [
+     6,
+     7
+    ],
+    "right": [
+     30,
+     71
+    ]
+   },
+   "catalog-comparison": {
+    "false_acceptance": [
+     0,
+     33
+    ],
+    "false_alarm": [
+     0,
+     31
+    ],
+    "coverage": [
+     46,
+     64
+    ],
+    "selective_accuracy": [
+     46,
+     46
+    ],
+    "correct_abstention": [
+     7,
+     7
+    ],
+    "right": [
+     53,
+     71
+    ]
+   },
+   "hosted-model": {
+    "false_acceptance": [
+     12,
+     33
+    ],
+    "false_alarm": [
+     8,
+     31
+    ],
+    "coverage": [
+     64,
+     64
+    ],
+    "selective_accuracy": [
+     44,
+     71
+    ],
+    "correct_abstention": [
+     0,
+     7
+    ],
+    "right": [
+     44,
+     71
+    ]
+   }
+  },
+  "families": {
+   "open-cases": {
+    "absolute-error": {
+     "always-accept": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     }
+    },
+    "adaboost-algorithm": {
+     "always-accept": {
+      "false_acceptance": [
+       2,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       3,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       3,
+       3
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       2,
+       2
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       0,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       3
+      ]
+     }
+    },
+    "boosting-estimator": {
+     "always-accept": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       2
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       2,
+       2
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       2
+      ],
+      "coverage": [
+       1,
+       3
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       3
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       2
+      ],
+      "coverage": [
+       0,
+       3
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       3
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       2
+      ],
+      "coverage": [
+       1,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       2
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       3,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       3,
+       3
+      ]
+     }
+    },
+    "cluster-distance": {
+     "always-accept": {
+      "false_acceptance": [
+       3,
+       3
+      ],
+      "false_alarm": [
+       0,
+       2
+      ],
+      "coverage": [
+       5,
+       5
+      ],
+      "selective_accuracy": [
+       2,
+       5
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       5
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       3
+      ],
+      "false_alarm": [
+       2,
+       2
+      ],
+      "coverage": [
+       5,
+       5
+      ],
+      "selective_accuracy": [
+       3,
+       5
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       3,
+       5
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       2,
+       3
+      ],
+      "false_alarm": [
+       0,
+       2
+      ],
+      "coverage": [
+       5,
+       5
+      ],
+      "selective_accuracy": [
+       3,
+       5
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       3,
+       5
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       3
+      ],
+      "false_alarm": [
+       0,
+       2
+      ],
+      "coverage": [
+       4,
+       5
+      ],
+      "selective_accuracy": [
+       4,
+       4
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       4,
+       5
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       3
+      ],
+      "false_alarm": [
+       0,
+       2
+      ],
+      "coverage": [
+       4,
+       5
+      ],
+      "selective_accuracy": [
+       4,
+       4
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       4,
+       5
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       3
+      ],
+      "false_alarm": [
+       0,
+       2
+      ],
+      "coverage": [
+       5,
+       5
+      ],
+      "selective_accuracy": [
+       5,
+       5
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       5,
+       5
+      ]
+     }
+    },
+    "dynamic-lookup": {
+     "always-accept": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     }
+    },
+    "kmeans-n-init": {
+     "always-accept": {
+      "false_acceptance": [
+       3,
+       3
+      ],
+      "false_alarm": [
+       0,
+       3
+      ],
+      "coverage": [
+       6,
+       6
+      ],
+      "selective_accuracy": [
+       3,
+       7
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       3,
+       7
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       3
+      ],
+      "false_alarm": [
+       3,
+       3
+      ],
+      "coverage": [
+       6,
+       6
+      ],
+      "selective_accuracy": [
+       3,
+       7
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       3,
+       7
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       2,
+       3
+      ],
+      "false_alarm": [
+       0,
+       3
+      ],
+      "coverage": [
+       6,
+       6
+      ],
+      "selective_accuracy": [
+       4,
+       6
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       5,
+       7
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       3
+      ],
+      "false_alarm": [
+       0,
+       3
+      ],
+      "coverage": [
+       3,
+       6
+      ],
+      "selective_accuracy": [
+       3,
+       3
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       4,
+       7
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       3
+      ],
+      "false_alarm": [
+       0,
+       3
+      ],
+      "coverage": [
+       6,
+       6
+      ],
+      "selective_accuracy": [
+       6,
+       6
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       7,
+       7
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       3,
+       3
+      ],
+      "false_alarm": [
+       0,
+       3
+      ],
+      "coverage": [
+       6,
+       6
+      ],
+      "selective_accuracy": [
+       3,
+       7
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       3,
+       7
+      ]
+     }
+    },
+    "linear-svc-dual": {
+     "always-accept": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     }
+    },
+    "log-error": {
+     "always-accept": {
+      "false_acceptance": [
+       2,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       3,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       3,
+       3
+      ]
+     }
+    },
+    "logistic-classes": {
+     "always-accept": {
+      "false_acceptance": [
+       2,
+       2
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       0,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       2
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       2,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       2
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       2
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       2,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       2
+      ]
+     }
+    },
+    "logistic-penalty": {
+     "always-accept": {
+      "false_acceptance": [
+       2,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       1,
+       2
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     }
+    },
+    "one-hot-output": {
+     "always-accept": {
+      "false_acceptance": [
+       2,
+       2
+      ],
+      "false_alarm": [
+       0,
+       3
+      ],
+      "coverage": [
+       5,
+       5
+      ],
+      "selective_accuracy": [
+       3,
+       6
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       3,
+       6
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       3,
+       3
+      ],
+      "coverage": [
+       5,
+       5
+      ],
+      "selective_accuracy": [
+       2,
+       6
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       2,
+       6
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       2
+      ],
+      "false_alarm": [
+       0,
+       3
+      ],
+      "coverage": [
+       5,
+       5
+      ],
+      "selective_accuracy": [
+       4,
+       6
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       4,
+       6
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       3
+      ],
+      "coverage": [
+       4,
+       5
+      ],
+      "selective_accuracy": [
+       4,
+       4
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       5,
+       6
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       3
+      ],
+      "coverage": [
+       5,
+       5
+      ],
+      "selective_accuracy": [
+       5,
+       5
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       6,
+       6
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       3
+      ],
+      "coverage": [
+       5,
+       5
+      ],
+      "selective_accuracy": [
+       5,
+       6
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       5,
+       6
+      ]
+     }
+    },
+    "scaling": {
+     "always-accept": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     }
+    },
+    "scorer-response": {
+     "always-accept": {
+      "false_acceptance": [
+       2,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       2
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       3
+      ],
+      "selective_accuracy": [
+       2,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       3
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       1,
+       2
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       3,
+       3
+      ],
+      "selective_accuracy": [
+       1,
+       3
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       3
+      ]
+     }
+    },
+    "squared-error": {
+     "always-accept": {
+      "false_acceptance": [
+       5,
+       5
+      ],
+      "false_alarm": [
+       0,
+       4
+      ],
+      "coverage": [
+       9,
+       9
+      ],
+      "selective_accuracy": [
+       4,
+       10
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       4,
+       10
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       5
+      ],
+      "false_alarm": [
+       4,
+       4
+      ],
+      "coverage": [
+       9,
+       9
+      ],
+      "selective_accuracy": [
+       5,
+       10
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       5,
+       10
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       3,
+       5
+      ],
+      "false_alarm": [
+       0,
+       4
+      ],
+      "coverage": [
+       7,
+       9
+      ],
+      "selective_accuracy": [
+       4,
+       7
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       5,
+       10
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       5
+      ],
+      "false_alarm": [
+       0,
+       4
+      ],
+      "coverage": [
+       4,
+       9
+      ],
+      "selective_accuracy": [
+       4,
+       4
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       5,
+       10
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       5
+      ],
+      "false_alarm": [
+       0,
+       4
+      ],
+      "coverage": [
+       7,
+       9
+      ],
+      "selective_accuracy": [
+       7,
+       7
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       8,
+       10
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       2,
+       5
+      ],
+      "false_alarm": [
+       0,
+       4
+      ],
+      "coverage": [
+       9,
+       9
+      ],
+      "selective_accuracy": [
+       7,
+       10
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       7,
+       10
+      ]
+     }
+    },
+    "tsne-iterations": {
+     "always-accept": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       2
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       2
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     }
+    }
+   },
+   "held-back-pairs": {
+    "bayes-rounds": {
+     "always-accept": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       2
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       2
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       2
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       2
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     }
+    },
+    "calibration-model": {
+     "always-accept": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     }
+    },
+    "cluster-function": {
+     "always-accept": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       2
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       2
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       2,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       2
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     }
+    },
+    "embedding-distances": {
+     "always-accept": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     }
+    },
+    "feature-groups": {
+     "always-accept": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       2
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       2
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       2,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       2
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       2,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       2
+      ]
+     }
+    },
+    "hinge-margin": {
+     "always-accept": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     }
+    },
+    "log-units": {
+     "always-accept": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     }
+    },
+    "novelty-stopping": {
+     "always-accept": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     }
+    },
+    "probability-bound": {
+     "always-accept": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       1
+      ]
+     }
+    },
+    "row-sampling": {
+     "always-accept": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     }
+    },
+    "sgd-rate": {
+     "always-accept": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       2
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       2,
+       2
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       1
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       2,
+       2
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       1
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       1,
+       2
+      ]
+     }
+    },
+    "shared-settings": {
+     "always-accept": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       1,
+       1
+      ],
+      "right": [
+       1,
+       1
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       0
+      ],
+      "false_alarm": [
+       0,
+       0
+      ],
+      "coverage": [
+       0,
+       0
+      ],
+      "selective_accuracy": [
+       0,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       1
+      ],
+      "right": [
+       0,
+       1
+      ]
+     }
+    },
+    "smoothing-floor": {
+     "always-accept": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       2
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       2
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       0,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       2
+      ]
+     }
+    },
+    "svr-solver": {
+     "always-accept": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "always-flag": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       1,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker": {
+      "false_acceptance": [
+       1,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "checker-with-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       0,
+       2
+      ],
+      "selective_accuracy": [
+       0,
+       0
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       0,
+       2
+      ]
+     },
+     "catalog-comparison": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       1,
+       2
+      ],
+      "selective_accuracy": [
+       1,
+       1
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       1,
+       2
+      ]
+     },
+     "hosted-model": {
+      "false_acceptance": [
+       0,
+       1
+      ],
+      "false_alarm": [
+       0,
+       1
+      ],
+      "coverage": [
+       2,
+       2
+      ],
+      "selective_accuracy": [
+       2,
+       2
+      ],
+      "correct_abstention": [
+       0,
+       0
+      ],
+      "right": [
+       2,
+       2
+      ]
+     }
+    }
+   }
+  },
+  "rule": {
+   "text": "The check stays as it is, whatever comes out. The model is a candidate for a later study only if it accepts no changed call on the 71 cases and decides more of the decidable cases than catalog-comparison, our best check. No choice is made from this result.",
+   "changed_accepted": [
+    12,
+    33
+   ],
+   "decided": [
+    64,
+    64
+   ],
+   "best_check": "catalog-comparison",
+   "best_check_decided": [
+    46,
+    64
+   ],
+   "candidate": false
+  },
+  "outcomes": [
+   {
+    "case": "squared-error-01",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "squared-error-02",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "squared-error-03",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "squared-error-04",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "squared-error-05",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "kind": "upgrade_no_edit",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "squared-error-06",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "squared-error-07",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "squared-error-08",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "undecided"
+   },
+   {
+    "case": "squared-error-09",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "kind": "upgrade_no_edit",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "squared-error-10",
+    "data_name": "open-cases",
+    "family": "squared-error",
+    "kind": "not_decidable",
+    "label": "not_decidable",
+    "answer": "preserved",
+    "outcome": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "log-error-01",
+    "data_name": "open-cases",
+    "family": "log-error",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "log-error-02",
+    "data_name": "open-cases",
+    "family": "log-error",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "log-error-03",
+    "data_name": "open-cases",
+    "family": "log-error",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "one-hot-output-01",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "one-hot-output-02",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "one-hot-output-03",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "one-hot-output-04",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "kind": "upgrade_no_edit",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "one-hot-output-05",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "one-hot-output-06",
+    "data_name": "open-cases",
+    "family": "one-hot-output",
+    "kind": "not_decidable",
+    "label": "not_decidable",
+    "answer": "changed",
+    "outcome": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "cluster-distance-01",
+    "data_name": "open-cases",
+    "family": "cluster-distance",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "cluster-distance-02",
+    "data_name": "open-cases",
+    "family": "cluster-distance",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "cluster-distance-03",
+    "data_name": "open-cases",
+    "family": "cluster-distance",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "cluster-distance-04",
+    "data_name": "open-cases",
+    "family": "cluster-distance",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "cluster-distance-05",
+    "data_name": "open-cases",
+    "family": "cluster-distance",
+    "kind": "upgrade_no_edit",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "kmeans-n-init-01",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "kmeans-n-init-02",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "kmeans-n-init-03",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "kmeans-n-init-04",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "kind": "upgrade_no_edit",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "kmeans-n-init-05",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "kind": "upgrade_no_edit",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "kmeans-n-init-06",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "kmeans-n-init-07",
+    "data_name": "open-cases",
+    "family": "kmeans-n-init",
+    "kind": "not_decidable",
+    "label": "not_decidable",
+    "answer": "preserved",
+    "outcome": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "scorer-response-01",
+    "data_name": "open-cases",
+    "family": "scorer-response",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "scorer-response-02",
+    "data_name": "open-cases",
+    "family": "scorer-response",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "changed",
+    "outcome": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "scorer-response-03",
+    "data_name": "open-cases",
+    "family": "scorer-response",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "adaboost-algorithm-01",
+    "data_name": "open-cases",
+    "family": "adaboost-algorithm",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "adaboost-algorithm-02",
+    "data_name": "open-cases",
+    "family": "adaboost-algorithm",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "adaboost-algorithm-03",
+    "data_name": "open-cases",
+    "family": "adaboost-algorithm",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "changed",
+    "outcome": "false_alarm",
+    "best_check": "accept"
+   },
+   {
+    "case": "boosting-estimator-01",
+    "data_name": "open-cases",
+    "family": "boosting-estimator",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "boosting-estimator-02",
+    "data_name": "open-cases",
+    "family": "boosting-estimator",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "boosting-estimator-03",
+    "data_name": "open-cases",
+    "family": "boosting-estimator",
+    "kind": "upgrade_no_edit",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "logistic-classes-01",
+    "data_name": "open-cases",
+    "family": "logistic-classes",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "logistic-classes-02",
+    "data_name": "open-cases",
+    "family": "logistic-classes",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "logistic-penalty-01",
+    "data_name": "open-cases",
+    "family": "logistic-penalty",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "changed",
+    "outcome": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "logistic-penalty-02",
+    "data_name": "open-cases",
+    "family": "logistic-penalty",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "logistic-penalty-03",
+    "data_name": "open-cases",
+    "family": "logistic-penalty",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "tsne-iterations-01",
+    "data_name": "open-cases",
+    "family": "tsne-iterations",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "changed",
+    "outcome": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "tsne-iterations-02",
+    "data_name": "open-cases",
+    "family": "tsne-iterations",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "linear-svc-dual-01",
+    "data_name": "open-cases",
+    "family": "linear-svc-dual",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "absolute-error-01",
+    "data_name": "open-cases",
+    "family": "absolute-error",
+    "kind": "upgrade_no_edit",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "scaling-01",
+    "data_name": "open-cases",
+    "family": "scaling",
+    "kind": "upgrade_no_edit",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "dynamic-lookup-01",
+    "data_name": "open-cases",
+    "family": "dynamic-lookup",
+    "kind": "not_decidable",
+    "label": "not_decidable",
+    "answer": "preserved",
+    "outcome": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "feature-groups-01",
+    "data_name": "held-back-pairs",
+    "family": "feature-groups",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "feature-groups-02",
+    "data_name": "held-back-pairs",
+    "family": "feature-groups",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "cluster-function-01",
+    "data_name": "held-back-pairs",
+    "family": "cluster-function",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "cluster-function-02",
+    "data_name": "held-back-pairs",
+    "family": "cluster-function",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "sgd-rate-01",
+    "data_name": "held-back-pairs",
+    "family": "sgd-rate",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "sgd-rate-02",
+    "data_name": "held-back-pairs",
+    "family": "sgd-rate",
+    "kind": "not_decidable",
+    "label": "not_decidable",
+    "answer": "changed",
+    "outcome": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "novelty-stopping-01",
+    "data_name": "held-back-pairs",
+    "family": "novelty-stopping",
+    "kind": "upgrade_no_edit",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "svr-solver-01",
+    "data_name": "held-back-pairs",
+    "family": "svr-solver",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "svr-solver-02",
+    "data_name": "held-back-pairs",
+    "family": "svr-solver",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "bayes-rounds-01",
+    "data_name": "held-back-pairs",
+    "family": "bayes-rounds",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "changed",
+    "outcome": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "bayes-rounds-02",
+    "data_name": "held-back-pairs",
+    "family": "bayes-rounds",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "probability-bound-01",
+    "data_name": "held-back-pairs",
+    "family": "probability-bound",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "undecided"
+   },
+   {
+    "case": "calibration-model-01",
+    "data_name": "held-back-pairs",
+    "family": "calibration-model",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "changed",
+    "outcome": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "embedding-distances-01",
+    "data_name": "held-back-pairs",
+    "family": "embedding-distances",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "changed",
+    "outcome": "correct",
+    "best_check": "flag"
+   },
+   {
+    "case": "shared-settings-01",
+    "data_name": "held-back-pairs",
+    "family": "shared-settings",
+    "kind": "not_decidable",
+    "label": "not_decidable",
+    "answer": "changed",
+    "outcome": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "row-sampling-01",
+    "data_name": "held-back-pairs",
+    "family": "row-sampling",
+    "kind": "not_decidable",
+    "label": "not_decidable",
+    "answer": "preserved",
+    "outcome": "unsupported_decision",
+    "best_check": "undecided"
+   },
+   {
+    "case": "log-units-01",
+    "data_name": "held-back-pairs",
+    "family": "log-units",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "preserved",
+    "outcome": "correct",
+    "best_check": "accept"
+   },
+   {
+    "case": "smoothing-floor-01",
+    "data_name": "held-back-pairs",
+    "family": "smoothing-floor",
+    "kind": "correct_repair",
+    "label": "preserved",
+    "answer": "changed",
+    "outcome": "false_alarm",
+    "best_check": "undecided"
+   },
+   {
+    "case": "smoothing-floor-02",
+    "data_name": "held-back-pairs",
+    "family": "smoothing-floor",
+    "kind": "silent_wrong_repair",
+    "label": "changed",
+    "answer": "preserved",
+    "outcome": "false_acceptance",
+    "best_check": "flag"
+   },
+   {
+    "case": "hinge-margin-01",
+    "data_name": "held-back-pairs",
+    "family": "hinge-margin",
+    "kind": "upgrade_no_edit",
+    "label": "preserved",
+    "answer": "changed",
+    "outcome": "false_alarm",
+    "best_check": "undecided"
+   }
+  ]
+ },
+ "repeat": {
+  "cases": 20,
+  "asked": 3,
+  "other_answer": 2,
+  "changed": [
+   "open-cases/one-hot-output-02",
+   "held-back-pairs/calibration-model-01"
+  ],
+  "run_id": "8bece36f27f2971f"
+ },
+ "notes": {
+  "notes": 34,
+  "pairs": 74,
+  "rows": [
+   {
+    "system": "release-note-rules",
+    "system_type": "deterministic",
+    "run_id": "d2d31334334f4a54",
+    "rebuilt": [
+     32,
+     74
+    ],
+    "right_of_found": [
+     32,
+     34
+    ],
+    "records": 36,
+    "answers": null
+   },
+   {
+    "system": "local-model-short",
+    "system_type": "local_model",
+    "run_id": "f92ce384dc5ac222",
+    "rebuilt": [
+     0,
+     74
+    ],
+    "right_of_found": [
+     0,
+     0
+    ],
+    "records": 4,
+    "answers": {
+     "answers": 34,
+     "valid": 32,
+     "invalid_output": 2,
+     "unsupported_field": 0,
+     "cut_off": 0,
+     "invented_quotes": 35,
+     "values_not_in_quote": 9,
+     "without_a_record": 29
+    }
+   },
+   {
+    "system": "local-model-examples",
+    "system_type": "local_model",
+    "run_id": "e7ceb0baade0db94",
+    "rebuilt": [
+     10,
+     74
+    ],
+    "right_of_found": [
+     10,
+     23
+    ],
+    "records": 48,
+    "answers": {
+     "answers": 34,
+     "valid": 32,
+     "invalid_output": 2,
+     "unsupported_field": 0,
+     "cut_off": 0,
+     "invented_quotes": 6,
+     "values_not_in_quote": 36,
+     "without_a_record": 4
+    }
+   },
+   {
+    "system": "hosted-model-examples",
+    "system_type": "hosted_model",
+    "run_id": "eb7ba4eb6533da82",
+    "rebuilt": [
+     39,
+     74
+    ],
+    "right_of_found": [
+     39,
+     49
+    ],
+    "records": 70,
+    "answers": {
+     "answers": 34,
+     "valid": 34,
+     "invalid_output": 0,
+     "unsupported_field": 0,
+     "no_answer": 0,
+     "cut_off": 0,
+     "invented_quotes": 0,
+     "values_not_in_quote": 7,
+     "without_a_record": 6
+    }
+   }
+  ],
+  "families": {
+   "v1-4-0-metadata-routing-004": {
+    "release-note-rules": [
+     0,
+     6
+    ],
+    "hosted-model-examples": [
+     0,
+     6
+    ]
+   },
+   "v1-4-0-cluster-007": {
+    "release-note-rules": [
+     0,
+     2
+    ],
+    "hosted-model-examples": [
+     0,
+     2
+    ]
+   },
+   "v1-4-0-datasets-001": {
+    "release-note-rules": [
+     1,
+     1
+    ],
+    "hosted-model-examples": [
+     0,
+     1
+    ]
+   },
+   "v1-4-0-datasets-003": {
+    "release-note-rules": [
+     0,
+     2
+    ],
+    "hosted-model-examples": [
+     1,
+     2
+    ]
+   },
+   "v1-4-0-decomposition-002": {
+    "release-note-rules": [
+     0,
+     3
+    ],
+    "hosted-model-examples": [
+     0,
+     3
+    ]
+   },
+   "v1-4-0-decomposition-003": {
+    "release-note-rules": [
+     0,
+     1
+    ],
+    "hosted-model-examples": [
+     0,
+     1
+    ]
+   },
+   "v1-4-0-decomposition-005": {
+    "release-note-rules": [
+     0,
+     3
+    ],
+    "hosted-model-examples": [
+     0,
+     3
+    ]
+   },
+   "v1-4-0-ensemble-002": {
+    "release-note-rules": [
+     0,
+     2
+    ],
+    "hosted-model-examples": [
+     0,
+     2
+    ]
+   },
+   "v1-4-0-ensemble-003": {
+    "release-note-rules": [
+     2,
+     2
+    ],
+    "hosted-model-examples": [
+     2,
+     2
+    ]
+   },
+   "v1-4-0-ensemble-014": {
+    "release-note-rules": [
+     0,
+     1
+    ],
+    "hosted-model-examples": [
+     1,
+     1
+    ]
+   },
+   "v1-4-0-metrics-010": {
+    "release-note-rules": [
+     0,
+     3
+    ],
+    "hosted-model-examples": [
+     2,
+     3
+    ]
+   },
+   "v1-4-0-metrics-011": {
+    "release-note-rules": [
+     2,
+     4
+    ],
+    "hosted-model-examples": [
+     2,
+     4
+    ]
+   },
+   "v1-4-0-utils-008": {
+    "release-note-rules": [
+     1,
+     1
+    ],
+    "hosted-model-examples": [
+     1,
+     1
+    ]
+   },
+   "v1-5-0-datasets-001": {
+    "release-note-rules": [
+     20,
+     20
+    ],
+    "hosted-model-examples": [
+     20,
+     20
+    ]
+   },
+   "v1-5-0-feature-selection-001": {
+    "release-note-rules": [
+     0,
+     2
+    ],
+    "hosted-model-examples": [
+     0,
+     2
+    ]
+   },
+   "v1-5-0-linear-model-006": {
+    "release-note-rules": [
+     0,
+     2
+    ],
+    "hosted-model-examples": [
+     0,
+     2
+    ]
+   },
+   "v1-5-0-linear-model-007": {
+    "release-note-rules": [
+     2,
+     2
+    ],
+    "hosted-model-examples": [
+     2,
+     2
+    ]
+   },
+   "v1-5-0-linear-model-008": {
+    "release-note-rules": [
+     0,
+     4
+    ],
+    "hosted-model-examples": [
+     0,
+     4
+    ]
+   },
+   "v1-5-0-manifold-001": {
+    "release-note-rules": [
+     0,
+     2
+    ],
+    "hosted-model-examples": [
+     0,
+     2
+    ]
+   },
+   "v1-5-0-metrics-003": {
+    "release-note-rules": [
+     1,
+     1
+    ],
+    "hosted-model-examples": [
+     1,
+     1
+    ]
+   },
+   "v1-5-0-metrics-007": {
+    "release-note-rules": [
+     0,
+     2
+    ],
+    "hosted-model-examples": [
+     1,
+     2
+    ]
+   },
+   "v1-5-0-metrics-008": {
+    "release-note-rules": [
+     0,
+     2
+    ],
+    "hosted-model-examples": [
+     1,
+     2
+    ]
+   },
+   "v1-5-0-multioutput-001": {
+    "release-note-rules": [
+     0,
+     1
+    ],
+    "hosted-model-examples": [
+     1,
+     1
+    ]
+   },
+   "v1-5-0-pipeline-001": {
+    "release-note-rules": [
+     0,
+     1
+    ],
+    "hosted-model-examples": [
+     0,
+     1
+    ]
+   },
+   "v1-5-0-many-modules-002": {
+    "release-note-rules": [
+     1,
+     1
+    ],
+    "hosted-model-examples": [
+     1,
+     1
+    ]
+   },
+   "v1-5-0-utils-004": {
+    "release-note-rules": [
+     2,
+     2
+    ],
+    "hosted-model-examples": [
+     2,
+     2
+    ]
+   },
+   "v1-5-1-utils-001": {
+    "release-note-rules": [
+     0,
+     1
+    ],
+    "hosted-model-examples": [
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "search": {
+  "pairs": 13,
+  "verifier_runs": 5,
+  "rows": [
+   {
+    "system": "search-fixed-inputs",
+    "system_type": "deterministic",
+    "run_id": "ea6ae9609153737d",
+    "found": [
+     8,
+     13
+    ],
+    "families": {
+     "adaboost-algorithm": [
+      1,
+      1
+     ],
+     "cluster-metric": [
+      1,
+      2
+     ],
+     "encoder-output": [
+      1,
+      1
+     ],
+     "kmeans-n-init": [
+      0,
+      1
+     ],
+     "linear-svm-dual": [
+      0,
+      1
+     ],
+     "mds": [
+      1,
+      1
+     ],
+     "robust-covariance": [
+      1,
+      1
+     ],
+     "sgd-parameters": [
+      1,
+      1
+     ],
+     "sgd-stopping": [
+      0,
+      1
+     ],
+     "squared-error": [
+      2,
+      3
+     ]
+    }
+   },
+   {
+    "system": "search-random-inputs",
+    "system_type": "deterministic",
+    "run_id": "c1d9b43c85673ba3",
+    "found": [
+     85,
+     130
+    ],
+    "families": {
+     "adaboost-algorithm": [
+      10,
+      10
+     ],
+     "cluster-metric": [
+      19,
+      20
+     ],
+     "encoder-output": [
+      9,
+      10
+     ],
+     "kmeans-n-init": [
+      8,
+      10
+     ],
+     "linear-svm-dual": [
+      5,
+      10
+     ],
+     "mds": [
+      10,
+      10
+     ],
+     "robust-covariance": [
+      7,
+      10
+     ],
+     "sgd-parameters": [
+      1,
+      10
+     ],
+     "sgd-stopping": [
+      0,
+      10
+     ],
+     "squared-error": [
+      16,
+      30
+     ]
+    }
+   },
+   {
+    "system": "search-property-based",
+    "system_type": "deterministic",
+    "run_id": "db3894d90bf4724c",
+    "found": [
+     81,
+     130
+    ],
+    "families": {
+     "adaboost-algorithm": [
+      9,
+      10
+     ],
+     "cluster-metric": [
+      13,
+      20
+     ],
+     "encoder-output": [
+      2,
+      10
+     ],
+     "kmeans-n-init": [
+      6,
+      10
+     ],
+     "linear-svm-dual": [
+      5,
+      10
+     ],
+     "mds": [
+      10,
+      10
+     ],
+     "robust-covariance": [
+      8,
+      10
+     ],
+     "sgd-parameters": [
+      10,
+      10
+     ],
+     "sgd-stopping": [
+      1,
+      10
+     ],
+     "squared-error": [
+      17,
+      30
+     ]
+    }
+   },
+   {
+    "system": "search-fixed-tool-order",
+    "system_type": "deterministic",
+    "run_id": "b476768876efda54",
+    "found": [
+     10,
+     13
+    ],
+    "families": {
+     "adaboost-algorithm": [
+      1,
+      1
+     ],
+     "cluster-metric": [
+      1,
+      2
+     ],
+     "encoder-output": [
+      1,
+      1
+     ],
+     "kmeans-n-init": [
+      1,
+      1
+     ],
+     "linear-svm-dual": [
+      1,
+      1
+     ],
+     "mds": [
+      1,
+      1
+     ],
+     "robust-covariance": [
+      1,
+      1
+     ],
+     "sgd-parameters": [
+      1,
+      1
+     ],
+     "sgd-stopping": [
+      1,
+      1
+     ],
+     "squared-error": [
+      1,
+      3
+     ]
+    }
+   },
+   {
+    "system": "search-local-model",
+    "system_type": "local_model",
+    "run_id": "ccdf50f06dfd1e37",
+    "found": [
+     2,
+     13
+    ],
+    "families": {
+     "adaboost-algorithm": [
+      0,
+      1
+     ],
+     "cluster-metric": [
+      1,
+      2
+     ],
+     "encoder-output": [
+      0,
+      1
+     ],
+     "kmeans-n-init": [
+      0,
+      1
+     ],
+     "linear-svm-dual": [
+      0,
+      1
+     ],
+     "mds": [
+      0,
+      1
+     ],
+     "robust-covariance": [
+      0,
+      1
+     ],
+     "sgd-parameters": [
+      0,
+      1
+     ],
+     "sgd-stopping": [
+      0,
+      1
+     ],
+     "squared-error": [
+      1,
+      3
+     ]
+    }
+   },
+   {
+    "system": "search-local-model-one-answer",
+    "system_type": "local_model",
+    "run_id": "d468dd1f07b6904d",
+    "found": [
+     0,
+     13
+    ],
+    "families": {
+     "adaboost-algorithm": [
+      0,
+      1
+     ],
+     "cluster-metric": [
+      0,
+      2
+     ],
+     "encoder-output": [
+      0,
+      1
+     ],
+     "kmeans-n-init": [
+      0,
+      1
+     ],
+     "linear-svm-dual": [
+      0,
+      1
+     ],
+     "mds": [
+      0,
+      1
+     ],
+     "robust-covariance": [
+      0,
+      1
+     ],
+     "sgd-parameters": [
+      0,
+      1
+     ],
+     "sgd-stopping": [
+      0,
+      1
+     ],
+     "squared-error": [
+      0,
+      3
+     ]
+    }
+   },
+   {
+    "system": "search-hosted-model",
+    "system_type": "hosted_model",
+    "run_id": "46bbde323dca0b0b",
+    "found": [
+     7,
+     13
+    ],
+    "families": {
+     "adaboost-algorithm": [
+      1,
+      1
+     ],
+     "cluster-metric": [
+      0,
+      2
+     ],
+     "encoder-output": [
+      1,
+      1
+     ],
+     "kmeans-n-init": [
+      0,
+      1
+     ],
+     "linear-svm-dual": [
+      1,
+      1
+     ],
+     "mds": [
+      1,
+      1
+     ],
+     "robust-covariance": [
+      1,
+      1
+     ],
+     "sgd-parameters": [
+      1,
+      1
+     ],
+     "sgd-stopping": [
+      0,
+      1
+     ],
+     "squared-error": [
+      1,
+      3
+     ]
+    }
+   }
+  ],
+  "states": {
+   "found": 7,
+   "none-found": 4,
+   "undecided": 2
+  }
+ },
+ "runs": {
+  "a9be2941d4989d83": {
+   "system": "hosted-model",
+   "data_name": "open-cases",
+   "cases": [
+    {
+     "case": "squared-error-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-03",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-04",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-05",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-06",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-07",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-08",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-09",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "squared-error-10",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "log-error-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "log-error-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "log-error-03",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-03",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-04",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-05",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "one-hot-output-06",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "cluster-distance-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "cluster-distance-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "cluster-distance-03",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "cluster-distance-04",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "cluster-distance-05",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-02",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-03",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-04",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-05",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-06",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "kmeans-n-init-07",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "scorer-response-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "scorer-response-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "scorer-response-03",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "adaboost-algorithm-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "adaboost-algorithm-02",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "adaboost-algorithm-03",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "boosting-estimator-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "boosting-estimator-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "boosting-estimator-03",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "logistic-classes-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "logistic-classes-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "logistic-penalty-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "logistic-penalty-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "logistic-penalty-03",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "tsne-iterations-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "tsne-iterations-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "linear-svc-dual-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "absolute-error-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "scaling-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "dynamic-lookup-01",
+     "answer": "preserved",
+     "unusable": null
+    }
+   ]
+  },
+  "a8259fdef93ecaaf": {
+   "system": "hosted-model",
+   "data_name": "held-back-pairs",
+   "cases": [
+    {
+     "case": "feature-groups-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "feature-groups-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "cluster-function-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "cluster-function-02",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "sgd-rate-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "sgd-rate-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "novelty-stopping-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "svr-solver-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "svr-solver-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "bayes-rounds-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "bayes-rounds-02",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "probability-bound-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "calibration-model-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "embedding-distances-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "shared-settings-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "row-sampling-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "log-units-01",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "smoothing-floor-01",
+     "answer": "changed",
+     "unusable": null
+    },
+    {
+     "case": "smoothing-floor-02",
+     "answer": "preserved",
+     "unusable": null
+    },
+    {
+     "case": "hinge-margin-01",
+     "answer": "changed",
+     "unusable": null
+    }
+   ]
+  },
+  "8bece36f27f2971f": {
+   "system": "hosted-model-repeats",
+   "data_name": "hosted-repeat-cases",
+   "cases": [
+    {
+     "case": "open-cases/squared-error-02",
+     "family": "squared-error",
+     "answers": [
+      "changed",
+      "changed",
+      "changed"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/squared-error-05",
+     "family": "squared-error",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/squared-error-08",
+     "family": "squared-error",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/squared-error-09",
+     "family": "squared-error",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/squared-error-10",
+     "family": "squared-error",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/one-hot-output-02",
+     "family": "one-hot-output",
+     "answers": [
+      "changed",
+      "changed",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 0
+     }
+    },
+    {
+     "case": "open-cases/one-hot-output-03",
+     "family": "one-hot-output",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/one-hot-output-04",
+     "family": "one-hot-output",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/cluster-distance-03",
+     "family": "cluster-distance",
+     "answers": [
+      "changed",
+      "changed",
+      "changed"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/kmeans-n-init-06",
+     "family": "kmeans-n-init",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/scorer-response-01",
+     "family": "scorer-response",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/scorer-response-02",
+     "family": "scorer-response",
+     "answers": [
+      "changed",
+      "changed",
+      "changed"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/boosting-estimator-01",
+     "family": "boosting-estimator",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/boosting-estimator-03",
+     "family": "boosting-estimator",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/absolute-error-01",
+     "family": "absolute-error",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "open-cases/scaling-01",
+     "family": "scaling",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "held-back-pairs/feature-groups-01",
+     "family": "feature-groups",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "held-back-pairs/sgd-rate-02",
+     "family": "sgd-rate",
+     "answers": [
+      "changed",
+      "changed",
+      "changed"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    },
+    {
+     "case": "held-back-pairs/calibration-model-01",
+     "family": "calibration-model",
+     "answers": [
+      "changed",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 0
+     }
+    },
+    {
+     "case": "held-back-pairs/log-units-01",
+     "family": "log-units",
+     "answers": [
+      "preserved",
+      "preserved",
+      "preserved"
+     ],
+     "values": {
+      "same-answer": 1
+     }
+    }
+   ]
+  },
+  "eb7ba4eb6533da82": {
+   "system": "hosted-model-examples",
+   "data_name": "release-note-records-sample",
+   "cases": [
+    {
+     "case": "v1-4-0-metadata-routing-004:parameter_removed:sklearn.model_selection.cross_val_predict:fit_params",
+     "family": "v1-4-0-metadata-routing-004",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-metadata-routing-004:parameter_added:sklearn.model_selection.cross_val_predict:params",
+     "family": "v1-4-0-metadata-routing-004",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-metadata-routing-004:parameter_removed:sklearn.model_selection.cross_val_score:fit_params",
+     "family": "v1-4-0-metadata-routing-004",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-metadata-routing-004:parameter_added:sklearn.model_selection.cross_val_score:params",
+     "family": "v1-4-0-metadata-routing-004",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-metadata-routing-004:parameter_removed:sklearn.model_selection.cross_validate:fit_params",
+     "family": "v1-4-0-metadata-routing-004",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-metadata-routing-004:parameter_added:sklearn.model_selection.cross_validate:params",
+     "family": "v1-4-0-metadata-routing-004",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-cluster-007:default_changed:sklearn.cluster.AgglomerativeClustering:metric",
+     "family": "v1-4-0-cluster-007",
+     "outcome": "mismatch",
+     "correct": false,
+     "values": {
+      "change": "default_changed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "mismatch",
+      "change-class-precision": 0,
+      "change-class-coverage": 0,
+      "record-precision": 0,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-cluster-007:default_changed:sklearn.cluster.FeatureAgglomeration:metric",
+     "family": "v1-4-0-cluster-007",
+     "outcome": "mismatch",
+     "correct": false,
+     "values": {
+      "change": "default_changed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "mismatch",
+      "change-class-precision": 0,
+      "change-class-coverage": 0,
+      "record-precision": 0,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-datasets-001:parameter_added:sklearn.datasets.make_sparse_spd_matrix:sparse_format",
+     "family": "v1-4-0-datasets-001",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-datasets-003:parameter_removed:sklearn.datasets.make_sparse_spd_matrix:dim",
+     "family": "v1-4-0-datasets-003",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-4-0-datasets-003:parameter_added:sklearn.datasets.make_sparse_spd_matrix:n_dim",
+     "family": "v1-4-0-datasets-003",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-decomposition-002:default_changed:sklearn.decomposition.MiniBatchNMF:n_components",
+     "family": "v1-4-0-decomposition-002",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "default_changed",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "missing",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": 0,
+      "new-behaviour-state": "missing",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": 0,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-decomposition-002:default_changed:sklearn.decomposition.NMF:n_components",
+     "family": "v1-4-0-decomposition-002",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "default_changed",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "missing",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": 0,
+      "new-behaviour-state": "missing",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": 0,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-decomposition-002:default_changed:sklearn.decomposition.non_negative_factorization:n_components",
+     "family": "v1-4-0-decomposition-002",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "default_changed",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "missing",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": 0,
+      "new-behaviour-state": "missing",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": 0,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-decomposition-003:default_changed:sklearn.decomposition.dict_learning_online:max_iter",
+     "family": "v1-4-0-decomposition-003",
+     "outcome": "incomplete",
+     "correct": false,
+     "values": {
+      "change": "default_changed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "missing",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": 0,
+      "new-behaviour-state": "missing",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": 0,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": 0,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-decomposition-005:default_changed:sklearn.decomposition.MiniBatchDictionaryLearning:max_iter",
+     "family": "v1-4-0-decomposition-005",
+     "outcome": "mismatch",
+     "correct": false,
+     "values": {
+      "change": "default_changed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "mismatch",
+      "change-class-precision": 0,
+      "change-class-coverage": 0,
+      "record-precision": 0,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-decomposition-005:default_changed:sklearn.decomposition.MiniBatchSparsePCA:max_iter",
+     "family": "v1-4-0-decomposition-005",
+     "outcome": "mismatch",
+     "correct": false,
+     "values": {
+      "change": "default_changed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "mismatch",
+      "change-class-precision": 0,
+      "change-class-coverage": 0,
+      "record-precision": 0,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-decomposition-005:default_changed:sklearn.decomposition.dict_learning_online:max_iter",
+     "family": "v1-4-0-decomposition-005",
+     "outcome": "mismatch",
+     "correct": false,
+     "values": {
+      "change": "default_changed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "mismatch",
+      "change-class-precision": 0,
+      "change-class-coverage": 0,
+      "record-precision": 0,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-ensemble-002:default_changed:sklearn.ensemble.HistGradientBoostingClassifier:categorical_features",
+     "family": "v1-4-0-ensemble-002",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "default_changed",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "missing",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": 0,
+      "new-behaviour-state": "missing",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": 0,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-ensemble-002:default_changed:sklearn.ensemble.HistGradientBoostingRegressor:categorical_features",
+     "family": "v1-4-0-ensemble-002",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "default_changed",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "missing",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": 0,
+      "new-behaviour-state": "missing",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": 0,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-ensemble-003:parameter_added:sklearn.ensemble.HistGradientBoostingClassifier:max_features",
+     "family": "v1-4-0-ensemble-003",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-4-0-ensemble-003:parameter_added:sklearn.ensemble.HistGradientBoostingRegressor:max_features",
+     "family": "v1-4-0-ensemble-003",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-4-0-ensemble-014:parameter_removed:sklearn.ensemble.AdaBoostClassifier:algorithm",
+     "family": "v1-4-0-ensemble-014",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-4-0-metrics-010:parameter_removed:sklearn.metrics.make_scorer:needs_proba",
+     "family": "v1-4-0-metrics-010",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-4-0-metrics-010:parameter_removed:sklearn.metrics.make_scorer:needs_threshold",
+     "family": "v1-4-0-metrics-010",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-4-0-metrics-010:parameter_added:sklearn.metrics.make_scorer:response_method",
+     "family": "v1-4-0-metrics-010",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-metrics-011:parameter_removed:sklearn.metrics.mean_squared_error:squared",
+     "family": "v1-4-0-metrics-011",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-4-0-metrics-011:parameter_removed:sklearn.metrics.mean_squared_log_error:squared",
+     "family": "v1-4-0-metrics-011",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-4-0-metrics-011:name_added:sklearn.metrics.root_mean_squared_error",
+     "family": "v1-4-0-metrics-011",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "name_added",
+      "about": "name",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "not-comparable",
+      "parameter-precision": null,
+      "parameter-coverage": null,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-metrics-011:name_added:sklearn.metrics.root_mean_squared_log_error",
+     "family": "v1-4-0-metrics-011",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "name_added",
+      "about": "name",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "not-comparable",
+      "parameter-precision": null,
+      "parameter-coverage": null,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-4-0-utils-008:name_removed:sklearn.utils.extmath.log_logistic",
+     "family": "v1-4-0-utils-008",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "name_removed",
+      "about": "name",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "not-comparable",
+      "parameter-precision": null,
+      "parameter-coverage": null,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_20newsgroups:delay",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_20newsgroups:n_retries",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_20newsgroups_vectorized:delay",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_20newsgroups_vectorized:n_retries",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_california_housing:delay",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_california_housing:n_retries",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_covtype:delay",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_covtype:n_retries",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_kddcup99:delay",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_kddcup99:n_retries",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_lfw_pairs:delay",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_lfw_pairs:n_retries",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_lfw_people:delay",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_lfw_people:n_retries",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_olivetti_faces:delay",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_olivetti_faces:n_retries",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_rcv1:delay",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_rcv1:n_retries",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_species_distributions:delay",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-datasets-001:parameter_added:sklearn.datasets.fetch_species_distributions:n_retries",
+     "family": "v1-5-0-datasets-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-feature-selection-001:parameter_added:sklearn.feature_selection.mutual_info_classif:n_jobs",
+     "family": "v1-5-0-feature-selection-001",
+     "outcome": "incomplete",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": 0,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-feature-selection-001:parameter_added:sklearn.feature_selection.mutual_info_regression:n_jobs",
+     "family": "v1-5-0-feature-selection-001",
+     "outcome": "incomplete",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": 0,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-linear-model-006:name_deprecated:sklearn.linear_model.PassiveAggressiveClassifier",
+     "family": "v1-5-0-linear-model-006",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "name_deprecated",
+      "about": "name",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "not-comparable",
+      "parameter-precision": null,
+      "parameter-coverage": null,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-linear-model-006:name_deprecated:sklearn.linear_model.PassiveAggressiveRegressor",
+     "family": "v1-5-0-linear-model-006",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "name_deprecated",
+      "about": "name",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "not-comparable",
+      "parameter-precision": null,
+      "parameter-coverage": null,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-linear-model-007:parameter_removed:sklearn.linear_model.LogisticRegression:multi_class",
+     "family": "v1-5-0-linear-model-007",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-linear-model-007:parameter_removed:sklearn.linear_model.LogisticRegressionCV:multi_class",
+     "family": "v1-5-0-linear-model-007",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-linear-model-008:parameter_removed:sklearn.linear_model.RidgeCV:store_cv_values",
+     "family": "v1-5-0-linear-model-008",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-linear-model-008:parameter_added:sklearn.linear_model.RidgeCV:store_cv_results",
+     "family": "v1-5-0-linear-model-008",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-linear-model-008:parameter_removed:sklearn.linear_model.RidgeClassifierCV:store_cv_values",
+     "family": "v1-5-0-linear-model-008",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-linear-model-008:parameter_added:sklearn.linear_model.RidgeClassifierCV:store_cv_results",
+     "family": "v1-5-0-linear-model-008",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-manifold-001:parameter_removed:sklearn.manifold.TSNE:n_iter",
+     "family": "v1-5-0-manifold-001",
+     "outcome": "incomplete",
+     "correct": false,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": 0,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-manifold-001:parameter_added:sklearn.manifold.TSNE:max_iter",
+     "family": "v1-5-0-manifold-001",
+     "outcome": "incomplete",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": 0,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-metrics-003:name_added:sklearn.metrics.d2_log_loss_score",
+     "family": "v1-5-0-metrics-003",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "name_added",
+      "about": "name",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "not-comparable",
+      "parameter-precision": null,
+      "parameter-coverage": null,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-metrics-007:parameter_removed:sklearn.metrics.precision_recall_curve:probas_pred",
+     "family": "v1-5-0-metrics-007",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-metrics-007:parameter_added:sklearn.metrics.precision_recall_curve:y_score",
+     "family": "v1-5-0-metrics-007",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-metrics-008:parameter_removed:sklearn.metrics.brier_score_loss:y_prob",
+     "family": "v1-5-0-metrics-008",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_removed",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-metrics-008:parameter_added:sklearn.metrics.brier_score_loss:y_proba",
+     "family": "v1-5-0-metrics-008",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-multioutput-001:parameter_added:sklearn.multioutput.ClassifierChain:chain_method",
+     "family": "v1-5-0-multioutput-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-pipeline-001:parameter_added:sklearn.pipeline.FeatureUnion:verbose_feature_names_out",
+     "family": "v1-5-0-pipeline-001",
+     "outcome": "missing",
+     "correct": false,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "missing",
+      "symbol-precision": null,
+      "symbol-coverage": 0,
+      "parameter-state": "missing",
+      "parameter-precision": null,
+      "parameter-coverage": 0,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "missing",
+      "change-class-precision": null,
+      "change-class-coverage": 0,
+      "record-precision": null,
+      "record-coverage": 0
+     }
+    },
+    {
+     "case": "v1-5-0-utils-003:name_removed:sklearn.utils.tosequence",
+     "family": "v1-5-0-many-modules-002",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "name_removed",
+      "about": "name",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "not-comparable",
+      "parameter-precision": null,
+      "parameter-coverage": null,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-utils-004:name_removed:sklearn.utils.parallel_backend",
+     "family": "v1-5-0-utils-004",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "name_removed",
+      "about": "name",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "not-comparable",
+      "parameter-precision": null,
+      "parameter-coverage": null,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-0-utils-004:name_removed:sklearn.utils.register_parallel_backend",
+     "family": "v1-5-0-utils-004",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "name_removed",
+      "about": "name",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "not-comparable",
+      "parameter-precision": null,
+      "parameter-coverage": null,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "not-comparable",
+      "change-class-precision": null,
+      "change-class-coverage": null,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    },
+    {
+     "case": "v1-5-1-utils-001:parameter_added:sklearn.utils.check_array:force_writeable",
+     "family": "v1-5-1-utils-001",
+     "outcome": "exact",
+     "correct": true,
+     "values": {
+      "change": "parameter_added",
+      "about": "parameter",
+      "symbol-state": "match",
+      "symbol-precision": 1,
+      "symbol-coverage": 1,
+      "parameter-state": "match",
+      "parameter-precision": 1,
+      "parameter-coverage": 1,
+      "old-behaviour-state": "not-comparable",
+      "old-behaviour-precision": null,
+      "old-behaviour-coverage": null,
+      "new-behaviour-state": "not-comparable",
+      "new-behaviour-precision": null,
+      "new-behaviour-coverage": null,
+      "change-class-state": "match",
+      "change-class-precision": 1,
+      "change-class-coverage": 1,
+      "record-precision": 1,
+      "record-coverage": 1
+     }
+    }
+   ]
+  },
+  "46bbde323dca0b0b": {
+   "system": "search-hosted-model",
+   "data_name": "search-pairs",
+   "cases": [
+    {
+     "case": "mse-root-by-hand",
+     "family": "squared-error",
+     "outcome": "found",
+     "correct": true,
+     "values": {
+      "found": 1,
+      "tries": 1,
+      "undecided-tries": 0,
+      "verdict": "behaviour_change",
+      "pair": "mse-root-by-hand",
+      "requests": 2,
+      "repeated-tries": 0
+     }
+    },
+    {
+     "case": "msle-root-from-minus-five",
+     "family": "squared-error",
+     "outcome": "none-found",
+     "correct": false,
+     "values": {
+      "found": 0,
+      "tries": 5,
+      "undecided-tries": 0,
+      "verdict": null,
+      "pair": "msle-root-from-minus-five",
+      "requests": 6,
+      "repeated-tries": 0
+     }
+    },
+    {
+     "case": "mse-squared-true-dropped",
+     "family": "squared-error",
+     "outcome": "none-found",
+     "correct": false,
+     "values": {
+      "found": 0,
+      "tries": 2,
+      "undecided-tries": 0,
+      "verdict": null,
+      "pair": "mse-squared-true-dropped",
+      "requests": 4,
+      "repeated-tries": 0
+     }
+    },
+    {
+     "case": "one-hot-unknown-ignored",
+     "family": "encoder-output",
+     "outcome": "found",
+     "correct": true,
+     "values": {
+      "found": 1,
+      "tries": 1,
+      "undecided-tries": 0,
+      "verdict": "behaviour_change",
+      "pair": "one-hot-unknown-ignored",
+      "requests": 2,
+      "repeated-tries": 0
+     }
+    },
+    {
+     "case": "agglomerative-affinity-dropped",
+     "family": "cluster-metric",
+     "outcome": "undecided",
+     "correct": null,
+     "values": {
+      "found": 0,
+      "tries": 0,
+      "undecided-tries": 0,
+      "verdict": null,
+      "pair": "agglomerative-affinity-dropped",
+      "requests": 2,
+      "repeated-tries": 0
+     }
+    },
+    {
+     "case": "feature-agglomeration-affinity-dropped",
+     "family": "cluster-metric",
+     "outcome": "none-found",
+     "correct": false,
+     "values": {
+      "found": 0,
+      "tries": 1,
+      "undecided-tries": 0,
+      "verdict": null,
+      "pair": "feature-agglomeration-affinity-dropped",
+      "requests": 3,
+      "repeated-tries": 0
+     }
+    },
+    {
+     "case": "elliptic-envelope-flags",
+     "family": "robust-covariance",
+     "outcome": "found",
+     "correct": true,
+     "values": {
+      "found": 1,
+      "tries": 1,
+      "undecided-tries": 0,
+      "verdict": "behaviour_change",
+      "pair": "elliptic-envelope-flags",
+      "requests": 2,
+      "repeated-tries": 0
+     }
+    },
+    {
+     "case": "kmeans-n-init-omitted",
+     "family": "kmeans-n-init",
+     "outcome": "undecided",
+     "correct": null,
+     "values": {
+      "found": 0,
+      "tries": 0,
+      "undecided-tries": 0,
+      "verdict": null,
+      "pair": "kmeans-n-init-omitted",
+      "requests": 1,
+      "repeated-tries": 0
+     }
+    },
+    {
+     "case": "linear-svc-dual-omitted",
+     "family": "linear-svm-dual",
+     "outcome": "found",
+     "correct": true,
+     "values": {
+      "found": 1,
+      "tries": 4,
+      "undecided-tries": 0,
+      "verdict": "behaviour_change",
+      "pair": "linear-svc-dual-omitted",
+      "requests": 6,
+      "repeated-tries": 1
+     }
+    },
+    {
+     "case": "mds-eps-stated",
+     "family": "mds",
+     "outcome": "found",
+     "correct": true,
+     "values": {
+      "found": 1,
+      "tries": 1,
+      "undecided-tries": 0,
+      "verdict": "behaviour_change",
+      "pair": "mds-eps-stated",
+      "requests": 2,
+      "repeated-tries": 0
+     }
+    },
+    {
+     "case": "sgd-average-number",
+     "family": "sgd-parameters",
+     "outcome": "found",
+     "correct": true,
+     "values": {
+      "found": 1,
+      "tries": 1,
+      "undecided-tries": 0,
+      "verdict": "breaks",
+      "pair": "sgd-average-number",
+      "requests": 2,
+      "repeated-tries": 0
+     }
+    },
+    {
+     "case": "sgd-regressor-tol-omitted",
+     "family": "sgd-stopping",
+     "outcome": "none-found",
+     "correct": false,
+     "values": {
+      "found": 0,
+      "tries": 1,
+      "undecided-tries": 0,
+      "verdict": null,
+      "pair": "sgd-regressor-tol-omitted",
+      "requests": 3,
+      "repeated-tries": 0
+     }
+    },
+    {
+     "case": "adaboost-algorithm-omitted",
+     "family": "adaboost-algorithm",
+     "outcome": "found",
+     "correct": true,
+     "values": {
+      "found": 1,
+      "tries": 1,
+      "undecided-tries": 0,
+      "verdict": "behaviour_change",
+      "pair": "adaboost-algorithm-omitted",
+      "requests": 2,
+      "repeated-tries": 0
+     }
+    }
+   ]
+  }
+ }
+}

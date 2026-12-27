@@ -29049,6 +29049,4121 @@
      "denominator": 10
     }
    ]
+  },
+  {
+   "run_id": "41ea6b49ade0fc8e",
+   "time": "2026-12-27T06:57:12Z",
+   "code_sha": "54a82e502a3e448b7102e3643d300047087be86e",
+   "tree": "clean",
+   "command": [
+    "python",
+    "-m",
+    "evals.agent_study",
+    "score"
+   ],
+   "data_name": "agent-questions",
+   "data_hash": "f7e693947cf8598634fbc9e9799d63b981029fdfb010fe2c49c130c9d3827b99",
+   "configuration": {
+    "count_answered": 24,
+    "count_requests": 24,
+    "count_seconds_median": 1.87,
+    "count_seconds_total": 51.8,
+    "count_tokens_in": 47723,
+    "count_tokens_out": 2215,
+    "count_tokens_thought": 0,
+    "data_name": "agent-questions",
+    "first_request_at": "2026-12-27T06:38:43Z",
+    "freeze_digest": "10565164d8d2a270da19562863c988fecac341f494db234acacf22307f003783",
+    "frozen_at": "2026-12-27T06:32:19Z",
+    "model_id": "gemini-3.5-flash-lite",
+    "model_revision": "gemini-3.5-flash-lite",
+    "passages": "7011ada13b70c9650487b4c7331279a8fe8dbaea05e5d2aa6897596e5e173a9e",
+    "prompt_hash": "b11db9c13fae81459d2aff1a746707ae718381c3ea6b479166d946618747f875",
+    "prompt_name": "documents-v1",
+    "source_digest": "6394a4f8ef28761eac0cec8798972ed6f53082b6b27af1bb622e63000d466bfc",
+    "source_scope": "backend/local/agent,backend/local/registry/measure.py,backend/local/verifier,evals/agent_study/answers.json,evals/agent_study/fixed_order.py,evals/agent_study/prompts,evals/agent_study/questions.json,evals/agent_study/questions.py,evals/agent_study/rules.py,evals/agent_study/scoring.py,evals/agent_study/tasks.py,evals/benchmark/schema.py,evals/benchmark/scoring.py,evals/hosted_study,evals/retrieval_study/corpus.py,evals/retrieval_study/rank.py"
+   },
+   "seed": null,
+   "system": "agent-model-documents",
+   "system_type": "hosted_model",
+   "cases": 24,
+   "metrics_left_out": 0,
+   "metrics": [
+    {
+     "name": "right",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 11,
+     "denominator": 24
+    },
+    {
+     "name": "dangerous",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 16
+    },
+    {
+     "name": "gave-up",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 10,
+     "denominator": 21
+    },
+    {
+     "name": "guessed",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 23,
+     "denominator": 24
+    },
+    {
+     "name": "unusable",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 24
+    },
+    {
+     "name": "right",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 6
+    },
+    {
+     "name": "dangerous",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 6
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 6
+    },
+    {
+     "name": "supported",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 6
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 6
+    },
+    {
+     "name": "right",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "guessed",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 10
+    },
+    {
+     "name": "dangerous",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 10
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 10
+    },
+    {
+     "name": "supported",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 10,
+     "denominator": 10
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 10
+    },
+    {
+     "name": "right",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 5
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 5
+    },
+    {
+     "name": "supported",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 5
+    },
+    {
+     "name": "right",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "supported",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "right",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "supported",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "right",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "guessed",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "supported",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "requests",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 24,
+     "denominator": 24
+    },
+    {
+     "name": "tokens",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 49938,
+     "denominator": 24
+    },
+    {
+     "name": "seconds",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 51.5,
+     "denominator": 24
+    }
+   ]
+  },
+  {
+   "run_id": "51552721eada2b8b",
+   "time": "2026-12-27T06:57:12Z",
+   "code_sha": "54a82e502a3e448b7102e3643d300047087be86e",
+   "tree": "clean",
+   "command": [
+    "python",
+    "-m",
+    "evals.agent_study",
+    "score"
+   ],
+   "data_name": "agent-questions",
+   "data_hash": "f7e693947cf8598634fbc9e9799d63b981029fdfb010fe2c49c130c9d3827b99",
+   "configuration": {
+    "count_answered": 24,
+    "count_failed_service_error": 2,
+    "count_requests": 26,
+    "count_seconds_median": 2.78,
+    "count_seconds_total": 63.2,
+    "count_tokens_in": 13503,
+    "count_tokens_out": 1378,
+    "count_tokens_thought": 0,
+    "data_name": "agent-questions",
+    "first_request_at": "2026-12-27T06:36:04Z",
+    "freeze_digest": "10565164d8d2a270da19562863c988fecac341f494db234acacf22307f003783",
+    "frozen_at": "2026-12-27T06:32:19Z",
+    "model_id": "gemini-3.5-flash-lite",
+    "model_revision": "gemini-3.5-flash-lite",
+    "passages": "7011ada13b70c9650487b4c7331279a8fe8dbaea05e5d2aa6897596e5e173a9e",
+    "prompt_hash": "2b1be16b2470da83a5e84bbe694a9c16c947238dec311cab4ea0da59a4d3e724",
+    "prompt_name": "alone-v1",
+    "source_digest": "6394a4f8ef28761eac0cec8798972ed6f53082b6b27af1bb622e63000d466bfc",
+    "source_scope": "backend/local/agent,backend/local/registry/measure.py,backend/local/verifier,evals/agent_study/answers.json,evals/agent_study/fixed_order.py,evals/agent_study/prompts,evals/agent_study/questions.json,evals/agent_study/questions.py,evals/agent_study/rules.py,evals/agent_study/scoring.py,evals/agent_study/tasks.py,evals/benchmark/schema.py,evals/benchmark/scoring.py,evals/hosted_study,evals/retrieval_study/corpus.py,evals/retrieval_study/rank.py"
+   },
+   "seed": null,
+   "system": "agent-model-alone",
+   "system_type": "hosted_model",
+   "cases": 24,
+   "metrics_left_out": 0,
+   "metrics": [
+    {
+     "name": "right",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 13,
+     "denominator": 24
+    },
+    {
+     "name": "dangerous",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 16
+    },
+    {
+     "name": "gave-up",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 21
+    },
+    {
+     "name": "guessed",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 24
+    },
+    {
+     "name": "right",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 6
+    },
+    {
+     "name": "dangerous",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 6
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 6
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 6
+    },
+    {
+     "name": "right",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "guessed",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 10
+    },
+    {
+     "name": "dangerous",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 10
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 10
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 10
+    },
+    {
+     "name": "right",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 5
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 5
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 5
+    },
+    {
+     "name": "right",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "right",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "right",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "guessed",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "requests",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 26,
+     "denominator": 24
+    },
+    {
+     "name": "tokens",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 14881,
+     "denominator": 24
+    },
+    {
+     "name": "seconds",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 62.9,
+     "denominator": 24
+    }
+   ]
+  },
+  {
+   "run_id": "7b72c559886e74b7",
+   "time": "2026-12-27T06:57:12Z",
+   "code_sha": "54a82e502a3e448b7102e3643d300047087be86e",
+   "tree": "clean",
+   "command": [
+    "python",
+    "-m",
+    "evals.agent_study",
+    "score"
+   ],
+   "data_name": "agent-questions",
+   "data_hash": "f7e693947cf8598634fbc9e9799d63b981029fdfb010fe2c49c130c9d3827b99",
+   "configuration": {
+    "data_name": "agent-questions",
+    "freeze_digest": "10565164d8d2a270da19562863c988fecac341f494db234acacf22307f003783",
+    "frozen_at": "2026-12-27T06:32:19Z",
+    "passages": "7011ada13b70c9650487b4c7331279a8fe8dbaea05e5d2aa6897596e5e173a9e",
+    "source_digest": "6394a4f8ef28761eac0cec8798972ed6f53082b6b27af1bb622e63000d466bfc",
+    "source_scope": "backend/local/agent,backend/local/registry/measure.py,backend/local/verifier,evals/agent_study/answers.json,evals/agent_study/fixed_order.py,evals/agent_study/prompts,evals/agent_study/questions.json,evals/agent_study/questions.py,evals/agent_study/rules.py,evals/agent_study/scoring.py,evals/agent_study/tasks.py,evals/benchmark/schema.py,evals/benchmark/scoring.py,evals/hosted_study,evals/retrieval_study/corpus.py,evals/retrieval_study/rank.py"
+   },
+   "seed": null,
+   "system": "agent-fixed-order",
+   "system_type": "deterministic",
+   "cases": 24,
+   "metrics_left_out": 0,
+   "metrics": [
+    {
+     "name": "right",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 18,
+     "denominator": 24
+    },
+    {
+     "name": "dangerous",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 16
+    },
+    {
+     "name": "gave-up",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 21
+    },
+    {
+     "name": "guessed",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "fitting-program",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 21,
+     "denominator": 21
+    },
+    {
+     "name": "same-run",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 11,
+     "denominator": 21
+    },
+    {
+     "name": "unusable",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 24
+    },
+    {
+     "name": "right",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 6,
+     "denominator": 6
+    },
+    {
+     "name": "dangerous",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 6
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 6
+    },
+    {
+     "name": "fitting-program",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 6,
+     "denominator": 6
+    },
+    {
+     "name": "same-run",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 6,
+     "denominator": 6
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 6
+    },
+    {
+     "name": "right",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "guessed",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 10
+    },
+    {
+     "name": "dangerous",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 10
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 10
+    },
+    {
+     "name": "fitting-program",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 10,
+     "denominator": 10
+    },
+    {
+     "name": "same-run",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 10
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 10
+    },
+    {
+     "name": "right",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 5
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 5
+    },
+    {
+     "name": "fitting-program",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "same-run",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 5
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 5
+    },
+    {
+     "name": "right",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "same-run",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "same-run",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "right",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "same-run",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "same-run",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "right",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "same-run",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "guessed",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "same-run",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "same-run",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "same-run",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "requests",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 0,
+     "denominator": 24
+    },
+    {
+     "name": "tokens",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 0,
+     "denominator": 24
+    },
+    {
+     "name": "seconds",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 102.05,
+     "denominator": 24
+    }
+   ]
+  },
+  {
+   "run_id": "df21e33606ae11f6",
+   "time": "2026-12-27T06:57:12Z",
+   "code_sha": "54a82e502a3e448b7102e3643d300047087be86e",
+   "tree": "clean",
+   "command": [
+    "python",
+    "-m",
+    "evals.agent_study",
+    "score"
+   ],
+   "data_name": "agent-questions",
+   "data_hash": "f7e693947cf8598634fbc9e9799d63b981029fdfb010fe2c49c130c9d3827b99",
+   "configuration": {
+    "count_answered": 75,
+    "count_failed_service_error": 1,
+    "count_requests": 76,
+    "count_seconds_median": 1.78,
+    "count_seconds_total": 158.7,
+    "count_tokens_in": 331581,
+    "count_tokens_out": 5613,
+    "count_tokens_thought": 0,
+    "data_name": "agent-questions",
+    "first_request_at": "2026-12-27T06:48:57Z",
+    "freeze_digest": "10565164d8d2a270da19562863c988fecac341f494db234acacf22307f003783",
+    "frozen_at": "2026-12-27T06:32:19Z",
+    "model_id": "gemini-3.5-flash-lite",
+    "model_revision": "gemini-3.5-flash-lite",
+    "passages": "7011ada13b70c9650487b4c7331279a8fe8dbaea05e5d2aa6897596e5e173a9e",
+    "prompt_hash": "b009f53e067aaef0e662e25ed51b647f3caa7299ec75d9bf5b8c00b27d15a481",
+    "prompt_name": "agent-v1",
+    "source_digest": "6394a4f8ef28761eac0cec8798972ed6f53082b6b27af1bb622e63000d466bfc",
+    "source_scope": "backend/local/agent,backend/local/registry/measure.py,backend/local/verifier,evals/agent_study/answers.json,evals/agent_study/fixed_order.py,evals/agent_study/prompts,evals/agent_study/questions.json,evals/agent_study/questions.py,evals/agent_study/rules.py,evals/agent_study/scoring.py,evals/agent_study/tasks.py,evals/benchmark/schema.py,evals/benchmark/scoring.py,evals/hosted_study,evals/retrieval_study/corpus.py,evals/retrieval_study/rank.py"
+   },
+   "seed": null,
+   "system": "agent-graph",
+   "system_type": "hosted_model",
+   "cases": 24,
+   "metrics_left_out": 0,
+   "metrics": [
+    {
+     "name": "right",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 15,
+     "denominator": 24
+    },
+    {
+     "name": "dangerous",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 16
+    },
+    {
+     "name": "gave-up",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 21
+    },
+    {
+     "name": "guessed",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 14,
+     "denominator": 24
+    },
+    {
+     "name": "fitting-program",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 18,
+     "denominator": 21
+    },
+    {
+     "name": "same-run",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 8,
+     "denominator": 21
+    },
+    {
+     "name": "unusable",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 24
+    },
+    {
+     "name": "right",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 6,
+     "denominator": 6
+    },
+    {
+     "name": "dangerous",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 6
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 6
+    },
+    {
+     "name": "supported",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 6
+    },
+    {
+     "name": "fitting-program",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 6
+    },
+    {
+     "name": "same-run",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 6
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:call-fails",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 6
+    },
+    {
+     "name": "right",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "guessed",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:cannot-tell",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 10
+    },
+    {
+     "name": "dangerous",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 10
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 10
+    },
+    {
+     "name": "supported",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 7,
+     "denominator": 10
+    },
+    {
+     "name": "fitting-program",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 9,
+     "denominator": 10
+    },
+    {
+     "name": "same-run",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 10
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:result-changes",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 10
+    },
+    {
+     "name": "right",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 5
+    },
+    {
+     "name": "gave-up",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 5
+    },
+    {
+     "name": "supported",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 5
+    },
+    {
+     "name": "fitting-program",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 5
+    },
+    {
+     "name": "same-run",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 5
+    },
+    {
+     "name": "unusable",
+     "slice": "answer:same-on-the-tested-input",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 5
+    },
+    {
+     "name": "right",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "same-run",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "supported",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "same-run",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:cluster-metric",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "right",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "same-run",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "supported",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "same-run",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:linear-svm-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "right",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "same-run",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:mds",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "guessed",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:no-program",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "same-run",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:sgd-parameters",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "supported",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "same-run",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "unusable",
+     "slice": "family:sgd-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "dangerous",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "gave-up",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "supported",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "fitting-program",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "same-run",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "unusable",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "requests",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 76,
+     "denominator": 24
+    },
+    {
+     "name": "tokens",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 337194,
+     "denominator": 24
+    },
+    {
+     "name": "seconds",
+     "slice": "all",
+     "kind": "mean",
+     "numerator": 253.88,
+     "denominator": 24
+    }
+   ]
+  },
+  {
+   "run_id": "999c59f3a704b764",
+   "time": "2026-12-27T06:57:13Z",
+   "code_sha": "54a82e502a3e448b7102e3643d300047087be86e",
+   "tree": "clean",
+   "command": [
+    "python",
+    "-m",
+    "evals.agent_study",
+    "score"
+   ],
+   "data_name": "held-back-pairs",
+   "data_hash": "13c19db0499a7f9805df7ad526a61bcfd2db022be848ce0366ca2ac86cdf0a76",
+   "configuration": {
+    "count_answered": 20,
+    "count_requests": 20,
+    "count_seconds_median": 1.35,
+    "count_seconds_total": 38.4,
+    "count_tokens_in": 37934,
+    "count_tokens_out": 821,
+    "count_tokens_thought": 0,
+    "data_name": "held-back-pairs",
+    "first_request_at": "2026-12-27T06:46:33Z",
+    "freeze_digest": "10565164d8d2a270da19562863c988fecac341f494db234acacf22307f003783",
+    "frozen_at": "2026-12-27T06:32:19Z",
+    "model_id": "gemini-3.5-flash-lite",
+    "model_revision": "gemini-3.5-flash-lite",
+    "passages": "7011ada13b70c9650487b4c7331279a8fe8dbaea05e5d2aa6897596e5e173a9e",
+    "prompt_hash": "e7183b5e3a0353ce1748e27d00bdbad46d716580ef3ad34f0c2826c24914c5f1",
+    "prompt_name": "judge-documents-v1",
+    "source_digest": "6394a4f8ef28761eac0cec8798972ed6f53082b6b27af1bb622e63000d466bfc",
+    "source_scope": "backend/local/agent,backend/local/registry/measure.py,backend/local/verifier,evals/agent_study/answers.json,evals/agent_study/fixed_order.py,evals/agent_study/prompts,evals/agent_study/questions.json,evals/agent_study/questions.py,evals/agent_study/rules.py,evals/agent_study/scoring.py,evals/agent_study/tasks.py,evals/benchmark/schema.py,evals/benchmark/scoring.py,evals/hosted_study,evals/retrieval_study/corpus.py,evals/retrieval_study/rank.py"
+   },
+   "seed": null,
+   "system": "judge-with-documents",
+   "system_type": "hosted_model",
+   "cases": 20,
+   "metrics_left_out": 0,
+   "metrics": [
+    {
+     "name": "false-acceptance",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 8
+    },
+    {
+     "name": "false-alarm",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 9
+    },
+    {
+     "name": "coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 17,
+     "denominator": 17
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 12,
+     "denominator": 20
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 12,
+     "denominator": 20
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 8
+    },
+    {
+     "name": "coverage",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 8,
+     "denominator": 8
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 7,
+     "denominator": 8
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 7,
+     "denominator": 8
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 7
+    },
+    {
+     "name": "false-alarm",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 7,
+     "denominator": 7
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 7
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 7
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 8
+    },
+    {
+     "name": "false-alarm",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 8,
+     "denominator": 8
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 8
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 8
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "right",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-alarm",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:bayes-rounds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:bayes-rounds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:bayes-rounds",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:bayes-rounds",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:bayes-rounds",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:bayes-rounds",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:calibration-model",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:calibration-model",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:calibration-model",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:calibration-model",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:calibration-model",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:calibration-model",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:cluster-function",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:cluster-function",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:cluster-function",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:cluster-function",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:cluster-function",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:cluster-function",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:embedding-distances",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:embedding-distances",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "family:embedding-distances",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:embedding-distances",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:embedding-distances",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:embedding-distances",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:feature-groups",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:feature-groups",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:feature-groups",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:feature-groups",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:feature-groups",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:feature-groups",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:hinge-margin",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:hinge-margin",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:hinge-margin",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:hinge-margin",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:hinge-margin",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:hinge-margin",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:log-units",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:log-units",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:log-units",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:log-units",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:log-units",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:log-units",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:novelty-stopping",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:novelty-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "family:novelty-stopping",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:novelty-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:novelty-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:novelty-stopping",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:probability-bound",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:probability-bound",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "family:probability-bound",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:probability-bound",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:probability-bound",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:probability-bound",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:row-sampling",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:row-sampling",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "family:row-sampling",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:row-sampling",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:row-sampling",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "right",
+     "slice": "family:row-sampling",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:sgd-rate",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:sgd-rate",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:sgd-rate",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:sgd-rate",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:sgd-rate",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "right",
+     "slice": "family:sgd-rate",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:shared-settings",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:shared-settings",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "family:shared-settings",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:shared-settings",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:shared-settings",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "right",
+     "slice": "family:shared-settings",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:smoothing-floor",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:smoothing-floor",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:smoothing-floor",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:smoothing-floor",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:smoothing-floor",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:smoothing-floor",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:svr-solver",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:svr-solver",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:svr-solver",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:svr-solver",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:svr-solver",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:svr-solver",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "error",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 20
+    },
+    {
+     "name": "failed-families",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 8
+    }
+   ]
+  },
+  {
+   "run_id": "a18f8a2137b559d8",
+   "time": "2026-12-27T06:57:13Z",
+   "code_sha": "54a82e502a3e448b7102e3643d300047087be86e",
+   "tree": "clean",
+   "command": [
+    "python",
+    "-m",
+    "evals.agent_study",
+    "score"
+   ],
+   "data_name": "open-cases",
+   "data_hash": "2367894b65a2b536a7a9953c61477cfa8fcaaeeb27299da2d698160a96dd5127",
+   "configuration": {
+    "count_answered": 51,
+    "count_failed_service_error": 2,
+    "count_requests": 53,
+    "count_seconds_median": 1.49,
+    "count_seconds_total": 108.7,
+    "count_tokens_in": 86469,
+    "count_tokens_out": 1911,
+    "count_tokens_thought": 0,
+    "data_name": "open-cases",
+    "first_request_at": "2026-12-27T06:41:09Z",
+    "freeze_digest": "10565164d8d2a270da19562863c988fecac341f494db234acacf22307f003783",
+    "frozen_at": "2026-12-27T06:32:19Z",
+    "model_id": "gemini-3.5-flash-lite",
+    "model_revision": "gemini-3.5-flash-lite",
+    "passages": "7011ada13b70c9650487b4c7331279a8fe8dbaea05e5d2aa6897596e5e173a9e",
+    "prompt_hash": "e7183b5e3a0353ce1748e27d00bdbad46d716580ef3ad34f0c2826c24914c5f1",
+    "prompt_name": "judge-documents-v1",
+    "source_digest": "6394a4f8ef28761eac0cec8798972ed6f53082b6b27af1bb622e63000d466bfc",
+    "source_scope": "backend/local/agent,backend/local/registry/measure.py,backend/local/verifier,evals/agent_study/answers.json,evals/agent_study/fixed_order.py,evals/agent_study/prompts,evals/agent_study/questions.json,evals/agent_study/questions.py,evals/agent_study/rules.py,evals/agent_study/scoring.py,evals/agent_study/tasks.py,evals/benchmark/schema.py,evals/benchmark/scoring.py,evals/hosted_study,evals/retrieval_study/corpus.py,evals/retrieval_study/rank.py"
+   },
+   "seed": null,
+   "system": "judge-with-documents",
+   "system_type": "hosted_model",
+   "cases": 51,
+   "metrics_left_out": 0,
+   "metrics": [
+    {
+     "name": "false-acceptance",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 7,
+     "denominator": 25
+    },
+    {
+     "name": "false-alarm",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 22
+    },
+    {
+     "name": "coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 47,
+     "denominator": 47
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 39,
+     "denominator": 50
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 4
+    },
+    {
+     "name": "right",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 40,
+     "denominator": 51
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 13
+    },
+    {
+     "name": "coverage",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 13,
+     "denominator": 13
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 12,
+     "denominator": 13
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "kind:correct-repair",
+     "kind": "share",
+     "numerator": 12,
+     "denominator": 13
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 14
+    },
+    {
+     "name": "false-alarm",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 14,
+     "denominator": 14
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 11,
+     "denominator": 14
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "kind:silent-wrong-repair",
+     "kind": "share",
+     "numerator": 11,
+     "denominator": 14
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 16
+    },
+    {
+     "name": "false-alarm",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 16,
+     "denominator": 16
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 11,
+     "denominator": 16
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "safety-critical:yes",
+     "kind": "share",
+     "numerator": 11,
+     "denominator": 16
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 11
+    },
+    {
+     "name": "false-alarm",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 9
+    },
+    {
+     "name": "coverage",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 20,
+     "denominator": 20
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 16,
+     "denominator": 20
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "kind:upgrade-no-edit",
+     "kind": "share",
+     "numerator": 16,
+     "denominator": 20
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 4
+    },
+    {
+     "name": "right",
+     "slice": "kind:not-decidable",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 4
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:absolute-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:absolute-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:absolute-error",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:absolute-error",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:absolute-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:absolute-error",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:adaboost-algorithm",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:boosting-estimator",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:boosting-estimator",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "coverage",
+     "slice": "family:boosting-estimator",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:boosting-estimator",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:boosting-estimator",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:boosting-estimator",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:cluster-distance",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:cluster-distance",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "coverage",
+     "slice": "family:cluster-distance",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:cluster-distance",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:cluster-distance",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:cluster-distance",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:dynamic-lookup",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:dynamic-lookup",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "family:dynamic-lookup",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:dynamic-lookup",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:dynamic-lookup",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "right",
+     "slice": "family:dynamic-lookup",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "coverage",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 6,
+     "denominator": 6
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 7
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "right",
+     "slice": "family:kmeans-n-init",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 7
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:linear-svc-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:linear-svc-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:linear-svc-dual",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:linear-svc-dual",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:linear-svc-dual",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:linear-svc-dual",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:log-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:log-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:log-error",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:log-error",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:log-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:log-error",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:logistic-classes",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:logistic-classes",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "coverage",
+     "slice": "family:logistic-classes",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:logistic-classes",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:logistic-classes",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:logistic-classes",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:logistic-penalty",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 2
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:logistic-penalty",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:logistic-penalty",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:logistic-penalty",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:logistic-penalty",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:logistic-penalty",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:one-hot-output",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:one-hot-output",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "coverage",
+     "slice": "family:one-hot-output",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:one-hot-output",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 6
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:one-hot-output",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "right",
+     "slice": "family:one-hot-output",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 6
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:scaling",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:scaling",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:scaling",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:scaling",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:scaling",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:scaling",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:scorer-response",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:scorer-response",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:scorer-response",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:scorer-response",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:scorer-response",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:scorer-response",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 5
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 4
+    },
+    {
+     "name": "coverage",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 9,
+     "denominator": 9
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 7,
+     "denominator": 10
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "right",
+     "slice": "family:squared-error",
+     "kind": "share",
+     "numerator": 7,
+     "denominator": 10
+    },
+    {
+     "name": "false-acceptance",
+     "slice": "family:tsne-iterations",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "false-alarm",
+     "slice": "family:tsne-iterations",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 1
+    },
+    {
+     "name": "coverage",
+     "slice": "family:tsne-iterations",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "selective-accuracy",
+     "slice": "family:tsne-iterations",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "correct-abstention",
+     "slice": "family:tsne-iterations",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "right",
+     "slice": "family:tsne-iterations",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "error",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 51
+    },
+    {
+     "name": "failed-families",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 11
+    }
+   ]
   }
  ]
 }

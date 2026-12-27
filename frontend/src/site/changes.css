@@ -1,0 +1,40 @@
+/* Changes. */
+.change-page { padding-block: 48px 88px; }
+.change-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.change-tab { padding-inline: 16px; }
+.change-tab span { font-weight: 500; }
+.change-filters { margin-top: 22px; display: grid; gap: 16px 20px; align-items: end; }
+.change-filters .input, .change-filters .button { min-height: 52px; padding-inline: 16px; font-size: 17px; }
+.change-note { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 15px; color: var(--muted); }
+.change-note p:first-child { flex: 1 1 240px; }
+.change-count { font-weight: 600; color: var(--text); }
+
+.change-list { margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.change + .change { border-top: 1px solid var(--line-soft); }
+.change h3 { font-size: 15px; font-weight: 400; }
+.change button {
+  width: 100%; min-height: 64px; padding: 14px 20px; border: 0; background: none; text-align: left;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px;
+}
+.change button:hover, .change-open { background: var(--light); }
+.change button:focus-visible { outline-offset: -3px; }
+.change-name { flex: 1 1 230px; min-width: 0; overflow-wrap: anywhere; }
+.change-name strong { font-weight: 600; }
+.change-parameter { color: var(--link); }
+.change-when { display: block; margin-top: 3px; }
+.change-outcome { flex: 0 1 210px; }
+.change-proof { flex: 0 1 100px; }
+.change-body { padding: 4px 20px 26px; display: grid; gap: 18px; font-size: 16px; }
+.change-body dl {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px 32px;
+}
+.change-body dd { margin-top: 4px; }
+.change-body .details + .details { margin-top: -8px; }
+.change-none { padding: 32px 20px; color: var(--muted); }
+.change-next { margin-top: 18px; min-height: 48px; padding-inline: 20px; font-size: 17px; }
+
+@media (min-width: 861px) {
+  .change-filters { grid-template-columns: minmax(0, 1fr) 320px auto; }
+  .change-outcome { flex-basis: 270px; }
+  .change-proof { flex-basis: 130px; }
+}

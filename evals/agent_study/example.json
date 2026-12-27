@@ -1,0 +1,106 @@
+{
+ "saved": true,
+ "question": {
+  "id": "q01",
+  "text": "The code below ran on scikit-learn 1.3.2. The same code will now run on scikit-learn 1.8.0.\n\nimport sys\n\nfrom sklearn.impute import SimpleImputer\n\nfilled = SimpleImputer(strategy=sys.argv[1], fill_value=default).fit_transform(X)\n\nData: A table with 8 columns and some missing values. The types of the columns, the strategy and the value of default are not shown.\nRepeats: The call runs once.\nNumbers that are looked at: filled.\n\nWhat happens to this call with the upgrade from 1.3.2 to 1.8.0? Two numbers count as equal up to a relative difference of 0.000000001. The result counts as different only if its numbers differ by more than that, and not only because of the random seed."
+ },
+ "searches": [
+  {
+   "query": "SimpleImputer fill_value strategy",
+   "version": "1.3.2",
+   "passages": [
+    {
+     "id": "1.3.2/sklearn.impute.SimpleImputer/fill_value",
+     "quoted": []
+    },
+    {
+     "id": "1.3.2/sklearn.impute.SimpleImputer/keep_empty_features",
+     "quoted": []
+    },
+    {
+     "id": "1.3.2/sklearn.impute.SimpleImputer/strategy",
+     "quoted": []
+    },
+    {
+     "id": "1.3.2/sklearn.impute.IterativeImputer/fill_value",
+     "quoted": []
+    },
+    {
+     "id": "1.3.2/sklearn.impute.IterativeImputer/initial_strategy",
+     "quoted": []
+    }
+   ]
+  },
+  {
+   "query": "SimpleImputer fill_value strategy",
+   "version": "1.8.0",
+   "passages": [
+    {
+     "id": "1.8.0/sklearn.impute.SimpleImputer/fill_value",
+     "quoted": []
+    },
+    {
+     "id": "note/1.4.1/v1-4-1-impute-001",
+     "quoted": []
+    },
+    {
+     "id": "1.8.0/sklearn.impute.SimpleImputer/keep_empty_features",
+     "quoted": []
+    },
+    {
+     "id": "1.8.0/sklearn.impute.IterativeImputer/fill_value",
+     "quoted": []
+    },
+    {
+     "id": "note/1.5.0/v1-5-0-impute-001",
+     "quoted": []
+    }
+   ]
+  },
+  {
+   "query": "SimpleImputer same_kind fill_value",
+   "version": "1.8.0",
+   "passages": [
+    {
+     "id": "note/1.4.1/v1-4-1-impute-001",
+     "quoted": []
+    },
+    {
+     "id": "1.8.0/sklearn.impute.SimpleImputer/fill_value",
+     "quoted": []
+    },
+    {
+     "id": "1.8.0/sklearn.impute.SimpleImputer/keep_empty_features",
+     "quoted": []
+    },
+    {
+     "id": "1.8.0/sklearn.impute.IterativeImputer/fill_value",
+     "quoted": []
+    },
+    {
+     "id": "note/1.4.0/v1-4-0-support-for-scipy-sparse-arrays-023",
+     "quoted": []
+    }
+   ]
+  }
+ ],
+ "comparisons": [],
+ "answer": {
+  "explanation": "Depending on the table data, strategy, and fill_value, the call can either raise an error if fill_value cannot be cast or return the same imputed results, making the outcome dependent on the unspecified inputs.",
+  "quotes": [
+   {
+    "passage": "sklearn.impute\n: `impute.SimpleImputer` now raises an error in `.fit` and `.transform` if `fill_value` can not be cast to input value dtype with `casting='same_kind'`.",
+    "text": "sklearn.impute\n: `impute.SimpleImputer` now raises an error in `.fit` and `.transform` if `fill_value` can not be cast to input value dtype with `casting='same_kind'`."
+   }
+  ],
+  "comparisons": [],
+  "verdict": "cannot tell"
+ },
+ "supported": false,
+ "right_answer": "cannot tell",
+ "right": true,
+ "requests": 3,
+ "tokens_in": 14742,
+ "tokens_out": 270,
+ "seconds": 11.32
+}

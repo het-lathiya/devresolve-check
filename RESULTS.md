@@ -13,9 +13,10 @@ A run has an id of 16 characters, for example `ab26d0e41d6d85f9`. Search for it 
 | [Judging an edit](#judging-an-edit) | yes, [`evals/benchmark`](evals/benchmark/README.md) | yes, without the rows `checker-with-comparison` and `hosted-model` |
 | [Public projects](#public-projects) | only the check that read them | no |
 | [Silent changes](#silent-changes-from-release-notes) | the rule and the [training code](evals/change_classifier/README.md) | no, the labels are private |
-| [Hosted model](#a-hosted-model) | no | no |
-| [Search for inputs](#search-for-an-input-that-shows-a-difference) | no | no |
-| [Retrieval](#retrieval) | no | no |
+| [Hosted model](#a-hosted-model) | only what the agent uses | no |
+| [Agent](#an-agent-with-documents-and-tools) | yes, [`evals/agent_study`](evals/agent_study/README.md) | only the fixed order without a model |
+| [Search for inputs](#search-for-an-input-that-shows-a-difference) | only what the agent uses | no |
+| [Retrieval](#retrieval) | only what the agent uses | no |
 
 ## Judging an edit
 
@@ -28,7 +29,7 @@ A run has an id of 16 characters, for example `ab26d0e41d6d85f9`. Search for it 
 | `catalog-comparison` | both | 0/25 | 35/47 | 35/35 | 4/4 | `ab26d0e41d6d85f9` |
 | `hosted-model` | both | 9/25 | 47/47 | 34/51 | 0/4 | `a9be2941d4989d83` |
 
-`checker` is `devresolve check PATH`. `catalog-comparison` is `devresolve check --before OLD --after NEW`. `checker-with-comparison` was measured in the private project and is not in this copy. It uses an older comparison that needs the server code.
+`checker` is `devresolve check PATH`. `catalog-comparison` is `devresolve check --before OLD --after NEW`. `checker-with-comparison` uses an older comparison that needs the server code.
 
 20 more pairs were written and frozen before the rules. They were scored once when the rules were finished, and since then they are a regression check:
 
@@ -67,7 +68,7 @@ Two gaps are left. In one pair a number changed in a YAML file. The call is stil
 | Of these, the old call fails on 1.8.0. Only tested failures count | 11/200 (5.5%) | 3.1 to 9.6% | 11/190 (5.8%) | 3.3 to 10.1% | 28 | 5 |
 | Meets a change that only the documentation supports | 43/200 (21.5%) | 16.4 to 27.7% | 43/190 (22.6%) | 17.3 to 29.1% | 227 | 125 |
 
-**Limits.** A match means that the result *can* change, not that it did. Projects with a topic and stars are not typical code. In 16 of the 39 projects with a tested silent change the call is only in tests, examples or documentation. 40 findings were read inside the project: 35 were right, 5 wrong. The two faults behind the wrong ones were repaired later for most forms, and the numbers still contain them. No project is named. The study has no run id, because it is a count and no scored run. Its totals are not a file of this repository. The website serves them in [`site.json`](https://dev-resolve.vercel.app/data/site.json) and shows them.
+**Limits.** A match means that the result *can* change, not that it did. Projects with a topic and stars are not typical code. In 16 of the 39 projects with a tested silent change the call is only in tests, examples or documentation. 40 findings were read inside the project: 35 were right, 5 wrong. The two faults behind the wrong ones were repaired later for most forms, and the numbers still contain them. No project is named. The study has no run id, because it is a count and no scored run. Its totals are in [`frontend/public/data/site.json`](frontend/public/data/site.json), and the website shows them.
 
 ## Silent changes from release notes
 
@@ -105,6 +106,23 @@ It decides more than the check and is wrong more often. It never answered that i
 | Hosted model | 39/74 | 39/49 | `eb7ba4eb6533da82` |
 
 **Limits.** It is one small hosted model, with one prompt for each task, on one day and on our own cases. It may have seen the documentation of scikit-learn in its training. Another model or another prompt can answer in another way.
+
+## An agent with documents and tools
+
+*Does a model answer better when it may search the documentation and run both versions?* 24 questions show the code of one call and ask what happens to it from 1.3.2 to 1.8.0. The model is `gemini-3.5-flash-lite`. It names a reviewed test program and input values, and no code of it runs. Questions, prompts and the goal were fixed before the first counted request.
+
+| System | Right answers | Changed or failing calls called the same | Cannot tell, although an answer exists | Run |
+| --- | --- | --- | --- | --- |
+| Model alone | 13/24 | 4/16 | 2/21 | `51552721eada2b8b` |
+| Model with 5 passages of each version | 11/24 | 2/16 | 10/21 | `41ea6b49ade0fc8e` |
+| Agent | 15/24 | 3/16 | 1/21 | `df21e33606ae11f6` |
+| The same tools in a fixed order, no model | 18/24 | 3/16 | 2/21 | `7b72c559886e74b7` |
+
+**The agent missed its goal** of at least 18 right answers and at most 1 changed or failing call named the same. In all 3 of these errors it gave the program a value that the code does not have, and in 2 of them this hid a new default. One answer in our own list was wrong. The score stays as it was fixed. With that answer repaired the agent has 16 right answers and the fixed order 19.
+
+The 71 cases above were also asked again with passages of the documentation. The model then accepted 11/33 changed calls, before 12/33, and gave 2/31 false alarms, before 8/31.
+
+**Limits.** One small model, one prompt, our own questions about one library. The right answers come from runs of the same programs that the agent can call. [Rules](evals/agent_study/README.md), [every question and every wrong answer](evals/agent_study/results.md).
 
 ## Search for an input that shows a difference
 

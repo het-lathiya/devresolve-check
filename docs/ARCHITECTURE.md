@@ -1,6 +1,6 @@
 # Architecture
 
-How the check, the verifier and the evidence fit together. The website and its server belong to the private project and are not in this repository.
+How the check, the verifier and the evidence fit together. The [last part](#the-website-and-its-server) shows the website and its server. [One more part](#the-agent) shows the agent.
 
 ```mermaid
 flowchart LR
@@ -48,6 +48,31 @@ flowchart LR
 2. Each side runs in a process of its own, with the same NumPy and SciPy. Only scikit-learn differs. The process gets no setting and no credential of the caller.
 3. Fixed rules compare both results within a stated tolerance and give a verdict. No verdict says "safe".
 4. The run is saved with an id that is a hash of its content. [The catalog page](CATALOG.md#repeat-the-evidence) shows how to repeat it.
+
+## The website and its server
+
+They are apart from the check. The website shows saved answers of the check, and the server answers a described problem for three known migrations. [How to start them](RUNNING.md).
+
+| Part | Where | What it does |
+| --- | --- | --- |
+| Website | `frontend/src/` | All pages. Each reads a saved file from `frontend/public/`, and only the page Debugger calls the server. An answer is checked again before it is shown |
+| HTTP boundary | `src/devresolve_server/main.py`, `http_boundary.py`, `rate_limit.py` | Request ids, limits for size and rate, typed errors, and logs without the text of a report |
+| Investigation | `src/devresolve_server/investigation.py`, `investigation_policy.py` | Turns a report into one typed action, one question or no answer. Every claim needs a passage of the right version |
+| Search | `src/devresolve_server/retrieval.py`, `data/corpus.json` | SQLite full-text search in 20 reviewed passages. The version is filtered before the ranking |
+| List of changes on the web | `src/devresolve_server/catalog_api.py`, `data/catalog/public.json` | Pages and single entries, read only |
+| Adapter for a model | `src/devresolve_server/generation_provider.py` | Off by default. A proposal counts only when it is the action that the rules found |
+| Older review commands | `src/devresolve/compatibility.py`, `comparison.py`, `reports.py`, `workflow.py` | Compare two snapshots for the same three migrations. The website shows one saved report of them |
+
+## The agent
+
+A local experiment that neither the check nor the website uses. A hosted model gets a question about one call and may use two tools. [How it works](../src/devresolve/agent/README.md), [how it was tested](../evals/agent_study/README.md).
+
+| Part | Where | What it does |
+| --- | --- | --- |
+| Tools | `src/devresolve/agent/tools.py`, `documents.py`, `comparing.py` | Search the documentation of one exact version, and run one of the reviewed programs of the verifier on both. The model gives input values and never code |
+| Steps | `src/devresolve/agent/loop.py`, `answers.py` | One request, its tool calls, and a check of the answer against what the tools returned. Fixed limits for requests, calls and time |
+| Graph | `src/devresolve/agent/graph.py`, `store.py` | The same steps in LangGraph. The state is saved after each step, so a killed run goes on, and a person approves the answer before it is kept |
+| Trace | `src/devresolve/agent/outside_trace.py` | Sends a finished run to LangSmith, only when it is asked to. Off by default |
 
 ## Decisions and their cost
 

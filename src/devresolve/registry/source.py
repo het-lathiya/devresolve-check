@@ -15,7 +15,7 @@ import subprocess
 from devresolve.catalog.schema import digest
 from devresolve.contracts import ROOT
 
-SCOPE = ("src/devresolve", "evals")
+SCOPE = tuple(name for name in ("src/devresolve_server", "src/devresolve", "evals") if (ROOT / name).is_dir())
 # Pages and results are written after a run, so they cannot be part of what the run depends on.
 WRITTEN_LATER = re.compile(r"\.md$|(?:^|[/_-])results\.(?:json|jsonl|csv)$"
                            r"|^evals/(?:published_runs|gate_limits)\.json$")

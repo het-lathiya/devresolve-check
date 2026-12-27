@@ -1,0 +1,17 @@
+# Only the server and the public data that its index is built from.
+# A line such as !data/ also returns everything below it, so data/* follows.
+*
+!requirements-server.txt
+!src/
+src/*
+!src/devresolve_server/
+!src/devresolve_server/**
+!data/
+data/*
+!data/corpus.json
+!data/metrics.json
+!data/catalog/
+data/catalog/*
+!data/catalog/public.json
+**/__pycache__
+**/*.pyc

@@ -8,6 +8,12 @@ on:
 permissions:
   contents: read
 
+env:
+  DEVRESOLVE_LOAD_ENV: "false"
+  LANGSMITH_TRACING: "false"
+  MODEL_MODE: local
+  MODEL_ENABLED: "false"
+
 concurrency:
   group: verify-${{ github.ref }}
   cancel-in-progress: true
@@ -27,7 +33,7 @@ jobs:
         run: |
           python -m venv .venv
           .venv/bin/python -m pip install -e .
-          # Only the training code needs scikit-learn. A copy without that code has no such file.
+          # The check needs none of these. Each file belongs to a part that a copy can leave out.
           for extra in requirements-*.txt; do
             if [ -f "$extra" ]; then .venv/bin/python -m pip install -r "$extra"; fi
           done
@@ -36,3 +42,51 @@ jobs:
         run: .venv/bin/python -m unittest discover -s tests -t . -v
       - name: Benchmark
         run: .venv/bin/python -m evals.benchmark --system catalog-comparison
+  website-and-server:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Start the server and ask it
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install -e . -r requirements-server.txt
+          .venv/bin/python -m pip check
+          .venv/bin/python -m devresolve_server validate
+          .venv/bin/python -m devresolve_server build
+          .venv/bin/python -m evals.http_smoke
+      - name: Build the image of the server
+        run: docker build -t devresolve .
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+      - name: Test and build the website
+        working-directory: frontend
+        run: |
+          npm ci --no-audit --no-fund
+          npm run typecheck
+          npm run lint
+          npm run test
+          npm run build
+  agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Install the packages of the graph
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install -e . -r src/devresolve/requirements-graph.txt
+          .venv/bin/python -m pip check
+      - name: Agent with scripted answers, without a model and without a key
+        run: .venv/bin/python -m unittest discover -s tests -t . -p "test_agent*.py" -v

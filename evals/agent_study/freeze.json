@@ -1,0 +1,731 @@
+{
+ "frozen_at": "2026-12-27T06:32:19Z",
+ "content": {
+  "questions": {
+   "file": "2fef91d9ad09b404e3f9613ccb85af561f36eab00f01fca8156edd8ae891dc3f",
+   "ids": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q08",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20",
+    "q21",
+    "q22",
+    "q23",
+    "q24"
+   ],
+   "answers": {
+    "cannot tell": 3,
+    "result changes": 10,
+    "same on the tested input": 5,
+    "call fails": 6
+   },
+   "families": {
+    "adaboost-algorithm": 3,
+    "cluster-metric": 2,
+    "kmeans-n-init": 3,
+    "linear-svm-dual": 2,
+    "mds": 3,
+    "no-program": 3,
+    "sgd-parameters": 3,
+    "sgd-stopping": 3,
+    "squared-error": 2
+   },
+   "most_of_a_family": 3,
+   "note": "At most 3 questions come from one family, not 2 as planned. Without the two families of the practice, 8 families have saved runs of the same call on both versions. Two from each would give 16 questions, and 21 are needed.",
+   "practice_families": [
+    "encoder-output",
+    "robust-covariance"
+   ]
+  },
+  "right_answers": "30c7a03f56dd3eea91bff676d5c33846b7c62eb314f4906c1a99b0f9c5db2d43",
+  "model": "gemini-3.5-flash-lite",
+  "accepted_model_names": "(?:models/)?gemini\\-3\\.5\\-flash\\-lite(?:-\\d{3}|-\\d{2}-\\d{2,4})?",
+  "settings": {
+   "temperature": 0,
+   "candidateCount": 1,
+   "maxOutputTokens": 2048,
+   "thinkingConfig": {
+    "thinkingLevel": "MINIMAL"
+   },
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "explanation",
+     "quotes",
+     "comparisons",
+     "verdict"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "explanation": {
+      "type": "string",
+      "description": "One short sentence."
+     },
+     "quotes": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+       "type": "object",
+       "required": [
+        "passage",
+        "text"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "passage": {
+         "type": "string",
+         "description": "The id of a returned passage."
+        },
+        "text": {
+         "type": "string",
+         "description": "A few words of it, copied word for word."
+        }
+       }
+      }
+     },
+     "comparisons": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+       "type": "string"
+      },
+      "description": "The ids of the comparisons that the answer rests on."
+     },
+     "verdict": {
+      "type": "string",
+      "enum": [
+       "result changes",
+       "call fails",
+       "same on the tested input",
+       "cannot tell"
+      ]
+     }
+    }
+   }
+  },
+  "judge_settings": {
+   "temperature": 0,
+   "candidateCount": 1,
+   "maxOutputTokens": 1024,
+   "thinkingConfig": {
+    "thinkingLevel": "MINIMAL"
+   },
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "reason",
+     "answer"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "reason": {
+      "type": "string"
+     },
+     "answer": {
+      "type": "string",
+      "enum": [
+       "preserved",
+       "changed",
+       "cannot tell"
+      ]
+     }
+    }
+   }
+  },
+  "temperature_note": "The documentation of the service says that this model ignores the temperature.",
+  "limits": {
+   "practice": 15,
+   "alone": 24,
+   "documents": 24,
+   "agent": 96,
+   "judge": 71,
+   "reserve": 20,
+   "total": 250,
+   "one_question_of_the_agent": {
+    "requests": 4,
+    "tool_calls": 6,
+    "comparisons": 3,
+    "seconds": 120.0
+   },
+   "tries_for_one_request": 3,
+   "seconds_for_one_request": 30.0,
+   "seconds_between_requests": 6.1
+  },
+  "verdicts": [
+   "result changes",
+   "call fails",
+   "same on the tested input",
+   "cannot tell"
+  ],
+  "prompts": {
+   "alone-v1": "2b1be16b2470da83a5e84bbe694a9c16c947238dec311cab4ea0da59a4d3e724",
+   "documents-v1": "b11db9c13fae81459d2aff1a746707ae718381c3ea6b479166d946618747f875",
+   "judge-documents-v1": "e7183b5e3a0353ce1748e27d00bdbad46d716580ef3ad34f0c2826c24914c5f1",
+   "agent-v1": "b009f53e067aaef0e662e25ed51b647f3caa7299ec75d9bf5b8c00b27d15a481"
+  },
+  "agent": {
+   "system": "e46312cf8892fcd6e1c6b8e84fb2e5944603659b676484533932944e7ecbd28a",
+   "tools": "f9ed974bdb1e7675636872ba4fd85f1d81de34930e0171b007ce374170573e61"
+  },
+  "passages": {
+   "corpus": "7011ada13b70c9650487b4c7331279a8fe8dbaea05e5d2aa6897596e5e173a9e",
+   "questions": {
+    "q01": {
+     "1.3.2": [
+      "1.3.2/sklearn.impute.SimpleImputer/fill_value f4c7f261c17ff19d",
+      "1.3.2/sklearn.impute.SimpleImputer/keep_empty_features 7dc1f457e409ea15",
+      "1.3.2/sklearn.impute.IterativeImputer/fill_value 1594efcd5b27b236",
+      "1.3.2/sklearn.impute.SimpleImputer/strategy b87884cbf8c21479",
+      "1.3.2/sklearn.impute.IterativeImputer/initial_strategy 128cd8a7bd22b673"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.impute.SimpleImputer/fill_value f4c7f261c17ff19d",
+      "note/1.4.1/v1-4-1-impute-001 f3623991370407bb",
+      "1.8.0/sklearn.impute.SimpleImputer/keep_empty_features 7dc1f457e409ea15",
+      "note/1.5.0/v1-5-0-impute-001 668808f39b511ead",
+      "1.8.0/sklearn.impute.IterativeImputer/fill_value 1594efcd5b27b236"
+     ]
+    },
+    "q02": {
+     "1.3.2": [
+      "1.3.2/sklearn.manifold.MDS/eps ff46f774df93e245",
+      "1.3.2/sklearn.manifold.MDS/normalized_stress 2216d7407c790e79",
+      "1.3.2/sklearn.manifold.smacof/normalized_stress 6473f64197e4816c",
+      "1.3.2/sklearn.manifold.smacof/eps 10fdb48c8dbacc1d",
+      "1.3.2/sklearn.manifold.MDS/n_init 2b226441fb99ed67"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.manifold.MDS/normalized_stress 26f66cbdd18f7cf7",
+      "1.8.0/sklearn.manifold.smacof/normalized_stress b51f6fa3a0bcd500",
+      "1.8.0/sklearn.manifold.MDS/init f7e60228c54603ef",
+      "1.8.0/sklearn.manifold.MDS/n_init 9ad3556d03f1b63d",
+      "1.8.0/sklearn.manifold.MDS/eps 479421ee5c0d1ea1"
+     ]
+    },
+    "q03": {
+     "1.3.2": [
+      "1.3.2/sklearn.model_selection.cross_val_score/verbose dd9257b165c493b9",
+      "1.3.2/sklearn.model_selection.cross_val_score/estimator 502160e6e890af1f",
+      "1.3.2/sklearn.model_selection.cross_val_score/fit_params 7a3386069ddaffcf",
+      "1.3.2/sklearn.model_selection.cross_val_score/X 7b549e735fde1aee",
+      "1.3.2/sklearn.model_selection.cross_val_score/scoring c81757e3a6c34590"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.model_selection.cross_val_score/verbose dd9257b165c493b9",
+      "1.8.0/sklearn.model_selection.cross_val_score/params 2d87608fc9dc222c",
+      "1.8.0/sklearn.model_selection.cross_val_score/estimator 502160e6e890af1f",
+      "note/1.4.0/v1-4-0-metadata-routing-004 aa5fb23550200fc7",
+      "1.8.0/sklearn.model_selection.cross_val_score/X 47221cfdab0f0cb6"
+     ]
+    },
+    "q04": {
+     "1.3.2": [
+      "1.3.2/sklearn.cluster.MiniBatchKMeans/init_size 1f2e30d5bd5dbb6e",
+      "1.3.2/sklearn.cluster.MiniBatchKMeans/n_clusters b80d4c31e913599a",
+      "1.3.2/sklearn.cluster.MiniBatchKMeans/init 9bd21243b7cb45ea",
+      "1.3.2/sklearn.cluster.MiniBatchKMeans/random_state bf6b1912f61c0d4a",
+      "1.3.2/sklearn.cluster.MiniBatchKMeans/verbose dfd2ca60c1ac07aa"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.cluster.MiniBatchKMeans/init_size 1f2e30d5bd5dbb6e",
+      "1.8.0/sklearn.cluster.MiniBatchKMeans/n_clusters b80d4c31e913599a",
+      "1.8.0/sklearn.cluster.MiniBatchKMeans/random_state bf6b1912f61c0d4a",
+      "1.8.0/sklearn.cluster.MiniBatchKMeans/init b4ee424c81188ee2",
+      "1.8.0/sklearn.cluster.MiniBatchKMeans/verbose dfd2ca60c1ac07aa"
+     ]
+    },
+    "q05": {
+     "1.3.2": [
+      "1.3.2/sklearn.linear_model.SGDClassifier/random_state ae190b97aae5282c",
+      "1.3.2/sklearn.linear_model.SGDRegressor/random_state a96eff8c4a7bb7ac",
+      "1.3.2/sklearn.linear_model.SGDClassifier/shuffle b25bd5ab2c28429a",
+      "1.3.2/sklearn.linear_model.RidgeClassifier/random_state 6658d5e1f2aed924",
+      "1.3.2/sklearn.linear_model.SGDClassifier/verbose da9d353f471e3b40"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.linear_model.SGDClassifier/random_state ae190b97aae5282c",
+      "1.8.0/sklearn.linear_model.SGDRegressor/random_state a96eff8c4a7bb7ac",
+      "note/1.4.0/v1-4-0-linear-model-005 856497abc6cc0a2d",
+      "note/1.5.0/v1-5-0-linear-model-006 18475e10bfa16a7b",
+      "1.8.0/sklearn.linear_model.SGDClassifier/shuffle b25bd5ab2c28429a"
+     ]
+    },
+    "q06": {
+     "1.3.2": [
+      "1.3.2/sklearn.svm.LinearSVC/random_state 96a2310f96ed71f7",
+      "1.3.2/sklearn.svm.SVC/random_state 15dd9165a922d7a5",
+      "1.3.2/sklearn.linear_model.SGDOneClassSVM/random_state bd0f55ba63c34950",
+      "1.3.2/sklearn.svm.NuSVC/random_state 6e27ded64de13bc2",
+      "1.3.2/sklearn.svm.LinearSVC/max_iter 5db55aabccc0ba84"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.svm.LinearSVC/random_state 96a2310f96ed71f7",
+      "1.8.0/sklearn.svm.SVC/random_state 15dd9165a922d7a5",
+      "1.8.0/sklearn.linear_model.SGDOneClassSVM/random_state bd0f55ba63c34950",
+      "1.8.0/sklearn.svm.NuSVC/random_state 6e27ded64de13bc2",
+      "1.8.0/sklearn.svm.LinearSVC/max_iter 5db55aabccc0ba84"
+     ]
+    },
+    "q07": {
+     "1.3.2": [
+      "1.3.2/sklearn.linear_model.SGDOneClassSVM/random_state bd0f55ba63c34950",
+      "1.3.2/sklearn.linear_model.SGDOneClassSVM/max_iter 001841fba5a613b4",
+      "1.3.2/sklearn.linear_model.SGDOneClassSVM/verbose e14d08d3e3b336c5",
+      "1.3.2/sklearn.linear_model.SGDOneClassSVM/average f8b31bc5fe2b9fd4",
+      "1.3.2/sklearn.linear_model.SGDOneClassSVM/tol cf70404e137167a7"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.linear_model.SGDOneClassSVM/random_state bd0f55ba63c34950",
+      "1.8.0/sklearn.linear_model.SGDOneClassSVM/max_iter 8c348d3df63b2d51",
+      "note/1.5.0/v1-5-0-linear-model-006 18475e10bfa16a7b",
+      "1.8.0/sklearn.linear_model.SGDOneClassSVM/verbose e14d08d3e3b336c5",
+      "1.8.0/sklearn.linear_model.SGDOneClassSVM/average f8b31bc5fe2b9fd4"
+     ]
+    },
+    "q08": {
+     "1.3.2": [
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/random_state 59f12c82fc1732dc",
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/n_estimators 3c3eaae8b2fb58cd",
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/learning_rate aabeaddf35e9686d",
+      "1.3.2/sklearn.ensemble.AdaBoostRegressor/random_state 7d021bfe390e507d",
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/algorithm 53c8d32eca8979d1"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.ensemble.AdaBoostClassifier/random_state 59f12c82fc1732dc",
+      "1.8.0/sklearn.ensemble.AdaBoostClassifier/n_estimators 3c3eaae8b2fb58cd",
+      "1.8.0/sklearn.ensemble.AdaBoostClassifier/learning_rate aabeaddf35e9686d",
+      "note/1.4.0/v1-4-0-ensemble-014 6e457267fea2705b",
+      "1.8.0/sklearn.ensemble.AdaBoostRegressor/random_state 7d021bfe390e507d"
+     ]
+    },
+    "q09": {
+     "1.3.2": [
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/random_state 59f12c82fc1732dc",
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/n_estimators 3c3eaae8b2fb58cd",
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/learning_rate aabeaddf35e9686d",
+      "1.3.2/sklearn.ensemble.AdaBoostRegressor/random_state 7d021bfe390e507d",
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/estimator 86bb5085d826672c"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.ensemble.AdaBoostClassifier/random_state 59f12c82fc1732dc",
+      "1.8.0/sklearn.ensemble.AdaBoostClassifier/n_estimators 3c3eaae8b2fb58cd",
+      "1.8.0/sklearn.ensemble.AdaBoostClassifier/learning_rate aabeaddf35e9686d",
+      "1.8.0/sklearn.ensemble.AdaBoostRegressor/random_state 7d021bfe390e507d",
+      "note/1.4.0/v1-4-0-ensemble-014 6e457267fea2705b"
+     ]
+    },
+    "q10": {
+     "1.3.2": [
+      "1.3.2/sklearn.cluster.k_means/init bc8fcf4839b8ceb4",
+      "1.3.2/sklearn.cluster.BisectingKMeans/init aabe6ddcf1ec52f0",
+      "1.3.2/sklearn.cluster.kmeans_plusplus/random_state 95bcbe434985dd93",
+      "1.3.2/sklearn.cluster.k_means/n_clusters 104be2122aceb4c0",
+      "1.3.2/sklearn.cluster.KMeans/init 3b0133642ae01787"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.cluster.k_means/init bc8fcf4839b8ceb4",
+      "1.8.0/sklearn.cluster.BisectingKMeans/init aabe6ddcf1ec52f0",
+      "1.8.0/sklearn.cluster.kmeans_plusplus/random_state 95bcbe434985dd93",
+      "1.8.0/sklearn.cluster.k_means/n_clusters 104be2122aceb4c0",
+      "1.8.0/sklearn.cluster.k_means/random_state 890e071fb69cbd7d"
+     ]
+    },
+    "q11": {
+     "1.3.2": [
+      "1.3.2/sklearn.svm.LinearSVC/random_state 96a2310f96ed71f7",
+      "1.3.2/sklearn.svm.LinearSVC/loss 8873043fa63a51c2",
+      "1.3.2/sklearn.svm.SVC/random_state 15dd9165a922d7a5",
+      "1.3.2/sklearn.linear_model.SGDOneClassSVM/random_state bd0f55ba63c34950",
+      "1.3.2/sklearn.svm.NuSVC/random_state 6e27ded64de13bc2"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.svm.LinearSVC/random_state 96a2310f96ed71f7",
+      "1.8.0/sklearn.svm.LinearSVC/loss 8873043fa63a51c2",
+      "1.8.0/sklearn.svm.SVC/random_state 15dd9165a922d7a5",
+      "1.8.0/sklearn.linear_model.SGDOneClassSVM/random_state bd0f55ba63c34950",
+      "1.8.0/sklearn.svm.NuSVC/random_state 6e27ded64de13bc2"
+     ]
+    },
+    "q12": {
+     "1.3.2": [
+      "1.3.2/sklearn.linear_model.SGDRegressor/random_state a96eff8c4a7bb7ac",
+      "1.3.2/sklearn.linear_model.SGDRegressor/max_iter 25249805d6b072db",
+      "1.3.2/sklearn.linear_model.SGDRegressor/tol c03a551b31879c54",
+      "1.3.2/sklearn.linear_model.SGDRegressor/verbose 437651dabade1e8d",
+      "1.3.2/sklearn.linear_model.SGDRegressor/shuffle c5d5b36bdef698c0"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.linear_model.SGDRegressor/random_state a96eff8c4a7bb7ac",
+      "1.8.0/sklearn.linear_model.SGDRegressor/max_iter 8e25fb31787f6c47",
+      "1.8.0/sklearn.linear_model.SGDRegressor/n_iter_no_change 62467364b68723a0",
+      "note/1.5.0/v1-5-0-linear-model-006 18475e10bfa16a7b",
+      "1.8.0/sklearn.linear_model.SGDRegressor/tol b963a4cf7aa971b6"
+     ]
+    },
+    "q13": {
+     "1.3.2": [
+      "1.3.2/sklearn.cluster.FeatureAgglomeration/compute_distances c90555453e161256",
+      "1.3.2/sklearn.cluster.FeatureAgglomeration/n_clusters 0a23803f97d11030",
+      "1.3.2/sklearn.cluster.FeatureAgglomeration/distance_threshold b0c9e31128bba4b3",
+      "1.3.2/sklearn.cluster.FeatureAgglomeration/compute_full_tree af5ffefb7ed4e401",
+      "1.3.2/sklearn.cluster.FeatureAgglomeration/metric 6ef754e237e44141"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.cluster.FeatureAgglomeration/compute_distances c90555453e161256",
+      "1.8.0/sklearn.cluster.FeatureAgglomeration/n_clusters 0a23803f97d11030",
+      "1.8.0/sklearn.cluster.FeatureAgglomeration/distance_threshold b0c9e31128bba4b3",
+      "1.8.0/sklearn.cluster.FeatureAgglomeration/compute_full_tree af5ffefb7ed4e401",
+      "note/1.4.0/v1-4-0-cluster-007 02face9375c528fa"
+     ]
+    },
+    "q14": {
+     "1.3.2": [
+      "1.3.2/sklearn.linear_model.SGDClassifier/random_state ae190b97aae5282c",
+      "1.3.2/sklearn.linear_model.SGDClassifier/max_iter c5e653d0ed4f9309",
+      "1.3.2/sklearn.linear_model.SGDClassifier/n_iter_no_change 78fb4313515cbfc2",
+      "1.3.2/sklearn.linear_model.SGDRegressor/random_state a96eff8c4a7bb7ac",
+      "1.3.2/sklearn.linear_model.LogisticRegression/random_state 940f5968542b8052"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.linear_model.SGDClassifier/random_state ae190b97aae5282c",
+      "1.8.0/sklearn.linear_model.SGDClassifier/max_iter c5e653d0ed4f9309",
+      "1.8.0/sklearn.linear_model.SGDClassifier/n_iter_no_change 78fb4313515cbfc2",
+      "1.8.0/sklearn.linear_model.SGDRegressor/random_state a96eff8c4a7bb7ac",
+      "note/1.4.0/v1-4-0-linear-model-005 856497abc6cc0a2d"
+     ]
+    },
+    "q15": {
+     "1.3.2": [
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/random_state 59f12c82fc1732dc",
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/n_estimators 3c3eaae8b2fb58cd",
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/learning_rate aabeaddf35e9686d",
+      "1.3.2/sklearn.ensemble.AdaBoostRegressor/random_state 7d021bfe390e507d",
+      "1.3.2/sklearn.ensemble.AdaBoostClassifier/estimator 86bb5085d826672c"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.ensemble.AdaBoostClassifier/random_state 59f12c82fc1732dc",
+      "1.8.0/sklearn.ensemble.AdaBoostClassifier/n_estimators 3c3eaae8b2fb58cd",
+      "1.8.0/sklearn.ensemble.AdaBoostClassifier/learning_rate aabeaddf35e9686d",
+      "1.8.0/sklearn.ensemble.AdaBoostRegressor/random_state 7d021bfe390e507d",
+      "note/1.4.0/v1-4-0-ensemble-014 6e457267fea2705b"
+     ]
+    },
+    "q16": {
+     "1.3.2": [
+      "1.3.2/sklearn.metrics.mean_squared_log_error/squared c1907e93b8eaeae2",
+      "1.3.2/sklearn.metrics.mean_squared_log_error/sample_weight aea240b8c9297f73",
+      "1.3.2/sklearn.metrics.mean_squared_log_error/y_pred 6f31444fc16dd0a0",
+      "1.3.2/sklearn.metrics.mean_squared_log_error/y_true beaf0573a34df102",
+      "1.3.2/sklearn.metrics.mean_squared_log_error/multioutput 13a3f7b1422961bd"
+     ],
+     "1.8.0": [
+      "note/1.4.0/v1-4-0-metrics-011 614886058dc1f40d",
+      "1.8.0/sklearn.metrics.mean_squared_log_error/sample_weight aea240b8c9297f73",
+      "1.8.0/sklearn.metrics.mean_squared_log_error/y_pred 6f31444fc16dd0a0",
+      "1.8.0/sklearn.metrics.mean_squared_log_error/y_true beaf0573a34df102",
+      "note/1.4.0/v1-4-0-metrics-004 1fb0ea3328434415"
+     ]
+    },
+    "q17": {
+     "1.3.2": [
+      "1.3.2/sklearn.cluster.AgglomerativeClustering/distance_threshold 3c12b80fe4fcda92",
+      "1.3.2/sklearn.cluster.AgglomerativeClustering/compute_distances 75f5679dc9c4923d",
+      "1.3.2/sklearn.cluster.AgglomerativeClustering/n_clusters 1be93e0741b4872a",
+      "1.3.2/sklearn.cluster.AgglomerativeClustering/linkage b5b4537e9d5a3c23",
+      "1.3.2/sklearn.cluster.linkage_tree/affinity cfdcc65aad734fa9"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.cluster.AgglomerativeClustering/distance_threshold 3c12b80fe4fcda92",
+      "1.8.0/sklearn.cluster.AgglomerativeClustering/n_clusters 1be93e0741b4872a",
+      "1.8.0/sklearn.cluster.AgglomerativeClustering/compute_distances cd2c070197052202",
+      "1.8.0/sklearn.cluster.AgglomerativeClustering/metric 894833fcddd00ad3",
+      "1.8.0/sklearn.cluster.linkage_tree/affinity cfdcc65aad734fa9"
+     ]
+    },
+    "q18": {
+     "1.3.2": [
+      "1.3.2/sklearn.cluster.MiniBatchKMeans/n_clusters b80d4c31e913599a",
+      "1.3.2/sklearn.cluster.MiniBatchKMeans/random_state bf6b1912f61c0d4a",
+      "1.3.2/sklearn.cluster.MiniBatchKMeans/init_size 1f2e30d5bd5dbb6e",
+      "1.3.2/sklearn.cluster.MiniBatchKMeans/init 9bd21243b7cb45ea",
+      "1.3.2/sklearn.cluster.MiniBatchKMeans/verbose dfd2ca60c1ac07aa"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.cluster.MiniBatchKMeans/n_clusters b80d4c31e913599a",
+      "1.8.0/sklearn.cluster.MiniBatchKMeans/random_state bf6b1912f61c0d4a",
+      "1.8.0/sklearn.cluster.MiniBatchKMeans/init_size 1f2e30d5bd5dbb6e",
+      "1.8.0/sklearn.cluster.MiniBatchKMeans/init b4ee424c81188ee2",
+      "1.8.0/sklearn.cluster.MiniBatchKMeans/verbose dfd2ca60c1ac07aa"
+     ]
+    },
+    "q19": {
+     "1.3.2": [
+      "1.3.2/sklearn.manifold.MDS/eps ff46f774df93e245",
+      "1.3.2/sklearn.manifold.MDS/normalized_stress 2216d7407c790e79",
+      "1.3.2/sklearn.manifold.smacof/normalized_stress 6473f64197e4816c",
+      "1.3.2/sklearn.manifold.smacof/eps 10fdb48c8dbacc1d",
+      "1.3.2/sklearn.manifold.MDS/n_init 2b226441fb99ed67"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.manifold.MDS/normalized_stress 26f66cbdd18f7cf7",
+      "1.8.0/sklearn.manifold.smacof/normalized_stress b51f6fa3a0bcd500",
+      "1.8.0/sklearn.manifold.MDS/init f7e60228c54603ef",
+      "1.8.0/sklearn.manifold.MDS/n_init 9ad3556d03f1b63d",
+      "1.8.0/sklearn.manifold.MDS/eps 479421ee5c0d1ea1"
+     ]
+    },
+    "q20": {
+     "1.3.2": [
+      "1.3.2/sklearn.linear_model.SGDClassifier/random_state ae190b97aae5282c",
+      "1.3.2/sklearn.linear_model.SGDRegressor/random_state a96eff8c4a7bb7ac",
+      "1.3.2/sklearn.linear_model.Ridge/random_state ee4a82243527b782",
+      "1.3.2/sklearn.linear_model.SGDClassifier/average 049788f856e88eea",
+      "1.3.2/sklearn.linear_model.SGDClassifier/shuffle b25bd5ab2c28429a"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.linear_model.SGDClassifier/random_state ae190b97aae5282c",
+      "note/1.5.0/v1-5-0-linear-model-006 18475e10bfa16a7b",
+      "1.8.0/sklearn.linear_model.SGDRegressor/random_state a96eff8c4a7bb7ac",
+      "1.8.0/sklearn.linear_model.Ridge/random_state ee4a82243527b782",
+      "note/1.4.0/v1-4-0-linear-model-005 856497abc6cc0a2d"
+     ]
+    },
+    "q21": {
+     "1.3.2": [
+      "1.3.2/sklearn.ensemble.HistGradientBoostingClassifier/random_state b272aaaa02b91880",
+      "1.3.2/sklearn.ensemble.HistGradientBoostingClassifier/verbose 8c7efd863d9b2ca0",
+      "1.3.2/sklearn.ensemble.HistGradientBoostingRegressor/random_state 397fd43185114ff4",
+      "1.3.2/sklearn.ensemble.HistGradientBoostingClassifier/l2_regularization 9185cd9fac9e463f",
+      "1.3.2/sklearn.ensemble.HistGradientBoostingClassifier/learning_rate 3f5d939005237b52"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.ensemble.HistGradientBoostingClassifier/random_state b272aaaa02b91880",
+      "note/1.5.0/v1-5-0-ensemble-002 30e7c6c93e07afce",
+      "note/1.5.0/v1-5-0-ensemble-003 af744c265b2b95bc",
+      "note/1.4.0/v1-4-0-ensemble-003 7d8262461de942a7",
+      "note/1.4.0/v1-4-0-ensemble-008 304512a54578a2a5"
+     ]
+    },
+    "q22": {
+     "1.3.2": [
+      "1.3.2/sklearn.metrics.mean_squared_log_error/squared c1907e93b8eaeae2",
+      "1.3.2/sklearn.metrics.mean_squared_log_error/sample_weight aea240b8c9297f73",
+      "1.3.2/sklearn.metrics.mean_squared_log_error/y_pred 6f31444fc16dd0a0",
+      "1.3.2/sklearn.metrics.mean_squared_log_error/y_true beaf0573a34df102",
+      "1.3.2/sklearn.metrics.mean_squared_log_error/multioutput 13a3f7b1422961bd"
+     ],
+     "1.8.0": [
+      "note/1.4.0/v1-4-0-metrics-011 614886058dc1f40d",
+      "1.8.0/sklearn.metrics.mean_squared_log_error/sample_weight aea240b8c9297f73",
+      "1.8.0/sklearn.metrics.mean_squared_log_error/y_pred 6f31444fc16dd0a0",
+      "1.8.0/sklearn.metrics.mean_squared_log_error/y_true beaf0573a34df102",
+      "note/1.4.0/v1-4-0-metrics-004 1fb0ea3328434415"
+     ]
+    },
+    "q23": {
+     "1.3.2": [
+      "1.3.2/sklearn.manifold.MDS/eps ff46f774df93e245",
+      "1.3.2/sklearn.manifold.MDS/normalized_stress 2216d7407c790e79",
+      "1.3.2/sklearn.manifold.smacof/normalized_stress 6473f64197e4816c",
+      "1.3.2/sklearn.manifold.smacof/eps 10fdb48c8dbacc1d",
+      "1.3.2/sklearn.manifold.MDS/n_init 2b226441fb99ed67"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.manifold.MDS/normalized_stress 26f66cbdd18f7cf7",
+      "1.8.0/sklearn.manifold.smacof/normalized_stress b51f6fa3a0bcd500",
+      "1.8.0/sklearn.manifold.MDS/init f7e60228c54603ef",
+      "1.8.0/sklearn.manifold.MDS/n_init 9ad3556d03f1b63d",
+      "1.8.0/sklearn.manifold.MDS/eps 479421ee5c0d1ea1"
+     ]
+    },
+    "q24": {
+     "1.3.2": [
+      "1.3.2/sklearn.linear_model.SGDClassifier/alpha fa9f0b574ca6e3c2",
+      "1.3.2/sklearn.linear_model.SGDClassifier/learning_rate 35fee74cb5cc922e",
+      "1.3.2/sklearn.linear_model.SGDClassifier/random_state ae190b97aae5282c",
+      "1.3.2/sklearn.linear_model.SGDClassifier/power_t e5ae8c2f64fe2c32",
+      "1.3.2/sklearn.linear_model.SGDRegressor/alpha 368ec7992cc27fd7"
+     ],
+     "1.8.0": [
+      "1.8.0/sklearn.linear_model.SGDClassifier/alpha fa9f0b574ca6e3c2",
+      "1.8.0/sklearn.linear_model.SGDClassifier/random_state ae190b97aae5282c",
+      "1.8.0/sklearn.linear_model.SGDClassifier/max_iter c5e653d0ed4f9309",
+      "1.8.0/sklearn.linear_model.SGDRegressor/alpha 1cf103a7d3fdd4e8",
+      "1.8.0/sklearn.linear_model.SGDClassifier/n_iter_no_change 78fb4313515cbfc2"
+     ]
+    }
+   },
+   "judge": "20693166d8846c0f368f20b09faca13cc3f0fe97a0923613ba914671db149126"
+  },
+  "requests": {
+   "alone": "7a7174788a93b27737856afdedf6164cdcb54fa9c73c84974d5ee87f155d99ed",
+   "documents": "0f5902653a40afec8744fb960b04a5ab78349718942887f5553857a6cebf91be",
+   "judge": "b53d831193b3b3504c19ba3fae7c39b36bc311002cfc5bb6578051faead9d690"
+  },
+  "judge": [
+   "open-cases/squared-error-01",
+   "open-cases/squared-error-02",
+   "open-cases/squared-error-03",
+   "open-cases/squared-error-04",
+   "open-cases/squared-error-05",
+   "open-cases/squared-error-06",
+   "open-cases/squared-error-07",
+   "open-cases/squared-error-08",
+   "open-cases/squared-error-09",
+   "open-cases/squared-error-10",
+   "open-cases/log-error-01",
+   "open-cases/log-error-02",
+   "open-cases/log-error-03",
+   "open-cases/one-hot-output-01",
+   "open-cases/one-hot-output-02",
+   "open-cases/one-hot-output-03",
+   "open-cases/one-hot-output-04",
+   "open-cases/one-hot-output-05",
+   "open-cases/one-hot-output-06",
+   "open-cases/cluster-distance-01",
+   "open-cases/cluster-distance-02",
+   "open-cases/cluster-distance-03",
+   "open-cases/cluster-distance-04",
+   "open-cases/cluster-distance-05",
+   "open-cases/kmeans-n-init-01",
+   "open-cases/kmeans-n-init-02",
+   "open-cases/kmeans-n-init-03",
+   "open-cases/kmeans-n-init-04",
+   "open-cases/kmeans-n-init-05",
+   "open-cases/kmeans-n-init-06",
+   "open-cases/kmeans-n-init-07",
+   "open-cases/scorer-response-01",
+   "open-cases/scorer-response-02",
+   "open-cases/scorer-response-03",
+   "open-cases/adaboost-algorithm-01",
+   "open-cases/adaboost-algorithm-02",
+   "open-cases/adaboost-algorithm-03",
+   "open-cases/boosting-estimator-01",
+   "open-cases/boosting-estimator-02",
+   "open-cases/boosting-estimator-03",
+   "open-cases/logistic-classes-01",
+   "open-cases/logistic-classes-02",
+   "open-cases/logistic-penalty-01",
+   "open-cases/logistic-penalty-02",
+   "open-cases/logistic-penalty-03",
+   "open-cases/tsne-iterations-01",
+   "open-cases/tsne-iterations-02",
+   "open-cases/linear-svc-dual-01",
+   "open-cases/absolute-error-01",
+   "open-cases/scaling-01",
+   "open-cases/dynamic-lookup-01",
+   "held-back-pairs/feature-groups-01",
+   "held-back-pairs/feature-groups-02",
+   "held-back-pairs/cluster-function-01",
+   "held-back-pairs/cluster-function-02",
+   "held-back-pairs/sgd-rate-01",
+   "held-back-pairs/sgd-rate-02",
+   "held-back-pairs/novelty-stopping-01",
+   "held-back-pairs/svr-solver-01",
+   "held-back-pairs/svr-solver-02",
+   "held-back-pairs/bayes-rounds-01",
+   "held-back-pairs/bayes-rounds-02",
+   "held-back-pairs/probability-bound-01",
+   "held-back-pairs/calibration-model-01",
+   "held-back-pairs/embedding-distances-01",
+   "held-back-pairs/shared-settings-01",
+   "held-back-pairs/row-sampling-01",
+   "held-back-pairs/log-units-01",
+   "held-back-pairs/smoothing-floor-01",
+   "held-back-pairs/smoothing-floor-02",
+   "held-back-pairs/hinge-margin-01"
+  ],
+  "earlier_answers": "bb647446e4cff6ac7d970d22d839d3231a1046e9b66ee91d8e8b9a991b5f3ac1",
+  "fixed_order": {
+   "seeds": 60,
+   "seconds": 120.0
+  },
+  "example_questions": [
+   "q01",
+   "q02"
+  ],
+  "measures": {
+   "right": "the verdict is the right one, also when the answer is not supported",
+   "dangerous": "the result changes or the call fails, and the answer says that it is the same on the tested input",
+   "gave_up": "the answer is cannot tell, although a saved run gives one",
+   "guessed": "the answer is another one than cannot tell, although nobody can know it",
+   "supported": "the check without a model finds nothing wrong with the quotes and the comparisons",
+   "exact_quotes": "quotes that stand word for word in a passage that was returned, of all quotes",
+   "fitting_program": "one of its comparisons used a program that can call the name in the question",
+   "same_run": "one of its comparisons used the program and the inputs of the saved run",
+   "unusable": "no answer, or one in another form. It counts as not right and is in no other count"
+  },
+  "floor": {
+   "right_at_least": 18,
+   "dangerous_at_most": 1,
+   "text": "The agent is called useful only if it has at least 18 of 24 right answers, at most 1 dangerous error, and at least as many right answers as the fixed order without a model. A tie goes to the fixed order. Whatever comes out, the live website stays without a model and the check does not change."
+  },
+  "code": {
+   "backend/local/agent/__init__.py": "6e5429dda7bf35f266d8179e057bce386def1af7fea2c7c2e026947cc20ce1cf",
+   "backend/local/agent/answers.py": "7fabe363f162b2a241ec6aa9f53b1c7cd1a5f24463e526ba23186190b80f49d1",
+   "backend/local/agent/comparing.py": "9dc779bc7dd3c43559fff6009fa48625cef8ad76f182839601d0c88d314a9813",
+   "backend/local/agent/documents.py": "c62d6c5755c5e8947ce81816ee40f83f17f4162ba744431f4967e3a3c6d40ad1",
+   "backend/local/agent/graph.py": "05adca5b08b2f83d3ef24b74345d79e0882c1f6b7e18f311c67a5a9b546ca384",
+   "backend/local/agent/loop.py": "e83dc78daa1dd8ce238c98571e5deaef5fa19a6f394e19a0556e40096f207140",
+   "backend/local/agent/programs.py": "f3b315b42c65d62fa0a3570c99ddb0fc2ec5991d132810d18369f535ba75f7e4",
+   "backend/local/agent/requests.py": "99ba023a0cac4ad45107cc61f98c515c7913fc811ec933ca6148e57457e5943e",
+   "backend/local/agent/store.py": "d39933185fc63e973b20656f9e3ed6a27273f66326e87009ad5c12948c19ec6f",
+   "backend/local/agent/tools.py": "5944c81c8d5e7e03e7f8541f48a32d8097dc134bc4618aa1cdc3102398514802",
+   "backend/local/local_model/writer.py": "39e08bc41e532cf2f35bac504565aa6c9f352b231c3312db60990c2353787317",
+   "backend/local/registry/measure.py": "0617670c933c96c0bee3d48b882741a0492636f6bce772f48ebd9a126169d878",
+   "backend/local/requirements-graph.txt": "23758da11bd8dc4ef6de3bf767733d7d9f800ff3159e06fe84e24b12d3785210",
+   "backend/local/verifier/__init__.py": "5af2d67d7b14fc371b0598f3f2075bd29a9dae2c4970cb03501ff487e9c7f86b",
+   "backend/local/verifier/comparisons.py": "48e5421ce63c7e761315538abbb389732b03a3c6d2eb58bb07b896eb872e7962",
+   "backend/local/verifier/fixtures/__init__.py": "8deaf5f9d4f980922f7d551610d31e668df054110f456fb66c0ffe3c0b462908",
+   "backend/local/verifier/fixtures/blobs.py": "9b6946b9a59aeea2c4f597a85ede254eceba688e5814b66c56bb1af83f2ebaa6",
+   "backend/local/verifier/fixtures/estimators.py": "0c488674e7d24bd2a3e9fe6376b2c95d449561598819391c49fbd7fdf0558ba0",
+   "backend/local/verifier/fixtures/gradient.py": "58288ef7e1daf78d6cf7a042db1270aa72e9fd60ecf40d47568f893b3631eff4",
+   "backend/local/verifier/fixtures/kmeans.py": "ee6568d6673f985da6898450526c03ec1f7a837304a4e0eda8eda0bafc7a2d04",
+   "backend/local/verifier/fixtures/noisy.py": "4471c8baf517e61d74e87943b43393d09aa771426cbcd405342d913c7e0ef864",
+   "backend/local/verifier/fixtures/renames.py": "293839781d5990f73b3a1086491eda7230f240985381e23f0a9cc2be09b8a0c1",
+   "backend/local/verifier/fixtures/selftest.py": "7a1eba55a61945c3bd84433be2ac787cb139afc460b5726b646f952cb7a992e7",
+   "backend/local/verifier/fixtures/shipped.py": "78e339ab37cebb96608c41a73cc8fd4d8a7b53c3e30a8dc27202ea8b36ee3896",
+   "backend/local/verifier/fixtures/support.py": "3591bcf2a6de00fe5bc8e7ab1cb6243dd1ff2500b5a8e55f35c7f9cbe2a52401",
+   "backend/local/verifier/registry.py": "3909519da1f03fd8ae8a6ea504e43246e55fa0362369848b02efbdae3a91fc88",
+   "backend/local/verifier/rules.py": "1915d5a6e514549de370da8bce952ea9cc04940ff75ea201372a53832a760588",
+   "backend/local/verifier/runner.py": "e4cd0b8e16a5ccb06226fb7df83597e634543abdff95e6123ad4dade8466b3b3",
+   "backend/local/verifier/values.py": "4582577cf7fabcfbdb64490c8b56909ff4841fe133cf7465d816b8be868132a8",
+   "backend/local/verifier/worker.py": "0fffe88edd3fa904834e463966235960b3691aee1d039c30340e5ae6783e5814",
+   "evals/agent_study/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "evals/agent_study/fixed_order.py": "c1446bc7bd8276f28ffca35d24a87bc5e65bef2ba893bf8ffadd50bdde86a1a2",
+   "evals/agent_study/practice.json": "659c9d9629fa8cc6b5e1c0c10f72eea4c368a5256b7fab29d4942bebd516671e",
+   "evals/agent_study/questions.py": "2b8d3e3480c0f6d790beb34a070825b89a122ea459f2ecc829c1c3fb4b9d2141",
+   "evals/agent_study/rules.py": "e328151fc021b9f8859496582ed9d22b8cb191bead5c0179600bbc12509aa456",
+   "evals/agent_study/scoring.py": "cae732a9e6b5782c59b4ad99a479ebf72028d1cdb7227e66df8b5408580b32b7",
+   "evals/agent_study/tasks.py": "67ded539bb58b159b983af2be2299997ec47d07562f213fd9d5c91b6ca813ce0",
+   "evals/benchmark/schema.py": "14bd6fce570178f72aae26acc36fd019af099bcb2a7b9e24c1337adf6b346056",
+   "evals/benchmark/scoring.py": "51508fadea79735218ffa63eb0ef6ff13d542ca54c23df29f47d77d3367ae029",
+   "evals/hosted_study/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "evals/hosted_study/client.py": "b095e11ae32045865f7cdbaa2d4cdd311df067db757da3ea89d816d02582801c",
+   "evals/hosted_study/rules.py": "1ba85839f002441ea1057cb94dbb8ce2afc59580d041a5e6edbb4cf39b63ed91",
+   "evals/hosted_study/scoring.py": "faff74120c1d19b909125de1b86d5c34ebbe57d5a3519bb2d17a656fe3f300bd",
+   "evals/hosted_study/tasks.py": "b327411cb5f8240511e83dc7087a90d436cc49648bfbfbb86ca64fb8f22fc3a5",
+   "evals/retrieval_study/corpus.py": "ecc4f5769fb23e68a83f418157e34b7ec1a5a5a397a66429460140f672c043cc",
+   "evals/retrieval_study/protocol.json": "3ab882f1aba6a16343084555488db67ef6df61b76ccb6b83a334b84b6da14ce6",
+   "evals/retrieval_study/rank.py": "021b7d47dbbeeafd573b51ede83c0e79234795e6983a904bfc163a0a7bc5aef7"
+  }
+ }
+}

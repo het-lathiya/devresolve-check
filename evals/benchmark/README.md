@@ -12,8 +12,6 @@ python -m evals.benchmark --write-results
 ```
 
 With `--system` the command prints JSON. `--write-results` scores every system and writes [results.md](results.md).
-This copy cannot run `checker-with-comparison`, because that system needs the server code of the private
-project. So `--write-results` refuses here, and the page and its numbers for that system come from the private project.
 A test fails when that page no longer matches the code, the catalog or the cases. The command exits with 0 when the
 scoring finished, 1 when the system raised an error or returned something that is not a decision, and 2 when the cases or the arguments are invalid. A low score is a
 result, so it does not change the exit code.

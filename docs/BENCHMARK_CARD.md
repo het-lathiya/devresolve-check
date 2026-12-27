@@ -23,6 +23,7 @@ What the DevResolve upgrade benchmark is, and what its numbers do not show. The 
 - The intervals describe these 15 families and nothing beyond them. Many groups are small.
 - The cases are short snippets with visible settings. Real projects pass settings through variables, files and wrappers, and there the checker answers "undecided" more often.
 - Only the upgrade from exactly 1.3.2 to exactly 1.8.0 is covered.
+- A hosted model was asked twice about these 71 cases, once without and once with passages of the documentation. Both times it accepted changed calls. The 24 questions of the study of an agent are other questions, not part of this benchmark.
 - A label describes the documented or tested behavior. For one of your datasets the difference can be zero, or larger.
 
 ## How to read a score

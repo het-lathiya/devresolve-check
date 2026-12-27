@@ -1,0 +1,44 @@
+[
+  {
+    "source_id": "sklearn-1.3.2-mean_squared_error",
+    "passage_id": "sklearn-1.3.2-mean_squared_error-signature",
+    "version": "1.3.2",
+    "symbol": "mean_squared_error",
+    "module": "sklearn.metrics",
+    "url": "https://scikit-learn.org/1.3/modules/generated/sklearn.metrics.mean_squared_error.html",
+    "anchor": "sklearn.metrics.mean_squared_error",
+    "section": "signature and behavior",
+    "text": "mean_squared_error(y_true, y_pred, *, sample_weight=None, multioutput='uniform_average', squared=True) accepts the squared keyword. Set squared=False to calculate root mean squared error (RMSE). The default squared=True computes mean squared error (MSE).",
+    "sha256": "c94e4964801865c00a481aa634c282eed35acaab457a887a62b90bd6329525a1",
+    "acquired_on": "2026-12-20",
+    "verification": "verified"
+  },
+  {
+    "source_id": "sklearn-1.8.0-mean_squared_error",
+    "passage_id": "sklearn-1.8.0-mean_squared_error-signature",
+    "version": "1.8.0",
+    "symbol": "mean_squared_error",
+    "module": "sklearn.metrics",
+    "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.metrics.mean_squared_error.html",
+    "anchor": "sklearn.metrics.mean_squared_error",
+    "section": "signature and behavior",
+    "text": "mean_squared_error(y_true, y_pred, *, sample_weight=None, multioutput='uniform_average') has no squared keyword. This function calculates mean squared error (MSE). Calling it without squared=False yields MSE; a request for root mean squared error (RMSE) requires a different function.",
+    "sha256": "9afc351908644f1d86a146cab7613a312d2b72cd749f075dfbfa670f74752784",
+    "acquired_on": "2026-12-20",
+    "verification": "verified"
+  },
+  {
+    "source_id": "sklearn-1.8.0-root_mean_squared_error",
+    "passage_id": "sklearn-1.8.0-root_mean_squared_error-signature",
+    "version": "1.8.0",
+    "symbol": "root_mean_squared_error",
+    "module": "sklearn.metrics",
+    "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.metrics.root_mean_squared_error.html",
+    "anchor": "sklearn.metrics.root_mean_squared_error",
+    "section": "signature and behavior",
+    "text": "root_mean_squared_error(y_true, y_pred, *, sample_weight=None, multioutput='uniform_average') computes root mean squared error (RMSE). The dedicated function was introduced in version 1.4 and preserves the root error measure when migrating a mean_squared_error call that used squared=False.",
+    "sha256": "339549d731ac70c417a64937e84cb7a8115ce3a33d4f849cb44d3508a70a854a",
+    "acquired_on": "2026-12-20",
+    "verification": "verified"
+  }
+]

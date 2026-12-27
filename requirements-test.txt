@@ -1,0 +1,4 @@
+# Offline FastAPI test client; runtime dependencies are installed separately.
+httpx2==2.18.1
+httpcore2==2.18.1
+truststore==0.10.5

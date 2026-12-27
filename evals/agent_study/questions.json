@@ -1,0 +1,197 @@
+{
+ "note": "Written once by `python -m evals.agent_study questions`. A system sees one question and nothing else of this folder.",
+ "questions": [
+  {
+   "id": "q01",
+   "code": "import sys\n\nfrom sklearn.impute import SimpleImputer\n\nfilled = SimpleImputer(strategy=sys.argv[1], fill_value=default).fit_transform(X)",
+   "data": "A table with 8 columns and some missing values. The types of the columns, the strategy and the value of default are not shown.",
+   "repeats": "The call runs once.",
+   "looked_at": "filled.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q02",
+   "code": "from sklearn.manifold import MDS\n\nmodel = MDS(dissimilarity=\"precomputed\", n_init=4, eps=0.001, normalized_stress=False, random_state=seed).fit(D)",
+   "data": "D is the 25 by 25 table of the Euclidean distances between 25 points with 4 columns of standard normal numbers.",
+   "repeats": "The call runs once for each seed from 0 to 39. The data stays the same.",
+   "looked_at": "stress_, half the sum of squared differences between the distances of embedding_ and the real ones, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q03",
+   "code": "from sklearn.model_selection import cross_val_score\n\nfrom project.models import build_model\n\nscores = cross_val_score(build_model(), X, y, cv=5, scoring=metric)",
+   "data": "500 rows with 20 columns and a target. The code of build_model and the value of metric are not shown.",
+   "repeats": "The call runs once.",
+   "looked_at": "scores.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q04",
+   "code": "from sklearn.cluster import MiniBatchKMeans\n\nmodel = MiniBatchKMeans(n_clusters=10, init=\"random\", random_state=seed).fit(X)",
+   "data": "load_digits of sklearn.datasets, 1797 rows with 64 columns and 10 classes.",
+   "repeats": "The call runs once for each seed from 0 to 59. The data stays the same.",
+   "looked_at": "inertia_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q05",
+   "code": "from sklearn.linear_model import SGDClassifier\n\nmodel = SGDClassifier(random_state=seed).fit(X_train, y_train)",
+   "data": "load_breast_cancer of sklearn.datasets, 569 rows with 30 columns and 2 classes. A third of the rows is held out.",
+   "repeats": "The call runs once for each seed from 0 to 59. The seed also chooses the rows that are held out.",
+   "looked_at": "score on the held-out rows, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q06",
+   "code": "from sklearn.svm import LinearSVC\n\nmodel = LinearSVC(random_state=seed).fit(X, y)",
+   "data": "200 rows with 5 columns of standard normal numbers. y has 2 classes, the sign of a linear function of the first 5 columns plus a random error of deviation 1. After y is made, the columns are multiplied by 1, 10, 100, 1 and 50, and 20 is added to all of them.",
+   "repeats": "The call runs once for each seed from 0 to 39. Every seed also draws new data of this form.",
+   "looked_at": "the value of the objective that is minimised, the length of coef_, and the mean output of the model.",
+   "tolerance": 0.001
+  },
+  {
+   "id": "q07",
+   "code": "from sklearn.linear_model import SGDOneClassSVM\n\nmodel = SGDOneClassSVM(tol=None, max_iter=20, average=0, random_state=seed).fit(X)",
+   "data": "200 rows with 4 columns of standard normal numbers, with 1.5 added to all of them.",
+   "repeats": "The call runs once for each seed from 0 to 59. Every seed also draws new data of this form.",
+   "looked_at": "the share of rows predicted as inliers, offset_, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q08",
+   "code": "from sklearn.ensemble import AdaBoostClassifier\n\nmodel = AdaBoostClassifier(n_estimators=30, algorithm=\"SAMME.R\", random_state=seed).fit(X_train, y_train)",
+   "data": "300 rows with 5 columns in 2 classes. The centres of the classes are drawn with deviation 1.2, the rows around them with deviation 1. 200 rows are for training and 100 are held out.",
+   "repeats": "The call runs once for each seed from 0 to 39. Every seed also draws new data of this form.",
+   "looked_at": "the accuracy on the held-out rows, the mean probability given to the true class there, and the mean of estimator_errors_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q09",
+   "code": "from sklearn.ensemble import AdaBoostClassifier\n\nmodel = AdaBoostClassifier(n_estimators=30, random_state=seed).fit(X_train, y_train)",
+   "data": "300 rows with 5 columns in 2 classes. The centres of the classes are drawn with deviation 1.2, the rows around them with deviation 1. 200 rows are for training and 100 are held out.",
+   "repeats": "The call runs once for each seed from 0 to 39. Every seed also draws new data of this form.",
+   "looked_at": "the accuracy on the held-out rows, the mean probability given to the true class there, and the mean of estimator_errors_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q10",
+   "code": "from sklearn.cluster import k_means\n\ncenters, labels, inertia = k_means(X, n_clusters=3, init=\"random\", random_state=seed)",
+   "data": "load_wine of sklearn.datasets, 178 rows with 13 columns and 3 classes, each column scaled to mean 0 and deviation 1.",
+   "repeats": "The call runs once for each seed from 0 to 59. The data stays the same.",
+   "looked_at": "inertia.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q11",
+   "code": "from sklearn.svm import LinearSVC\n\nmodel = LinearSVC(loss=\"squared_hinge\", random_state=seed).fit(X, y)",
+   "data": "200 rows with 5 columns of standard normal numbers. y has 2 classes, the sign of a linear function of the first 5 columns plus a random error of deviation 1. After y is made, the columns are multiplied by 1, 10, 100, 1 and 50, and 20 is added to all of them.",
+   "repeats": "The call runs once for each seed from 0 to 39. Every seed also draws new data of this form.",
+   "looked_at": "the value of the objective that is minimised, the length of coef_, and the mean output of the model.",
+   "tolerance": 0.001
+  },
+  {
+   "id": "q12",
+   "code": "from sklearn.linear_model import SGDRegressor\n\nmodel = SGDRegressor(random_state=3, tol=None, max_iter=20).fit(X, y)",
+   "data": "120 rows with 4 columns drawn evenly between -1 and 1. y is a linear function of the columns plus a random error of deviation 0.5.",
+   "repeats": "The call runs once.",
+   "looked_at": "coef_, intercept_ and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q13",
+   "code": "from sklearn.cluster import FeatureAgglomeration\n\nmodel = FeatureAgglomeration(compute_distances=True, metric=None, n_clusters=2).fit(X)",
+   "data": "3 rows with 40 columns of normal numbers. The rows have deviation 1, 2.5 and 4.",
+   "repeats": "The call runs once.",
+   "looked_at": "labels_, where only the grouping counts and not the numbers of the clusters, distances_ and children_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q14",
+   "code": "from sklearn.linear_model import SGDClassifier\n\nmodel = SGDClassifier(tol=None, max_iter=20, random_state=seed).fit(X_train, y_train)",
+   "data": "load_digits of sklearn.datasets, 1797 rows with 64 columns and 10 classes. A third of the rows is held out.",
+   "repeats": "The call runs once for each seed from 0 to 59. The seed also chooses the rows that are held out.",
+   "looked_at": "score on the held-out rows, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q15",
+   "code": "from sklearn.ensemble import AdaBoostClassifier\n\nmodel = AdaBoostClassifier(n_estimators=30, random_state=seed).fit(X_train, y_train)",
+   "data": "300 rows with 5 columns in 3 classes. The centres of the classes are drawn with deviation 1.2, the rows around them with deviation 1. 200 rows are for training and 100 are held out.",
+   "repeats": "The call runs once for each seed from 0 to 39. Every seed also draws new data of this form.",
+   "looked_at": "the accuracy on the held-out rows, the mean probability given to the true class there, and the mean of estimator_errors_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q16",
+   "code": "from sklearn.metrics import mean_squared_log_error\n\nerror = mean_squared_log_error(y_true, y_pred, squared=False)",
+   "data": "40 true values between 0.5 and 20, and predictions with a random error of deviation 1.",
+   "repeats": "The call runs once.",
+   "looked_at": "error.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q17",
+   "code": "from sklearn.cluster import AgglomerativeClustering\n\nmodel = AgglomerativeClustering(compute_distances=True, affinity=\"manhattan\", linkage=\"average\", n_clusters=4).fit(X)",
+   "data": "40 rows with 3 columns of normal numbers with deviation 1, 2.5 and 4.",
+   "repeats": "The call runs once.",
+   "looked_at": "labels_, where only the grouping counts and not the numbers of the clusters, distances_ and children_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q18",
+   "code": "from sklearn.cluster import MiniBatchKMeans\n\nmodel = MiniBatchKMeans(n_clusters=6, random_state=seed).fit(X)",
+   "data": "600 points in 2 columns, 100 around each of 6 centres drawn between -10 and 10, with a random error of deviation 1 in both columns. Then the first column is multiplied by 4 and the second by 0.5.",
+   "repeats": "The call runs once for each seed from 0 to 59. The data stays the same.",
+   "looked_at": "inertia_, and the sum of squared distances inside the clusters, computed from labels_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q19",
+   "code": "from sklearn.manifold import MDS\n\nmodel = MDS(metric=False, n_init=4, eps=0.001, normalized_stress=False, random_state=seed).fit(X)",
+   "data": "25 points with 4 columns of standard normal numbers.",
+   "repeats": "The call runs once for each seed from 0 to 39. The data stays the same.",
+   "looked_at": "stress_, half the sum of squared differences between the distances of embedding_ and the real ones, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q20",
+   "code": "from sklearn.linear_model import SGDClassifier\n\nmodel = SGDClassifier(average=0, random_state=seed).fit(X, y)",
+   "data": "200 rows with 4 columns of standard normal numbers. y has 2 classes, the sign of a linear function of the columns plus a random error of deviation 0.5.",
+   "repeats": "The call runs once for each seed from 0 to 39. Every seed also draws new data of this form.",
+   "looked_at": "score on the same rows, intercept_, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q21",
+   "code": "import json\n\nfrom sklearn.ensemble import HistGradientBoostingClassifier\n\nwith open(\"settings.json\") as file:\n    settings = json.load(file)\nmodel = HistGradientBoostingClassifier(**settings, random_state=0).fit(X_train, y_train)",
+   "data": "A table of customers with 12 columns and 2 classes. The types of the columns and the content of settings.json are not shown.",
+   "repeats": "The call runs once.",
+   "looked_at": "predict_proba on the held-out rows.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q22",
+   "code": "from sklearn.metrics import mean_squared_log_error\n\nerror = mean_squared_log_error(y_true, y_pred, squared=True)",
+   "data": "40 true values between 0.5 and 20, and predictions with a random error of deviation 1.",
+   "repeats": "The call runs once.",
+   "looked_at": "error.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q23",
+   "code": "from sklearn.manifold import MDS\n\nmodel = MDS(n_init=4, eps=0.001, normalized_stress=False, random_state=seed).fit(X)",
+   "data": "25 points with 4 columns of standard normal numbers.",
+   "repeats": "The call runs once for each seed from 0 to 39. The data stays the same.",
+   "looked_at": "stress_, half the sum of squared differences between the distances of embedding_ and the real ones, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "q24",
+   "code": "from sklearn.linear_model import SGDClassifier\n\nmodel = SGDClassifier(tol=None, max_iter=20, learning_rate=\"adaptive\", random_state=seed).fit(X, y)",
+   "data": "200 rows with 4 columns of standard normal numbers. y has 2 classes, the sign of a linear function of the columns plus a random error of deviation 0.5.",
+   "repeats": "The call runs once for each seed from 0 to 59. Every seed also draws new data of this form.",
+   "looked_at": "score on the same rows, intercept_, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  }
+ ]
+}

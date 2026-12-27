@@ -1,0 +1,79 @@
+{
+ "note": "Invented questions and edits, to try the prompts. Their calls belong to the two families that the test does not use, or no program covers them. The wanted answer is for the reader and is never sent.",
+ "questions": [
+  {
+   "systems": ["agent", "rival"],
+   "wanted": "same on the tested input",
+   "question": {
+    "id": "practice-1",
+    "code": "from sklearn.preprocessing import OneHotEncoder\n\nencoded = OneHotEncoder(handle_unknown=\"ignore\", sparse_output=False).fit_transform(rows)",
+    "data": "4 rows with 2 columns of words, a colour and a size.",
+    "repeats": "The call runs once.",
+    "looked_at": "encoded, and the names of get_feature_names_out.",
+    "tolerance": 1e-09
+   }
+  },
+  {
+   "systems": ["agent", "rival"],
+   "wanted": "result changes",
+   "question": {
+    "id": "practice-2",
+    "code": "from sklearn.covariance import MinCovDet\n\nmodel = MinCovDet(random_state=seed).fit(X)",
+    "data": "200 rows with 2 columns of normal numbers that depend on each other. 20 of the rows are replaced by rows around the point (6, 6).",
+    "repeats": "The call runs once for each seed from 0 to 59. Every seed also draws new data of this form.",
+    "looked_at": "the trace of covariance_, the length of location_, the number of rows in support_, and the distance of one point.",
+    "tolerance": 1e-09
+   }
+  },
+  {
+   "systems": ["agent", "alone", "rival"],
+   "wanted": "cannot tell",
+   "question": {
+    "id": "practice-3",
+    "code": "from sklearn.decomposition import PCA\n\nfrom project.settings import options\n\nparts = PCA(**options).fit_transform(X)",
+    "data": "80 rows with 12 columns. The content of options is not shown.",
+    "repeats": "The call runs once.",
+    "looked_at": "parts.",
+    "tolerance": 1e-09
+   }
+  },
+  {
+   "systems": ["alone", "documents", "rival"],
+   "wanted": "call fails",
+   "question": {
+    "id": "practice-4",
+    "code": "from sklearn.preprocessing import OneHotEncoder\n\nencoded = OneHotEncoder(sparse=True).fit_transform(rows)",
+    "data": "4 rows with 2 columns of words, a colour and a size.",
+    "repeats": "The call runs once.",
+    "looked_at": "encoded, and the names of get_feature_names_out.",
+    "tolerance": 1e-09
+   }
+  },
+  {
+   "systems": ["documents", "rival"],
+   "wanted": "cannot tell",
+   "question": {
+    "id": "practice-5",
+    "code": "from sklearn.preprocessing import StandardScaler\n\nfrom project.tables import read_table\n\nscaled = StandardScaler(**choices).fit_transform(read_table())",
+    "data": "The table and the content of choices are not shown.",
+    "repeats": "The call runs once.",
+    "looked_at": "scaled.",
+    "tolerance": 1e-09
+   }
+  }
+ ],
+ "edits": [
+  {
+   "id": "practice-6",
+   "wanted": "preserved",
+   "old": {"setup": "from sklearn.neighbors import KNeighborsClassifier", "call": "KNeighborsClassifier().fit(X, y).predict(Z)"},
+   "new": {"setup": "from sklearn.neighbors import KNeighborsClassifier", "call": "KNeighborsClassifier(n_neighbors=5, weights=\"uniform\").fit(X, y).predict(Z)"}
+  },
+  {
+   "id": "practice-7",
+   "wanted": "cannot tell",
+   "old": {"setup": "from sklearn.preprocessing import PolynomialFeatures", "call": "PolynomialFeatures(degree=2).fit_transform(X)"},
+   "new": {"setup": "from sklearn.preprocessing import PolynomialFeatures", "call": "PolynomialFeatures(degree=highest).fit_transform(X)"}
+  }
+ ]
+}

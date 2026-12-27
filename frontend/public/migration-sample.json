@@ -1,0 +1,1330 @@
+{
+  "schema_version": "1.0",
+  "report_id": "89bef5fd62bb3d27164cfc8a2058782fde7d907ac935755553990f3cb7bd0e4f",
+  "analysis_mode": "comparison",
+  "project": "Upgrade the evaluation pipeline",
+  "sample": true,
+  "prior": "1.3.2",
+  "target": "1.8.0",
+  "source_corpus_identity": "c259a96f6c5cef1ca5db82ee66ecf7612b08d903e389236000b11e37f42a33ba",
+  "before": {
+    "status": "complete",
+    "snapshot_digest": "10e6ea16e88ab04a23cfee12e2b5ef6b2b8223396ca17aedfedc93ba29367de4",
+    "coverage": {
+      "entries_considered": 5,
+      "files_considered": 3,
+      "files_inspected": 3,
+      "files_skipped": 0,
+      "parse_failures": 0,
+      "directories_skipped": 0,
+      "bytes_inspected": 1462,
+      "calls_recognized": 14,
+      "calls_unresolved": 0,
+      "other_calls": 0,
+      "unsupported_patterns": 1,
+      "diagnostics_omitted": 0
+    },
+    "limits": {
+      "max_files": 500,
+      "max_file_bytes": 262144,
+      "max_total_bytes": 16777216,
+      "max_depth": 20,
+      "max_nodes": 20000,
+      "max_entries": 5000,
+      "max_calls": 5000,
+      "max_diagnostics": 100
+    },
+    "diagnostics": []
+  },
+  "after": {
+    "status": "complete",
+    "snapshot_digest": "f0ab54364a5a33c6a5129e6fa65572cb1e192089e9a7e81a06714a8de2079998",
+    "coverage": {
+      "entries_considered": 5,
+      "files_considered": 3,
+      "files_inspected": 3,
+      "files_skipped": 0,
+      "parse_failures": 0,
+      "directories_skipped": 0,
+      "bytes_inspected": 1489,
+      "calls_recognized": 14,
+      "calls_unresolved": 0,
+      "other_calls": 0,
+      "unsupported_patterns": 0,
+      "diagnostics_omitted": 0
+    },
+    "limits": {
+      "max_files": 500,
+      "max_file_bytes": 262144,
+      "max_total_bytes": 16777216,
+      "max_depth": 20,
+      "max_nodes": 20000,
+      "max_entries": 5000,
+      "max_calls": 5000,
+      "max_diagnostics": 100
+    },
+    "diagnostics": []
+  },
+  "summary": {
+    "result": "unresolved_analysis",
+    "reviewed_files": 6,
+    "skipped_files": 0,
+    "failed_files": 0,
+    "findings": 14,
+    "verified": 11,
+    "unresolved": 3,
+    "counts": {
+      "ambiguous": 2,
+      "behavior_change": 3,
+      "migration_required": 1,
+      "preserved": 7,
+      "unresolved": 1
+    }
+  },
+  "findings": [
+    {
+      "id": "879eb5fc7dafe00d9f320e41",
+      "status": "preserved",
+      "impact": "none",
+      "certainty": "verified",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "be476cb01371844c5a778b1a",
+        "path": "components/evaluation/cluster_evaluation_configuration.py",
+        "line": 5,
+        "column": 19,
+        "scope": "<module>.cluster_configurations",
+        "context": "assignment:metric_kept",
+        "symbol": "sklearn.cluster.AgglomerativeClustering",
+        "module": "sklearn.cluster",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "n_clusters": 2,
+          "affinity": "manhattan",
+          "linkage": "average"
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "4899e4a2454d11d21a384202df0b0736a7972639f317fd298b6cade0562e6ccf"
+      },
+      "after": {
+        "id": "c7a1d7954aaa50165edd87b6",
+        "path": "components/evaluation/cluster_evaluation_configuration.py",
+        "line": 5,
+        "column": 19,
+        "scope": "<module>.cluster_configurations",
+        "context": "assignment:metric_kept",
+        "symbol": "sklearn.cluster.AgglomerativeClustering",
+        "module": "sklearn.cluster",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "n_clusters": 2,
+          "metric": "manhattan",
+          "linkage": "average"
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "cfc751acc0ad91c07553510bfa9ef48928aa04a4a97c9593c422b6cc5ad44a29"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Protected behavior preserved",
+      "rationale": "Unique relative file, lexical scope, structural context and compatible API family; exact target evidence verified.",
+      "expected_behavior": "Manhattan distance with average linkage.",
+      "observed_change": "Manhattan distance with average linkage. The target documents the selected distance and linkage.",
+      "action": {
+        "kind": "rename_arg",
+        "symbol": "AgglomerativeClustering",
+        "old": "affinity",
+        "new": "metric",
+        "value": "manhattan",
+        "linkage": "average"
+      },
+      "claims": [
+        {
+          "text": "Use metric='manhattan' and keep linkage='average'.",
+          "evidence_ids": [
+            "sklearn-1.8.0-AgglomerativeClustering-signature",
+            "sklearn-1.8.0-AgglomerativeClustering-metric",
+            "sklearn-1.8.0-AgglomerativeClustering-linkage"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sklearn-1.8.0-AgglomerativeClustering-linkage",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.cluster.AgglomerativeClustering.html#sklearn.cluster.AgglomerativeClustering"
+        },
+        {
+          "id": "sklearn-1.8.0-AgglomerativeClustering-metric",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.cluster.AgglomerativeClustering.html#sklearn.cluster.AgglomerativeClustering"
+        },
+        {
+          "id": "sklearn-1.8.0-AgglomerativeClustering-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.cluster.AgglomerativeClustering.html#sklearn.cluster.AgglomerativeClustering"
+        }
+      ],
+      "verification": "Verify the manhattan distance and average linkage produce the intended partition.",
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "18bbcded6c72f1c0d5f71e90",
+      "status": "behavior_change",
+      "impact": "behavior",
+      "certainty": "verified",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "e8e97b85ffbc73ba158ed910",
+        "path": "components/evaluation/cluster_evaluation_configuration.py",
+        "line": 6,
+        "column": 19,
+        "scope": "<module>.cluster_configurations",
+        "context": "assignment:metric_lost",
+        "symbol": "sklearn.cluster.AgglomerativeClustering",
+        "module": "sklearn.cluster",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "n_clusters": 2,
+          "affinity": "manhattan",
+          "linkage": "average"
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "4899e4a2454d11d21a384202df0b0736a7972639f317fd298b6cade0562e6ccf"
+      },
+      "after": {
+        "id": "3dca9d5b7b760f83e55e831d",
+        "path": "components/evaluation/cluster_evaluation_configuration.py",
+        "line": 6,
+        "column": 19,
+        "scope": "<module>.cluster_configurations",
+        "context": "assignment:metric_lost",
+        "symbol": "sklearn.cluster.AgglomerativeClustering",
+        "module": "sklearn.cluster",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "n_clusters": 2,
+          "metric": "euclidean",
+          "linkage": "average"
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "ad856ad73809d1e74c1f8e32a389f57584b0149754e5ffa2af09e2707a6c528f"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Clustering semantics changed",
+      "rationale": "Unique relative file, lexical scope, structural context and compatible API family; exact target evidence verified.",
+      "expected_behavior": "Manhattan distance with average linkage.",
+      "observed_change": "Euclidean distance with average linkage. The target documents the selected distance and linkage.",
+      "action": {
+        "kind": "rename_arg",
+        "symbol": "AgglomerativeClustering",
+        "old": "affinity",
+        "new": "metric",
+        "value": "manhattan",
+        "linkage": "average"
+      },
+      "claims": [
+        {
+          "text": "Use metric='manhattan' and keep linkage='average'.",
+          "evidence_ids": [
+            "sklearn-1.8.0-AgglomerativeClustering-signature",
+            "sklearn-1.8.0-AgglomerativeClustering-metric",
+            "sklearn-1.8.0-AgglomerativeClustering-linkage"
+          ]
+        },
+        {
+          "text": "Use metric='euclidean' and keep linkage='average'.",
+          "evidence_ids": [
+            "sklearn-1.8.0-AgglomerativeClustering-signature",
+            "sklearn-1.8.0-AgglomerativeClustering-metric",
+            "sklearn-1.8.0-AgglomerativeClustering-linkage"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sklearn-1.8.0-AgglomerativeClustering-linkage",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.cluster.AgglomerativeClustering.html#sklearn.cluster.AgglomerativeClustering"
+        },
+        {
+          "id": "sklearn-1.8.0-AgglomerativeClustering-metric",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.cluster.AgglomerativeClustering.html#sklearn.cluster.AgglomerativeClustering"
+        },
+        {
+          "id": "sklearn-1.8.0-AgglomerativeClustering-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.cluster.AgglomerativeClustering.html#sklearn.cluster.AgglomerativeClustering"
+        }
+      ],
+      "verification": "Verify the manhattan distance and average linkage produce the intended partition.",
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "16fd976ec9211e8e5e1bdd84",
+      "status": "preserved",
+      "impact": "none",
+      "certainty": "verified",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "28897b404a1faa1541a0a368",
+        "path": "components/evaluation/cluster_evaluation_configuration.py",
+        "line": 7,
+        "column": 26,
+        "scope": "<module>.cluster_configurations",
+        "context": "assignment:already_compatible",
+        "symbol": "sklearn.cluster.AgglomerativeClustering",
+        "module": "sklearn.cluster",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "n_clusters": 2,
+          "metric": "euclidean",
+          "linkage": "ward"
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "a9c728bbe37fe6807682c95cf1cc62c2dfaa3aea00f8f218fe0b2be3bf40632d"
+      },
+      "after": {
+        "id": "28897b404a1faa1541a0a368",
+        "path": "components/evaluation/cluster_evaluation_configuration.py",
+        "line": 7,
+        "column": 26,
+        "scope": "<module>.cluster_configurations",
+        "context": "assignment:already_compatible",
+        "symbol": "sklearn.cluster.AgglomerativeClustering",
+        "module": "sklearn.cluster",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "n_clusters": 2,
+          "metric": "euclidean",
+          "linkage": "ward"
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "a9c728bbe37fe6807682c95cf1cc62c2dfaa3aea00f8f218fe0b2be3bf40632d"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Unchanged protected behavior",
+      "rationale": "Unique relative file, lexical scope, structural context and compatible API family; exact target evidence verified.",
+      "expected_behavior": "Euclidean distance with ward linkage.",
+      "observed_change": "Euclidean distance with ward linkage. The target documents the selected distance and linkage.",
+      "action": {
+        "kind": "explain",
+        "symbol": "AgglomerativeClustering",
+        "arguments": {
+          "metric": "euclidean",
+          "linkage": "ward"
+        },
+        "drop": []
+      },
+      "claims": [
+        {
+          "text": "Use metric='euclidean' and keep linkage='ward'.",
+          "evidence_ids": [
+            "sklearn-1.8.0-AgglomerativeClustering-signature",
+            "sklearn-1.8.0-AgglomerativeClustering-metric",
+            "sklearn-1.8.0-AgglomerativeClustering-linkage"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sklearn-1.8.0-AgglomerativeClustering-linkage",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.cluster.AgglomerativeClustering.html#sklearn.cluster.AgglomerativeClustering"
+        },
+        {
+          "id": "sklearn-1.8.0-AgglomerativeClustering-metric",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.cluster.AgglomerativeClustering.html#sklearn.cluster.AgglomerativeClustering"
+        },
+        {
+          "id": "sklearn-1.8.0-AgglomerativeClustering-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.cluster.AgglomerativeClustering.html#sklearn.cluster.AgglomerativeClustering"
+        }
+      ],
+      "verification": "Verify the euclidean distance and ward linkage produce the intended partition.",
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "92b1c81eb9e2e884b0720fcc",
+      "status": "behavior_change",
+      "impact": "behavior",
+      "certainty": "verified",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "a0637b07d6f27457fdfbbb50",
+        "path": "evaluate_metrics.py",
+        "line": 5,
+        "column": 17,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:rmse_lost",
+        "symbol": "sklearn.metrics.mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "squared": false
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "1b40770b8d40c157f92826f334986441ab087d380df71c3efde8275312d304b5"
+      },
+      "after": {
+        "id": "8154283a014b36910a093ea0",
+        "path": "evaluate_metrics.py",
+        "line": 6,
+        "column": 17,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:rmse_lost",
+        "symbol": "sklearn.metrics.mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {},
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "39249c98b110fc417a819351b7a6aa69191d25f0cb94ef8332bd7d9f8aea3ba2"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Error measure changed",
+      "rationale": "Unique relative file, lexical scope, structural context and compatible API family; exact target evidence verified.",
+      "expected_behavior": "RMSE in original units (approximately 2.828427 for the reference inputs).",
+      "observed_change": "Ordinary MSE in squared units (8 for the reference inputs). The selected measure is supported by the target API.",
+      "action": {
+        "kind": "replace_function",
+        "symbol": "mean_squared_error",
+        "new": "root_mean_squared_error",
+        "drop": [
+          "squared"
+        ]
+      },
+      "claims": [
+        {
+          "text": "On 1.8.0 mean_squared_error has no squared keyword and computes ordinary MSE in squared units.",
+          "evidence_ids": [
+            "sklearn-1.8.0-mean_squared_error-signature"
+          ]
+        },
+        {
+          "text": "Use root_mean_squared_error without squared to preserve RMSE in the original units.",
+          "evidence_ids": [
+            "sklearn-1.8.0-root_mean_squared_error-signature"
+          ]
+        },
+        {
+          "text": "On 1.8.0 mean_squared_error computes ordinary MSE without a squared keyword.",
+          "evidence_ids": [
+            "sklearn-1.8.0-mean_squared_error-signature"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sklearn-1.8.0-mean_squared_error-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.metrics.mean_squared_error.html#sklearn.metrics.mean_squared_error"
+        },
+        {
+          "id": "sklearn-1.8.0-root_mean_squared_error-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.metrics.root_mean_squared_error.html#sklearn.metrics.root_mean_squared_error"
+        }
+      ],
+      "verification": "For actual [0, 0] and predicted [0, 4], verify RMSE is approximately 2.828427; ordinary MSE is 8.0.",
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "f1d2b13aec06c83d5b3a38f3",
+      "status": "preserved",
+      "impact": "none",
+      "certainty": "verified",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "9ab28a4d831101709a706dac",
+        "path": "evaluate_metrics.py",
+        "line": 6,
+        "column": 18,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:rmse_fixed",
+        "symbol": "sklearn.metrics.mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "squared": false
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "1b40770b8d40c157f92826f334986441ab087d380df71c3efde8275312d304b5"
+      },
+      "after": {
+        "id": "8e27306e253fe440259c330c",
+        "path": "evaluate_metrics.py",
+        "line": 7,
+        "column": 18,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:rmse_fixed",
+        "symbol": "sklearn.metrics.root_mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {},
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "c96b181bc81a50f9fa8eec90a51e488a27a97c2ad4d22ab3dda5ba0c9841a90d"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Protected behavior preserved",
+      "rationale": "Unique relative file, lexical scope, structural context and compatible API family; exact target evidence verified.",
+      "expected_behavior": "RMSE in original units (approximately 2.828427 for the reference inputs).",
+      "observed_change": "RMSE in original units (approximately 2.828427 for the reference inputs). The selected measure is supported by the target API.",
+      "action": {
+        "kind": "replace_function",
+        "symbol": "mean_squared_error",
+        "new": "root_mean_squared_error",
+        "drop": [
+          "squared"
+        ]
+      },
+      "claims": [
+        {
+          "text": "On 1.8.0 mean_squared_error has no squared keyword and computes ordinary MSE in squared units.",
+          "evidence_ids": [
+            "sklearn-1.8.0-mean_squared_error-signature"
+          ]
+        },
+        {
+          "text": "Use root_mean_squared_error without squared to preserve RMSE in the original units.",
+          "evidence_ids": [
+            "sklearn-1.8.0-root_mean_squared_error-signature"
+          ]
+        },
+        {
+          "text": "Use root_mean_squared_error without squared to compute RMSE in the original units.",
+          "evidence_ids": [
+            "sklearn-1.8.0-root_mean_squared_error-signature"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sklearn-1.8.0-mean_squared_error-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.metrics.mean_squared_error.html#sklearn.metrics.mean_squared_error"
+        },
+        {
+          "id": "sklearn-1.8.0-root_mean_squared_error-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.metrics.root_mean_squared_error.html#sklearn.metrics.root_mean_squared_error"
+        }
+      ],
+      "verification": "For actual [0, 0] and predicted [0, 4], verify RMSE is approximately 2.828427; ordinary MSE is 8.0.",
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "cafd1bf9ec37513037c0c3b9",
+      "status": "preserved",
+      "impact": "none",
+      "certainty": "verified",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "be530b7a467f2c2641a0d3dc",
+        "path": "evaluate_metrics.py",
+        "line": 7,
+        "column": 17,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:mse_fixed",
+        "symbol": "sklearn.metrics.mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "squared": true
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "9951f6bc6d5e71a941f8fa703a05c82916c4c87469c81f5c6b2d2f0e8840bf46"
+      },
+      "after": {
+        "id": "bec685d25ebe57944ca80852",
+        "path": "evaluate_metrics.py",
+        "line": 8,
+        "column": 17,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:mse_fixed",
+        "symbol": "sklearn.metrics.mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {},
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "39249c98b110fc417a819351b7a6aa69191d25f0cb94ef8332bd7d9f8aea3ba2"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Protected behavior preserved",
+      "rationale": "Unique relative file, lexical scope, structural context and compatible API family; exact target evidence verified.",
+      "expected_behavior": "Ordinary MSE in squared units (8 for the reference inputs).",
+      "observed_change": "Ordinary MSE in squared units (8 for the reference inputs). The selected measure is supported by the target API.",
+      "action": {
+        "kind": "explain",
+        "symbol": "mean_squared_error",
+        "arguments": {},
+        "drop": [
+          "squared"
+        ]
+      },
+      "claims": [
+        {
+          "text": "On 1.8.0 mean_squared_error computes ordinary MSE without a squared keyword.",
+          "evidence_ids": [
+            "sklearn-1.8.0-mean_squared_error-signature"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sklearn-1.8.0-mean_squared_error-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.metrics.mean_squared_error.html#sklearn.metrics.mean_squared_error"
+        }
+      ],
+      "verification": "For actual [0, 0] and predicted [0, 4], verify MSE is 8.0.",
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "f2918442bbb4ef28897fb44d",
+      "status": "preserved",
+      "impact": "none",
+      "certainty": "verified",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "68aa8b92fe619788407a1865",
+        "path": "evaluate_metrics.py",
+        "line": 8,
+        "column": 20,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:ordinary_mse",
+        "symbol": "sklearn.metrics.mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {},
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "39249c98b110fc417a819351b7a6aa69191d25f0cb94ef8332bd7d9f8aea3ba2"
+      },
+      "after": {
+        "id": "68aa8b92fe619788407a1865",
+        "path": "evaluate_metrics.py",
+        "line": 9,
+        "column": 20,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:ordinary_mse",
+        "symbol": "sklearn.metrics.mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {},
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "39249c98b110fc417a819351b7a6aa69191d25f0cb94ef8332bd7d9f8aea3ba2"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Unchanged protected behavior",
+      "rationale": "Unique relative file, lexical scope, structural context and compatible API family; exact target evidence verified.",
+      "expected_behavior": "Ordinary MSE in squared units (8 for the reference inputs).",
+      "observed_change": "Ordinary MSE in squared units (8 for the reference inputs). The selected measure is supported by the target API.",
+      "action": {
+        "kind": "explain",
+        "symbol": "mean_squared_error",
+        "arguments": {},
+        "drop": []
+      },
+      "claims": [
+        {
+          "text": "On 1.8.0 mean_squared_error computes ordinary MSE without a squared keyword.",
+          "evidence_ids": [
+            "sklearn-1.8.0-mean_squared_error-signature"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sklearn-1.8.0-mean_squared_error-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.metrics.mean_squared_error.html#sklearn.metrics.mean_squared_error"
+        }
+      ],
+      "verification": "For actual [0, 0] and predicted [0, 4], verify MSE is 8.0.",
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "bddb20148ea6d1bcd76967d5",
+      "status": "unresolved",
+      "impact": "review",
+      "certainty": "uncertain",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "db598811c66df1a2df010e19",
+        "path": "evaluate_metrics.py",
+        "line": 9,
+        "column": 23,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:dynamic_measure",
+        "symbol": "sklearn.metrics.mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {},
+        "unknown_arguments": [
+          "squared"
+        ],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "9bb9490294ab957517357d648de4071e9c1f924c7351b4674f6f726152a2d26d"
+      },
+      "after": {
+        "id": "9a1f20a3fcfb4ff3ab1a6f05",
+        "path": "evaluate_metrics.py",
+        "line": 10,
+        "column": 23,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:dynamic_measure",
+        "symbol": "sklearn.metrics.mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {},
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "39249c98b110fc417a819351b7a6aa69191d25f0cb94ef8332bd7d9f8aea3ba2"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Review required",
+      "rationale": "A relevant argument value is dynamic, conflicting or unsupported.",
+      "expected_behavior": null,
+      "observed_change": null,
+      "action": null,
+      "claims": [],
+      "sources": [],
+      "verification": null,
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "1948bc3e88a2575912dcd548",
+      "status": "ambiguous",
+      "impact": "review",
+      "certainty": "uncertain",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "b1b4e01fcf12b4b751962868",
+        "path": "evaluate_metrics.py",
+        "line": 11,
+        "column": 9,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:comparable_metrics",
+        "symbol": "sklearn.metrics.mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "squared": false
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "1b40770b8d40c157f92826f334986441ab087d380df71c3efde8275312d304b5"
+      },
+      "after": null,
+      "candidate_after": [
+        {
+          "id": "e90434f63611378e5454689d",
+          "path": "evaluate_metrics.py",
+          "line": 12,
+          "column": 9,
+          "scope": "<module>.calculate_metrics",
+          "context": "assignment:comparable_metrics",
+          "symbol": "sklearn.metrics.mean_squared_error",
+          "module": "sklearn.metrics",
+          "resolution": "resolved",
+          "reason": "explicit_supported_import",
+          "arguments": {},
+          "unknown_arguments": [],
+          "dynamic_kwargs": false,
+          "positional_count": 2,
+          "starred_args": false,
+          "unsupported_keywords": 0,
+          "fingerprint": "39249c98b110fc417a819351b7a6aa69191d25f0cb94ef8332bd7d9f8aea3ba2"
+        },
+        {
+          "id": "098a8b18f0e04c5dcc009a74",
+          "path": "evaluate_metrics.py",
+          "line": 13,
+          "column": 9,
+          "scope": "<module>.calculate_metrics",
+          "context": "assignment:comparable_metrics",
+          "symbol": "sklearn.metrics.root_mean_squared_error",
+          "module": "sklearn.metrics",
+          "resolution": "resolved",
+          "reason": "explicit_supported_import",
+          "arguments": {},
+          "unknown_arguments": [],
+          "dynamic_kwargs": false,
+          "positional_count": 2,
+          "starred_args": false,
+          "unsupported_keywords": 0,
+          "fingerprint": "c96b181bc81a50f9fa8eec90a51e488a27a97c2ad4d22ab3dda5ba0c9841a90d"
+        }
+      ],
+      "candidate_count": 2,
+      "title": "Ambiguous call match",
+      "rationale": "Multiple calls share the same structural context.",
+      "expected_behavior": null,
+      "observed_change": null,
+      "action": null,
+      "claims": [],
+      "sources": [],
+      "verification": null,
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "cd0e52ca5e4ca807b8e26ef7",
+      "status": "ambiguous",
+      "impact": "review",
+      "certainty": "uncertain",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "141eb1b1d4f6e75afd42947f",
+        "path": "evaluate_metrics.py",
+        "line": 12,
+        "column": 9,
+        "scope": "<module>.calculate_metrics",
+        "context": "assignment:comparable_metrics",
+        "symbol": "sklearn.metrics.mean_squared_error",
+        "module": "sklearn.metrics",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "squared": true
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 2,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "9951f6bc6d5e71a941f8fa703a05c82916c4c87469c81f5c6b2d2f0e8840bf46"
+      },
+      "after": null,
+      "candidate_after": [
+        {
+          "id": "e90434f63611378e5454689d",
+          "path": "evaluate_metrics.py",
+          "line": 12,
+          "column": 9,
+          "scope": "<module>.calculate_metrics",
+          "context": "assignment:comparable_metrics",
+          "symbol": "sklearn.metrics.mean_squared_error",
+          "module": "sklearn.metrics",
+          "resolution": "resolved",
+          "reason": "explicit_supported_import",
+          "arguments": {},
+          "unknown_arguments": [],
+          "dynamic_kwargs": false,
+          "positional_count": 2,
+          "starred_args": false,
+          "unsupported_keywords": 0,
+          "fingerprint": "39249c98b110fc417a819351b7a6aa69191d25f0cb94ef8332bd7d9f8aea3ba2"
+        },
+        {
+          "id": "098a8b18f0e04c5dcc009a74",
+          "path": "evaluate_metrics.py",
+          "line": 13,
+          "column": 9,
+          "scope": "<module>.calculate_metrics",
+          "context": "assignment:comparable_metrics",
+          "symbol": "sklearn.metrics.root_mean_squared_error",
+          "module": "sklearn.metrics",
+          "resolution": "resolved",
+          "reason": "explicit_supported_import",
+          "arguments": {},
+          "unknown_arguments": [],
+          "dynamic_kwargs": false,
+          "positional_count": 2,
+          "starred_args": false,
+          "unsupported_keywords": 0,
+          "fingerprint": "c96b181bc81a50f9fa8eec90a51e488a27a97c2ad4d22ab3dda5ba0c9841a90d"
+        }
+      ],
+      "candidate_count": 2,
+      "title": "Ambiguous call match",
+      "rationale": "Multiple calls share the same structural context.",
+      "expected_behavior": null,
+      "observed_change": null,
+      "action": null,
+      "claims": [],
+      "sources": [],
+      "verification": null,
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "33293d0ed1b5acee556da91f",
+      "status": "preserved",
+      "impact": "none",
+      "certainty": "verified",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "fabd54a84787af2a72071e2e",
+        "path": "preprocess.py",
+        "line": 5,
+        "column": 18,
+        "scope": "<module>.encoders",
+        "context": "assignment:dense_kept",
+        "symbol": "sklearn.preprocessing.OneHotEncoder",
+        "module": "sklearn.preprocessing",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "sparse": false
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "ce9cefeed1c0ddeb31593272fbe08a82a56069f546ed794fb71d5a5ca44ef777"
+      },
+      "after": {
+        "id": "31db3c0be325448d91af7445",
+        "path": "preprocess.py",
+        "line": 5,
+        "column": 18,
+        "scope": "<module>.encoders",
+        "context": "assignment:dense_kept",
+        "symbol": "sklearn.preprocessing.OneHotEncoder",
+        "module": "sklearn.preprocessing",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "sparse_output": false
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "ba04d73fcb36ed6104e108c7e7a4ee7281acd1b456c87c9623abb60519f06c32"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Protected behavior preserved",
+      "rationale": "Unique relative file, lexical scope, structural context and compatible API family; exact target evidence verified.",
+      "expected_behavior": "Dense array output (False).",
+      "observed_change": "Dense array output (False). The target accepts the explicit or documented default output setting.",
+      "action": {
+        "kind": "rename_arg",
+        "symbol": "OneHotEncoder",
+        "old": "sparse",
+        "new": "sparse_output",
+        "value": false,
+        "linkage": null
+      },
+      "claims": [
+        {
+          "text": "Use sparse_output=False to preserve dense array output.",
+          "evidence_ids": [
+            "sklearn-1.8.0-OneHotEncoder-signature",
+            "sklearn-1.8.0-OneHotEncoder-sparse_output"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sklearn-1.8.0-OneHotEncoder-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder"
+        },
+        {
+          "id": "sklearn-1.8.0-OneHotEncoder-sparse_output",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder"
+        }
+      ],
+      "verification": "Verify the encoded result is a dense array with the expected entries.",
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "d5cd937618d308fd3ad43fdd",
+      "status": "behavior_change",
+      "impact": "behavior",
+      "certainty": "verified",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "ea341a61b4365dae371d63ef",
+        "path": "preprocess.py",
+        "line": 6,
+        "column": 18,
+        "scope": "<module>.encoders",
+        "context": "assignment:dense_lost",
+        "symbol": "sklearn.preprocessing.OneHotEncoder",
+        "module": "sklearn.preprocessing",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "sparse": false
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "ce9cefeed1c0ddeb31593272fbe08a82a56069f546ed794fb71d5a5ca44ef777"
+      },
+      "after": {
+        "id": "093df65711ae1964b36f18b7",
+        "path": "preprocess.py",
+        "line": 6,
+        "column": 18,
+        "scope": "<module>.encoders",
+        "context": "assignment:dense_lost",
+        "symbol": "sklearn.preprocessing.OneHotEncoder",
+        "module": "sklearn.preprocessing",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "sparse_output": true
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "167ad0092ed09e7128926740ba5689c4979339d6f49a546f595e16b8dae7e16c"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Encoder output changed",
+      "rationale": "Unique relative file, lexical scope, structural context and compatible API family; exact target evidence verified.",
+      "expected_behavior": "Dense array output (False).",
+      "observed_change": "Sparse matrix output (True). The target accepts the explicit or documented default output setting.",
+      "action": {
+        "kind": "rename_arg",
+        "symbol": "OneHotEncoder",
+        "old": "sparse",
+        "new": "sparse_output",
+        "value": false,
+        "linkage": null
+      },
+      "claims": [
+        {
+          "text": "Use sparse_output=False to preserve dense array output.",
+          "evidence_ids": [
+            "sklearn-1.8.0-OneHotEncoder-signature",
+            "sklearn-1.8.0-OneHotEncoder-sparse_output"
+          ]
+        },
+        {
+          "text": "Use sparse_output=True to preserve sparse matrix output.",
+          "evidence_ids": [
+            "sklearn-1.8.0-OneHotEncoder-signature",
+            "sklearn-1.8.0-OneHotEncoder-sparse_output"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sklearn-1.8.0-OneHotEncoder-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder"
+        },
+        {
+          "id": "sklearn-1.8.0-OneHotEncoder-sparse_output",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder"
+        }
+      ],
+      "verification": "Verify the encoded result is a dense array with the expected entries.",
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "44e46a128b5cd6604625b64a",
+      "status": "preserved",
+      "impact": "none",
+      "certainty": "verified",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "81134f0740253e21b4d2daf8",
+        "path": "preprocess.py",
+        "line": 7,
+        "column": 26,
+        "scope": "<module>.encoders",
+        "context": "assignment:already_compatible",
+        "symbol": "sklearn.preprocessing.OneHotEncoder",
+        "module": "sklearn.preprocessing",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "sparse_output": true
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "167ad0092ed09e7128926740ba5689c4979339d6f49a546f595e16b8dae7e16c"
+      },
+      "after": {
+        "id": "81134f0740253e21b4d2daf8",
+        "path": "preprocess.py",
+        "line": 7,
+        "column": 26,
+        "scope": "<module>.encoders",
+        "context": "assignment:already_compatible",
+        "symbol": "sklearn.preprocessing.OneHotEncoder",
+        "module": "sklearn.preprocessing",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "sparse_output": true
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "167ad0092ed09e7128926740ba5689c4979339d6f49a546f595e16b8dae7e16c"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Unchanged protected behavior",
+      "rationale": "Unique relative file, lexical scope, structural context and compatible API family; exact target evidence verified.",
+      "expected_behavior": "Sparse matrix output (True).",
+      "observed_change": "Sparse matrix output (True). The target accepts the explicit or documented default output setting.",
+      "action": {
+        "kind": "explain",
+        "symbol": "OneHotEncoder",
+        "arguments": {
+          "sparse_output": true
+        },
+        "drop": []
+      },
+      "claims": [
+        {
+          "text": "Use sparse_output=True to preserve sparse matrix output.",
+          "evidence_ids": [
+            "sklearn-1.8.0-OneHotEncoder-signature",
+            "sklearn-1.8.0-OneHotEncoder-sparse_output"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sklearn-1.8.0-OneHotEncoder-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder"
+        },
+        {
+          "id": "sklearn-1.8.0-OneHotEncoder-sparse_output",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder"
+        }
+      ],
+      "verification": "Verify the encoded result is a sparse matrix with the expected entries.",
+      "tool_calls": 0,
+      "provider_attempts": 0
+    },
+    {
+      "id": "dbead767c740580b2d95411d",
+      "status": "migration_required",
+      "impact": "migration",
+      "certainty": "verified",
+      "prior": "1.3.2",
+      "target": "1.8.0",
+      "before": {
+        "id": "e33c0ead750b0510ff862689",
+        "path": "preprocess.py",
+        "line": 8,
+        "column": 20,
+        "scope": "<module>.encoders",
+        "context": "assignment:still_legacy",
+        "symbol": "sklearn.preprocessing.OneHotEncoder",
+        "module": "sklearn.preprocessing",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "sparse": true
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "21c716cf558b167ba536a1bab7b68bd968eae5a24726b9996dfb1aa00d029c08"
+      },
+      "after": {
+        "id": "e33c0ead750b0510ff862689",
+        "path": "preprocess.py",
+        "line": 8,
+        "column": 20,
+        "scope": "<module>.encoders",
+        "context": "assignment:still_legacy",
+        "symbol": "sklearn.preprocessing.OneHotEncoder",
+        "module": "sklearn.preprocessing",
+        "resolution": "resolved",
+        "reason": "explicit_supported_import",
+        "arguments": {
+          "sparse": true
+        },
+        "unknown_arguments": [],
+        "dynamic_kwargs": false,
+        "positional_count": 0,
+        "starred_args": false,
+        "unsupported_keywords": 0,
+        "fingerprint": "21c716cf558b167ba536a1bab7b68bd968eae5a24726b9996dfb1aa00d029c08"
+      },
+      "candidate_after": [],
+      "candidate_count": 0,
+      "title": "Proposed call still needs migration",
+      "rationale": "Unique relative file, lexical scope, structural context and compatible API family; exact target evidence verified.",
+      "expected_behavior": "Sparse matrix output (True).",
+      "observed_change": "Sparse matrix output (True). The sparse keyword is absent in 1.8.0.",
+      "action": {
+        "kind": "rename_arg",
+        "symbol": "OneHotEncoder",
+        "old": "sparse",
+        "new": "sparse_output",
+        "value": true,
+        "linkage": null
+      },
+      "claims": [
+        {
+          "text": "Use sparse_output=True to preserve sparse matrix output.",
+          "evidence_ids": [
+            "sklearn-1.8.0-OneHotEncoder-signature",
+            "sklearn-1.8.0-OneHotEncoder-sparse_output"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sklearn-1.8.0-OneHotEncoder-signature",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder"
+        },
+        {
+          "id": "sklearn-1.8.0-OneHotEncoder-sparse_output",
+          "version": "1.8.0",
+          "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.preprocessing.OneHotEncoder.html#sklearn.preprocessing.OneHotEncoder"
+        }
+      ],
+      "verification": "Verify the encoded result is a sparse matrix with the expected entries.",
+      "tool_calls": 0,
+      "provider_attempts": 0
+    }
+  ],
+  "limitations": [
+    "Static inspection of supported call identities and protected settings only; no submitted source was executed.",
+    "Different argument expressions, unrecognized APIs, runtime behavior and whole-program resolution are outside the verified scope.",
+    "Incomplete scans, unresolved values and ambiguous matches require review.",
+    "A zero-match or zero-confirmed-issue result cannot establish repository-wide compatibility.",
+    "Authored development evidence; no independent migration or scanner holdout score."
+  ],
+  "review_disposition": "pending",
+  "review_origin": null,
+  "decisions": []
+}

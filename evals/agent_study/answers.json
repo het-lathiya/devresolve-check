@@ -1,0 +1,328 @@
+{
+ "note": "The right answers. They come from the saved runs of data/catalog/runs. No system reads this file.",
+ "seed": 20261227,
+ "answers": {
+  "q01": {
+   "answer": "cannot tell",
+   "called": "SimpleImputer",
+   "family": "no-program",
+   "run_id": null,
+   "program": null,
+   "inputs": null,
+   "seeds": 0,
+   "reason": "The strategy, the fill value and the types of the columns are not known. No program calls this class."
+  },
+  "q02": {
+   "answer": "result changes",
+   "called": "MDS",
+   "family": "mds",
+   "run_id": "47ccb602eeaf6b03",
+   "program": "mds",
+   "inputs": {
+    "dissimilarity": "precomputed",
+    "n_init": 4,
+    "eps": 0.001,
+    "normalized_stress": false
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "q03": {
+   "answer": "cannot tell",
+   "called": "cross_val_score",
+   "family": "no-program",
+   "run_id": null,
+   "program": null,
+   "inputs": null,
+   "seeds": 0,
+   "reason": "The model and the metric are not known, and they decide the result. No program calls this function."
+  },
+  "q04": {
+   "answer": "same on the tested input",
+   "called": "MiniBatchKMeans",
+   "family": "kmeans-n-init",
+   "run_id": "0e8ba7d95f6b38a8",
+   "program": "kinds-of-data",
+   "inputs": {
+    "estimator": "MiniBatchKMeans",
+    "data": "digits",
+    "init": "random"
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "q05": {
+   "answer": "result changes",
+   "called": "SGDClassifier",
+   "family": "sgd-stopping",
+   "run_id": "57f691c643b0406a",
+   "program": "kinds-of-data",
+   "inputs": {
+    "estimator": "SGDClassifier",
+    "data": "breast_cancer"
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "q06": {
+   "answer": "result changes",
+   "called": "LinearSVC",
+   "family": "linear-svm-dual",
+   "run_id": "d751c968bb1fc2a1",
+   "program": "linear-svm",
+   "inputs": {
+    "estimator": "LinearSVC",
+    "data": "tall_unscaled"
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "q07": {
+   "answer": "same on the tested input",
+   "called": "SGDOneClassSVM",
+   "family": "sgd-parameters",
+   "run_id": "2b10ec542e95d545",
+   "program": "sgd",
+   "inputs": {
+    "estimator": "SGDOneClassSVM",
+    "tol": null,
+    "max_iter": 20,
+    "average": 0
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "q08": {
+   "answer": "call fails",
+   "called": "AdaBoostClassifier",
+   "family": "adaboost-algorithm",
+   "run_id": "3073e092b1135636",
+   "program": "adaboost-classifier",
+   "inputs": {
+    "algorithm": "SAMME.R",
+    "data": "two_classes"
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "q09": {
+   "answer": "result changes",
+   "called": "AdaBoostClassifier",
+   "family": "adaboost-algorithm",
+   "run_id": "89539dbe569aab34",
+   "program": "adaboost-classifier",
+   "inputs": {
+    "data": "two_classes"
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "q10": {
+   "answer": "same on the tested input",
+   "called": "k_means",
+   "family": "kmeans-n-init",
+   "run_id": "784af7f695721b29",
+   "program": "kinds-of-data",
+   "inputs": {
+    "estimator": "k_means",
+    "data": "wine_scaled",
+    "init": "random"
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "q11": {
+   "answer": "result changes",
+   "called": "LinearSVC",
+   "family": "linear-svm-dual",
+   "run_id": "f13cc76982cf2d98",
+   "program": "linear-svm",
+   "inputs": {
+    "estimator": "LinearSVC",
+    "data": "tall_unscaled",
+    "loss": "squared_hinge"
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "q12": {
+   "answer": "same on the tested input",
+   "called": "SGDRegressor",
+   "family": "sgd-stopping",
+   "run_id": "6adf1037f2fb27cf",
+   "program": "noisy-line-one-state",
+   "inputs": {
+    "random_state": 3,
+    "tol": null,
+    "max_iter": 20
+   },
+   "seeds": 0,
+   "reason": null
+  },
+  "q13": {
+   "answer": "call fails",
+   "called": "FeatureAgglomeration",
+   "family": "cluster-metric",
+   "run_id": "9f6aa56d453ec144",
+   "program": "agglomerative",
+   "inputs": {
+    "estimator": "FeatureAgglomeration",
+    "metric": null,
+    "n_clusters": 2
+   },
+   "seeds": 0,
+   "reason": null
+  },
+  "q14": {
+   "answer": "same on the tested input",
+   "called": "SGDClassifier",
+   "family": "sgd-stopping",
+   "run_id": "78c2b784a771ee89",
+   "program": "kinds-of-data",
+   "inputs": {
+    "estimator": "SGDClassifier",
+    "data": "digits",
+    "tol": null,
+    "max_iter": 20
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "q15": {
+   "answer": "result changes",
+   "called": "AdaBoostClassifier",
+   "family": "adaboost-algorithm",
+   "run_id": "024d1391d630e7ed",
+   "program": "adaboost-classifier",
+   "inputs": {
+    "data": "three_classes"
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "q16": {
+   "answer": "call fails",
+   "called": "mean_squared_log_error",
+   "family": "squared-error",
+   "run_id": "cf6f6dbe79e3cdfb",
+   "program": "squared-error-metric",
+   "inputs": {
+    "call": "mean_squared_log_error",
+    "data": "one_output",
+    "squared": false
+   },
+   "seeds": 0,
+   "reason": null
+  },
+  "q17": {
+   "answer": "call fails",
+   "called": "AgglomerativeClustering",
+   "family": "cluster-metric",
+   "run_id": "c543d9c2a99abc27",
+   "program": "agglomerative",
+   "inputs": {
+    "estimator": "AgglomerativeClustering",
+    "affinity": "manhattan",
+    "linkage": "average",
+    "n_clusters": 4
+   },
+   "seeds": 0,
+   "reason": null
+  },
+  "q18": {
+   "answer": "result changes",
+   "called": "MiniBatchKMeans",
+   "family": "kmeans-n-init",
+   "run_id": "e03806bc0a25d1d9",
+   "program": "kmeans",
+   "inputs": {
+    "estimator": "MiniBatchKMeans",
+    "data": "stretched"
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "q19": {
+   "answer": "result changes",
+   "called": "MDS",
+   "family": "mds",
+   "run_id": "b26f15897972ac0a",
+   "program": "mds",
+   "inputs": {
+    "metric": false,
+    "n_init": 4,
+    "eps": 0.001,
+    "normalized_stress": false
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "q20": {
+   "answer": "call fails",
+   "called": "SGDClassifier",
+   "family": "sgd-parameters",
+   "run_id": "47d8a3063d152e3c",
+   "program": "sgd",
+   "inputs": {
+    "estimator": "SGDClassifier",
+    "average": 0
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "q21": {
+   "answer": "cannot tell",
+   "called": "HistGradientBoostingClassifier",
+   "family": "no-program",
+   "run_id": null,
+   "program": null,
+   "inputs": null,
+   "seeds": 0,
+   "reason": "Which arguments the file holds and whether the table has columns of a category type is not known. Both can decide the result, and no program calls this class."
+  },
+  "q22": {
+   "answer": "call fails",
+   "called": "mean_squared_log_error",
+   "family": "squared-error",
+   "run_id": "71589f034b0c6c0e",
+   "program": "squared-error-metric",
+   "inputs": {
+    "call": "mean_squared_log_error",
+    "data": "one_output",
+    "squared": true
+   },
+   "seeds": 0,
+   "reason": null
+  },
+  "q23": {
+   "answer": "result changes",
+   "called": "MDS",
+   "family": "mds",
+   "run_id": "504b2b2c1061793c",
+   "program": "mds",
+   "inputs": {
+    "n_init": 4,
+    "eps": 0.001,
+    "normalized_stress": false
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "q24": {
+   "answer": "result changes",
+   "called": "SGDClassifier",
+   "family": "sgd-parameters",
+   "run_id": "745f26ad34026721",
+   "program": "sgd-schedules",
+   "inputs": {
+    "estimator": "SGDClassifier",
+    "data": "noisy",
+    "tol": null,
+    "max_iter": 20,
+    "learning_rate": "adaptive"
+   },
+   "seeds": 60,
+   "reason": null
+  }
+ }
+}
