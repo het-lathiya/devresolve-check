@@ -1,0 +1,81 @@
+{
+ "frozen_at": "2026-12-23T14:46:57Z",
+ "content": {
+  "sample": [
+   "v1-4-0-metadata-routing-004",
+   "v1-4-0-cluster-003",
+   "v1-4-0-cluster-007",
+   "v1-4-0-datasets-001",
+   "v1-4-0-datasets-003",
+   "v1-4-0-decomposition-002",
+   "v1-4-0-decomposition-003",
+   "v1-4-0-decomposition-005",
+   "v1-4-0-ensemble-002",
+   "v1-4-0-ensemble-003",
+   "v1-4-0-ensemble-014",
+   "v1-4-0-metrics-010",
+   "v1-4-0-metrics-011",
+   "v1-4-0-utils-008",
+   "v1-4-1-metadata-routing-002",
+   "v1-4-1-compose-001",
+   "v1-4-1-preprocessing-001",
+   "v1-5-0-many-modules-002",
+   "v1-5-0-datasets-001",
+   "v1-5-0-feature-extraction-002",
+   "v1-5-0-feature-selection-001",
+   "v1-5-0-linear-model-006",
+   "v1-5-0-linear-model-007",
+   "v1-5-0-linear-model-008",
+   "v1-5-0-manifold-001",
+   "v1-5-0-metrics-003",
+   "v1-5-0-metrics-007",
+   "v1-5-0-metrics-008",
+   "v1-5-0-multioutput-001",
+   "v1-5-0-pipeline-001",
+   "v1-5-0-utils-002",
+   "v1-5-0-utils-003",
+   "v1-5-0-utils-004",
+   "v1-5-1-utils-001"
+  ],
+  "families": 32,
+  "sample_hash": "2cd6ccb0cb16fb9b19d6d28e0c6d22ea3686de7e1ccaeaff0ed5466cd8be49c4",
+  "candidates": "22f198ed20942ead7ba289a460ddae6967f72a6042217094132f323c8c224931",
+  "rule": {
+   "text": "The rules stay the default. A system with the model replaces them only when all four hold on this sample.",
+   "gain": 0.1,
+   "gain_text": "It rebuilds at least 0.10 more of all pairs exactly than the rules, and the 95 % interval of this gain over resampled families lies above 0",
+   "precision_text": "Its share of exact records among the found ones is not lower than that of the rules",
+   "failed": 0.05,
+   "failed_text": "At most 0.05 of its first answers are invalid, refused or timed out",
+   "stable": 0.95,
+   "stable_text": "At least 0.95 of the inputs give the same accepted records in all three repeats"
+  },
+  "model": {
+   "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+   "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+   "model_hash": "c22df99597c1b43f598e5a48bd19607d25179c8a10e909d55ccf21f7d2563bfb",
+   "model_licence": "Apache-2.0"
+  },
+  "numbers": "float32",
+  "threads": 4,
+  "repeats": 3,
+  "most_tokens": 256,
+  "seconds": 60.0,
+  "choice_of_words": "always the likeliest next word",
+  "prompts": {
+   "extract-short-v1": "55f63c2c8f693b366654c47f93c1e3d89994fe6d79e259072373ff0026521686",
+   "extract-examples-v1": "55f63c2c8f693b366654c47f93c1e3d89994fe6d79e259072373ff0026521686",
+   "extract-examples-v1-answers": "c86b798b583ef33c1b065d2462891b129ddfb2816e5e1994c75a0873ce10616a"
+  },
+  "code": {
+   "backend/local/local_model/writer.py": "39e08bc41e532cf2f35bac504565aa6c9f352b231c3312db60990c2353787317",
+   "backend/local/local_model/reading.py": "a6b98b6c7839588eb00d53b8b171b0c212c157ace25284dfddc62a6a951e274d",
+   "backend/local/local_model/weights.py": "20209c261b016bcc97eb9f795fc73c258d38a85800d6c0a62b933ff2a6fc831e",
+   "backend/local/local_model/prompts.py": "f8db8c3eeb35d1598db21fff28555c76b1754acd6c7d46861e0c502d791d3e5d",
+   "backend/local/extraction/provider.py": "3a3c8c4fd23572148dbbca3e2ed48088be9acc2d77175e62f8e7975f141e4c5a",
+   "backend/local/extraction/schema.py": "59845721b657900bf90ac61958081000a19b34864c5dcc011fe8cac6456b90b8",
+   "evals/extraction/local_model.py": "c381568dd362d0e390157ddcb912b864a1bebdfebb9a82b7085c5b8f39c95158",
+   "evals/extraction/hostile_notes.json": "d61d2d50481b0cfd0506bd2b1b1d4bed565b9f393a4d1eb745f8e57c50487818"
+  }
+ }
+}

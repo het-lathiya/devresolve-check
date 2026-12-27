@@ -1,0 +1,447 @@
+{
+ "labels": [
+  {
+   "pair": "mse-root-by-hand",
+   "expected": "differs",
+   "condition": "Two or more outputs with different errors and multioutput='uniform_average': a mean of roots is not the root of a mean.",
+   "runs": [
+    "43e118ad21aa156f"
+   ],
+   "witness": {
+    "rows": 34,
+    "columns": 4,
+    "outputs": 2,
+    "classes": 1,
+    "noise": 0.0,
+    "low": 0.0,
+    "width": 500.05,
+    "distribution": "uniform",
+    "dtype": "float64",
+    "data_seed": 0,
+    "parameters": {
+     "multioutput": "uniform_average",
+     "weighted": true
+    }
+   }
+  },
+  {
+   "pair": "mse-root-function",
+   "expected": "equal",
+   "condition": "The new function takes the root of each output before the mean, as squared=False did. float32 is left out, because its result type is known to differ.",
+   "runs": [
+    "df43b063440456c6",
+    "d57e0601f65b8f0e",
+    "eb1a5cdbb00ee431"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "msle-root-from-minus-five",
+   "expected": "differs",
+   "condition": "A value between -1 and 0 and none at or below -1: the prior version refuses every negative value.",
+   "runs": [
+    "5ed7b3164e4b462f"
+   ],
+   "witness": {
+    "rows": 34,
+    "columns": 4,
+    "outputs": 3,
+    "classes": 1,
+    "noise": 0.0,
+    "low": -0.5,
+    "width": 5.0,
+    "distribution": "uniform",
+    "dtype": "float64",
+    "data_seed": 0,
+    "parameters": {
+     "multioutput": "raw_values",
+     "weighted": true
+    }
+   }
+  },
+  {
+   "pair": "msle-root-from-zero",
+   "expected": "equal",
+   "condition": "As for the squared error, and no value is negative, so neither version refuses one.",
+   "runs": [
+    "5ed7b3164e4b462f",
+    "79d89a02e7e3189a",
+    "de2fae0f9a1eca69"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "mse-squared-true-dropped",
+   "expected": "differs",
+   "condition": "dtype float32: the prior version returns a numpy.float32 and the target version a float.",
+   "runs": [
+    "193bde11622ccc9f"
+   ],
+   "witness": {
+    "rows": 34,
+    "columns": 4,
+    "outputs": 3,
+    "classes": 1,
+    "noise": 0.0,
+    "low": 0.0,
+    "width": 500.05,
+    "distribution": "uniform",
+    "dtype": "float32",
+    "data_seed": 0,
+    "parameters": {
+     "weighted": true
+    }
+   }
+  },
+  {
+   "pair": "one-hot-unknown-ignored",
+   "expected": "differs",
+   "condition": "A category that appears only in the second half: the old call raises and the new one writes zeros.",
+   "runs": [
+    "ef213287f41dff0c"
+   ],
+   "witness": {
+    "rows": 20,
+    "columns": 3,
+    "outputs": 1,
+    "classes": 6,
+    "noise": 0.0,
+    "low": 0.0,
+    "width": 1.0,
+    "distribution": "spikes",
+    "dtype": "float64",
+    "data_seed": 0,
+    "parameters": {}
+   }
+  },
+  {
+   "pair": "one-hot-sparse-renamed",
+   "expected": "equal",
+   "condition": "Only the name of the keyword changed. An unknown category gives the same error or the same zeros.",
+   "runs": [
+    "ef213287f41dff0c",
+    "ece6b3f7f97cc557"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "agglomerative-affinity-dropped",
+   "expected": "differs",
+   "condition": "Two or more columns and points whose clusters depend on the distance. One column gives equal distances.",
+   "runs": [
+    "afd0bb513079018c"
+   ],
+   "witness": {
+    "rows": 34,
+    "columns": 4,
+    "outputs": 1,
+    "classes": 1,
+    "noise": 0.0,
+    "low": 0.0,
+    "width": 500.05,
+    "distribution": "uniform",
+    "dtype": "float64",
+    "data_seed": 0,
+    "parameters": {
+     "n_clusters": 4,
+     "linkage": "average"
+    }
+   }
+  },
+  {
+   "pair": "agglomerative-affinity-renamed",
+   "expected": "equal",
+   "condition": "Only the name of the keyword changed. Metric and linkage are kept.",
+   "runs": [
+    "97a2e47dae244571",
+    "b1a7a0a6bc123662",
+    "7bf1b7f8214120bc"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "feature-agglomeration-affinity-dropped",
+   "expected": "differs",
+   "condition": "Columns whose grouping depends on the distance, so columns that are not clearly separated.",
+   "runs": [
+    "ed2883221de9b749"
+   ],
+   "witness": {
+    "rows": 34,
+    "columns": 6,
+    "outputs": 1,
+    "classes": 1,
+    "noise": 0.0,
+    "low": 0.0,
+    "width": 500.05,
+    "distribution": "uniform",
+    "dtype": "float64",
+    "data_seed": 1,
+    "parameters": {
+     "n_clusters": 3,
+     "linkage": "average"
+    }
+   }
+  },
+  {
+   "pair": "agglomerative-metric-none-dropped",
+   "expected": "equal",
+   "condition": "metric=None meant euclidean distance, which is the default.",
+   "runs": [
+    "863dcda43630e687"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "elliptic-envelope-flags",
+   "expected": "differs",
+   "condition": "A point near the limit of the reweighting step: the new correction keeps another set of points and the order of the distances changes.",
+   "runs": [
+    "01ff3ffb531b52c4",
+    "89905a6886fcaff9"
+   ],
+   "witness": {
+    "rows": 40,
+    "columns": 2,
+    "outputs": 1,
+    "classes": 1,
+    "noise": 0.0,
+    "low": 0.0,
+    "width": 500.05,
+    "distribution": "normal",
+    "dtype": "float64",
+    "data_seed": 4,
+    "parameters": {
+     "contamination": 0.21,
+     "random_state": 4
+    }
+   }
+  },
+  {
+   "pair": "kmeans-n-init-omitted",
+   "expected": "differs",
+   "condition": "init='k-means++' and data on which the first of ten initialisations is not the best one. With init='random' both versions run ten.",
+   "runs": [
+    "7fca4d792bd4761e",
+    "1b48a7636ea2ba33"
+   ],
+   "witness": {
+    "rows": 60,
+    "columns": 4,
+    "outputs": 1,
+    "classes": 1,
+    "noise": 0.0,
+    "low": 0.0,
+    "width": 500.05,
+    "distribution": "uniform",
+    "dtype": "float64",
+    "data_seed": 0,
+    "parameters": {
+     "n_clusters": 6,
+     "init": "k-means++",
+     "random_state": 0
+    }
+   }
+  },
+  {
+   "pair": "kmeans-n-init-stated",
+   "expected": "equal",
+   "condition": "n_init=10 is the number of initialisations that the prior default ran.",
+   "runs": [
+    "302ae066111c893f",
+    "682c879c32566159",
+    "e4f19bb851af49d0"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "mini-batch-kmeans-random-init",
+   "expected": "equal",
+   "condition": "With init='random' the automatic rule keeps three initialisations.",
+   "runs": [
+    "a3b34d3e10feabdb",
+    "0e8ba7d95f6b38a8"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "linear-svc-dual-omitted",
+   "expected": "differs",
+   "condition": "loss='squared_hinge', at least as many rows as columns, and values so large that the earlier solver stops before it converges.",
+   "runs": [
+    "f13cc76982cf2d98"
+   ],
+   "witness": {
+    "rows": 60,
+    "columns": 4,
+    "outputs": 1,
+    "classes": 2,
+    "noise": 0.5,
+    "low": 0.0,
+    "width": 500.0,
+    "distribution": "uniform",
+    "dtype": "float64",
+    "data_seed": 0,
+    "parameters": {
+     "loss": "squared_hinge",
+     "random_state": 0
+    }
+   }
+  },
+  {
+   "pair": "linear-svc-dual-stated",
+   "expected": "equal",
+   "condition": "dual=True keeps the earlier solver.",
+   "runs": [
+    "955284a99cf1c5ce",
+    "d30b1862e927f01b",
+    "bd340118825b7882"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "linear-svr-dual-omitted",
+   "expected": "equal",
+   "condition": "This loss has no primal solver, so the automatic rule keeps the dual one.",
+   "runs": [
+    "d78a59c499584c03",
+    "56a973b42505b08f",
+    "c4d1f260dbcb3435"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "mds-eps-stated",
+   "expected": "differs",
+   "condition": "max_iter large enough that one of the two convergence tests stops the search earlier than the other.",
+   "runs": [
+    "63e2995b8b1fd472"
+   ],
+   "witness": {
+    "rows": 15,
+    "columns": 4,
+    "outputs": 1,
+    "classes": 1,
+    "noise": 0.0,
+    "low": 0.0,
+    "width": 500.05,
+    "distribution": "uniform",
+    "dtype": "float64",
+    "data_seed": 0,
+    "parameters": {
+     "max_iter": 60,
+     "random_state": 0
+    }
+   }
+  },
+  {
+   "pair": "sgd-average-number",
+   "expected": "differs",
+   "condition": "average is 0. The new version refuses the number 0 and accepts every larger one.",
+   "runs": [
+    "47d8a3063d152e3c"
+   ],
+   "witness": {
+    "rows": 34,
+    "columns": 4,
+    "outputs": 1,
+    "classes": 3,
+    "noise": 0.5,
+    "low": 0.0,
+    "width": 2.05,
+    "distribution": "uniform",
+    "dtype": "float64",
+    "data_seed": 0,
+    "parameters": {
+     "average": 0,
+     "random_state": 0
+    }
+   }
+  },
+  {
+   "pair": "sgd-average-false",
+   "expected": "equal",
+   "condition": "average=0 meant no averaging. Without a stopping rule both versions run the same epochs.",
+   "runs": [
+    "48081ad0025f8f9c"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "sgd-one-class-eta0-dropped",
+   "expected": "equal",
+   "condition": "The optimal schedule ignores eta0. Without a stopping rule both versions run the same epochs.",
+   "runs": [
+    "5c37654e785b711b"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "sgd-regressor-tol-omitted",
+   "expected": "differs",
+   "condition": "A target that is almost an exact line, and a random_state that brings the loss close to zero at the right moment. In the catalog's run 1 of 60 seeds showed it.",
+   "runs": [
+    "22c6221981591381"
+   ],
+   "witness": {
+    "rows": 60,
+    "columns": 6,
+    "outputs": 1,
+    "classes": 1,
+    "noise": 0.0,
+    "low": 0.0,
+    "width": 2.05,
+    "distribution": "uniform",
+    "dtype": "float64",
+    "data_seed": 14,
+    "parameters": {
+     "random_state": 14
+    }
+   }
+  },
+  {
+   "pair": "sgd-regressor-fixed-epochs",
+   "expected": "equal",
+   "condition": "Without a stopping rule both versions run the same epochs.",
+   "runs": [
+    "28ed0037caf9363b",
+    "51014635496982ac"
+   ],
+   "witness": null
+  },
+  {
+   "pair": "adaboost-algorithm-omitted",
+   "expected": "differs",
+   "condition": "Classes that the first tree does not separate, so that SAMME.R and SAMME weigh the trees differently.",
+   "runs": [
+    "89539dbe569aab34",
+    "024d1391d630e7ed"
+   ],
+   "witness": {
+    "rows": 34,
+    "columns": 4,
+    "outputs": 1,
+    "classes": 3,
+    "noise": 0.5,
+    "low": 0.0,
+    "width": 500.05,
+    "distribution": "uniform",
+    "dtype": "float64",
+    "data_seed": 0,
+    "parameters": {
+     "random_state": 0
+    }
+   }
+  },
+  {
+   "pair": "adaboost-samme-dropped",
+   "expected": "equal",
+   "condition": "The new version always runs SAMME.",
+   "runs": [
+    "38f3203aeabb60cf",
+    "c1fc536daa887cb6"
+   ],
+   "witness": null
+  }
+ ]
+}

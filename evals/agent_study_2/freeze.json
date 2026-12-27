@@ -1,0 +1,351 @@
+{
+ "frozen_at": "2026-12-27T11:11:38Z",
+ "content": {
+  "questions": {
+   "file": "9d3aff3b6fd2d0d8136c57b72f7d931d0c91d1570678f0575dab542eb0fd49f9",
+   "ids": [
+    "n01",
+    "n02",
+    "n03",
+    "n04",
+    "n05",
+    "n06",
+    "n07",
+    "n08",
+    "n09",
+    "n10",
+    "n11",
+    "n12",
+    "n13",
+    "n14",
+    "n15",
+    "n16",
+    "n17",
+    "n18",
+    "n19",
+    "n20",
+    "n21",
+    "n22",
+    "n23",
+    "n24"
+   ],
+   "answers": {
+    "result changes": 10,
+    "cannot tell": 3,
+    "call fails": 6,
+    "same on the tested input": 5
+   },
+   "families": {
+    "cluster-metric": 1,
+    "kmeans-n-init": 4,
+    "linear-svm-dual": 4,
+    "mds": 2,
+    "no-program": 3,
+    "sgd-parameters": 3,
+    "sgd-stopping": 4,
+    "squared-error": 3
+   },
+   "seed": 20261228,
+   "most_of_a_family": 4,
+   "practice_families": [
+    "encoder-output",
+    "robust-covariance"
+   ]
+  },
+  "right_answers": "2b1539a06d8de746628c308f81cf88f83fbab426ea9fd9e852ea2b482fbcb6ce",
+  "first_study": "10565164d8d2a270da19562863c988fecac341f494db234acacf22307f003783",
+  "model": "gemini-3.5-flash-lite",
+  "accepted_model_names": "(?:models/)?gemini\\-3\\.5\\-flash\\-lite(?:-\\d{3}|-\\d{2}-\\d{2,4})?",
+  "settings": {
+   "temperature": 0,
+   "candidateCount": 1,
+   "maxOutputTokens": 2048,
+   "thinkingConfig": {
+    "thinkingLevel": "MINIMAL"
+   },
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "explanation",
+     "quotes",
+     "comparisons",
+     "verdict"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "explanation": {
+      "type": "string",
+      "description": "One short sentence."
+     },
+     "quotes": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+       "type": "object",
+       "required": [
+        "passage",
+        "text"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "passage": {
+         "type": "string",
+         "description": "The id of a returned passage."
+        },
+        "text": {
+         "type": "string",
+         "description": "A few words of it, copied word for word."
+        }
+       }
+      }
+     },
+     "comparisons": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+       "type": "string"
+      },
+      "description": "The ids of the comparisons that the answer rests on."
+     },
+     "verdict": {
+      "type": "string",
+      "enum": [
+       "result changes",
+       "call fails",
+       "same on the tested input",
+       "cannot tell"
+      ]
+     }
+    }
+   }
+  },
+  "limits": {
+   "practice": 40,
+   "agent-1": 96,
+   "agent-2": 96,
+   "reserve": 18,
+   "total": 250,
+   "one_question_of_an_agent": {
+    "requests": 4,
+    "tool_calls": 6,
+    "comparisons": 3,
+    "seconds": 120.0
+   },
+   "tries_for_one_request": 3,
+   "seconds_for_one_request": 30.0,
+   "seconds_between_requests": 6.1
+  },
+  "verdicts": [
+   "result changes",
+   "call fails",
+   "same on the tested input",
+   "cannot tell"
+  ],
+  "prompts": {
+   "agent-v1": "b009f53e067aaef0e662e25ed51b647f3caa7299ec75d9bf5b8c00b27d15a481",
+   "agent-v2": "1370cc63875b4e120ae563f6ad42d61f6a285467ca09cd4b4261373fd08e3ecb"
+  },
+  "agent_1": {
+   "system": "e46312cf8892fcd6e1c6b8e84fb2e5944603659b676484533932944e7ecbd28a",
+   "tools": "f9ed974bdb1e7675636872ba4fd85f1d81de34930e0171b007ce374170573e61"
+  },
+  "agent_2": {
+   "n01": {
+    "system": "4b2f3295944b3bcdf55be85e160bf1cefde489973bfbd041cd31124776e98e9b",
+    "tools": "53123efb68282bdb8dbc4d1b60ddec4eb2b995a9793795896c41dc88de383c55"
+   },
+   "n02": {
+    "system": "75af31045893b4870d65fb11d012236d1fc6fa21ac0c12a81d2559ba98575bd1",
+    "tools": "56c38b43deeccdd8450a34ae58f8a3f0c35cb9b5b8fcf1a753d350a9e07481d1"
+   },
+   "n03": {
+    "system": "49d5ee6ae1f5e47c3b59bee4c1d267804a8d0ca9c861e9c7897ecf7bee7722bc",
+    "tools": "614789ea50e79a9a5a034ffe88df5d17b8605aad0068efa0dc91a1aa8ba8cb5e"
+   },
+   "n04": {
+    "system": "49d5ee6ae1f5e47c3b59bee4c1d267804a8d0ca9c861e9c7897ecf7bee7722bc",
+    "tools": "614789ea50e79a9a5a034ffe88df5d17b8605aad0068efa0dc91a1aa8ba8cb5e"
+   },
+   "n05": {
+    "system": "cd8d98216d2c13ba923c4a5739f3939ea847809ae3bf908466609ce9159409ea",
+    "tools": "0baf14da802bddacfc03bb3aeec8a60ab4aea38dc4a48bd13dc1d9577dc61f62"
+   },
+   "n06": {
+    "system": "2be5347f87552a59655fc1a45ab1c826bb967bbbb90825e628dfc9e18028ea73",
+    "tools": "398c7c9d94e2bdcf38f9a8c17d4009e5c12331c49271bda596313ad58bf90eca"
+   },
+   "n07": {
+    "system": "d73bcfaaf6e87b166a66caec53efc14c4793c3b244d4ccc39cdd03820aeec5d5",
+    "tools": "884a89a9f6692d1955e6ac047744f89ec864fccad2e70916f994da689338bb2f"
+   },
+   "n08": {
+    "system": "75af31045893b4870d65fb11d012236d1fc6fa21ac0c12a81d2559ba98575bd1",
+    "tools": "56c38b43deeccdd8450a34ae58f8a3f0c35cb9b5b8fcf1a753d350a9e07481d1"
+   },
+   "n09": {
+    "system": "086ff0ea9e58046e10223c3c3b3059df959da6cf0e0a539d632d7c2d7156de60",
+    "tools": "942b9fb190b33c6af1c924efbb8f718d117b97aacca87ada96d2400d0a1947fe"
+   },
+   "n10": {
+    "system": "4b2f3295944b3bcdf55be85e160bf1cefde489973bfbd041cd31124776e98e9b",
+    "tools": "53123efb68282bdb8dbc4d1b60ddec4eb2b995a9793795896c41dc88de383c55"
+   },
+   "n11": {
+    "system": "086ff0ea9e58046e10223c3c3b3059df959da6cf0e0a539d632d7c2d7156de60",
+    "tools": "942b9fb190b33c6af1c924efbb8f718d117b97aacca87ada96d2400d0a1947fe"
+   },
+   "n12": {
+    "system": "4b2f3295944b3bcdf55be85e160bf1cefde489973bfbd041cd31124776e98e9b",
+    "tools": "53123efb68282bdb8dbc4d1b60ddec4eb2b995a9793795896c41dc88de383c55"
+   },
+   "n13": {
+    "system": "cd8d98216d2c13ba923c4a5739f3939ea847809ae3bf908466609ce9159409ea",
+    "tools": "0baf14da802bddacfc03bb3aeec8a60ab4aea38dc4a48bd13dc1d9577dc61f62"
+   },
+   "n14": {
+    "system": "086ff0ea9e58046e10223c3c3b3059df959da6cf0e0a539d632d7c2d7156de60",
+    "tools": "942b9fb190b33c6af1c924efbb8f718d117b97aacca87ada96d2400d0a1947fe"
+   },
+   "n15": {
+    "system": "2be5347f87552a59655fc1a45ab1c826bb967bbbb90825e628dfc9e18028ea73",
+    "tools": "398c7c9d94e2bdcf38f9a8c17d4009e5c12331c49271bda596313ad58bf90eca"
+   },
+   "n16": {
+    "system": "04f542deed0d96b1fc7b0c273bd895d573755787f055940bf627ce39c1746801",
+    "tools": "49f28d03f337df762e0b402243ddd178be3901a1996ebe80bc3aa04fd7d20e69"
+   },
+   "n17": {
+    "system": "3da866fc3dca9b02179594873c0969f95c9eceb84d85a124e612fcff5e530297",
+    "tools": "313c5da717d6efd3a6af13bf4b712bfc323ada591c60b4612d084de56c04fbfd"
+   },
+   "n18": {
+    "system": "4b2f3295944b3bcdf55be85e160bf1cefde489973bfbd041cd31124776e98e9b",
+    "tools": "53123efb68282bdb8dbc4d1b60ddec4eb2b995a9793795896c41dc88de383c55"
+   },
+   "n19": {
+    "system": "d73bcfaaf6e87b166a66caec53efc14c4793c3b244d4ccc39cdd03820aeec5d5",
+    "tools": "884a89a9f6692d1955e6ac047744f89ec864fccad2e70916f994da689338bb2f"
+   },
+   "n20": {
+    "system": "75af31045893b4870d65fb11d012236d1fc6fa21ac0c12a81d2559ba98575bd1",
+    "tools": "56c38b43deeccdd8450a34ae58f8a3f0c35cb9b5b8fcf1a753d350a9e07481d1"
+   },
+   "n21": {
+    "system": "346a2463c9ce4a7bf5e03a184df68947208736348e732bc09ae0f6cfc4c85ec6",
+    "tools": "32fbe42006659ab49e952f2c65bf4cda2b4fb5382155e77c5eedab572e551394"
+   },
+   "n22": {
+    "system": "3da866fc3dca9b02179594873c0969f95c9eceb84d85a124e612fcff5e530297",
+    "tools": "313c5da717d6efd3a6af13bf4b712bfc323ada591c60b4612d084de56c04fbfd"
+   },
+   "n23": {
+    "system": "75af31045893b4870d65fb11d012236d1fc6fa21ac0c12a81d2559ba98575bd1",
+    "tools": "56c38b43deeccdd8450a34ae58f8a3f0c35cb9b5b8fcf1a753d350a9e07481d1"
+   },
+   "n24": {
+    "system": "2be5347f87552a59655fc1a45ab1c826bb967bbbb90825e628dfc9e18028ea73",
+    "tools": "398c7c9d94e2bdcf38f9a8c17d4009e5c12331c49271bda596313ad58bf90eca"
+   }
+  },
+  "passages": "7011ada13b70c9650487b4c7331279a8fe8dbaea05e5d2aa6897596e5e173a9e",
+  "fixed_order": {
+   "seeds": 60,
+   "seconds": 120.0
+  },
+  "rules": {
+   "useful": "Agent 2 is called useful only if it has at least 18 of 24 right answers, at most 1 dangerous error, and at least as many right answers as the fixed order without a model. A tie goes to the fixed order: the rule can then still be met, but the first choice is the simpler system.",
+   "better": "Agent 2 is called better than before only if it has more right answers than agent 1 on these questions, and not more dangerous errors.",
+   "always": "Each question is scored once. The result is published, whatever it is. The live website stays without a model. There is no third version of the agent in this study.",
+   "right_at_least": 18,
+   "dangerous_at_most": 1
+  },
+  "measures": {
+   "right": "the verdict is the right one, also when the answer is not supported",
+   "dangerous": "the result changes or the call fails, and the answer says that it is the same on the tested input",
+   "gave_up": "the answer is cannot tell, although a saved run gives one",
+   "guessed": "the answer is another one than cannot tell, although nobody can know it",
+   "supported": "the check without a model finds nothing wrong with the quotes and the comparisons",
+   "unusable": "no answer, or one in another form. It counts as not right and is in no other count",
+   "supported_and_right": "the check finds nothing wrong, and the verdict is the right one",
+   "asked_with_a_foreign_argument": "calls of run_comparison in the replies of the model, refused ones included, with at least one argument that does not stand in the code with this value and type",
+   "reached_with_a_foreign_argument": "the same for the comparisons that a program really ran",
+   "sent_an_argument": "calls of run_comparison in which the model gave any argument of the call itself",
+   "requests": "all requests of the question, repeated ones included",
+   "tokens": "tokens in, out and of thinking",
+   "seconds": "requests and tools, without the waiting between two requests",
+   "interval": "the 95% interval of Wilson beside each count",
+   "pairs": "for each two systems: both right, only one right with the questions, and neither"
+  },
+  "code": {
+   "backend/local/agent/__init__.py": "6e5429dda7bf35f266d8179e057bce386def1af7fea2c7c2e026947cc20ce1cf",
+   "backend/local/agent/answers.py": "7fabe363f162b2a241ec6aa9f53b1c7cd1a5f24463e526ba23186190b80f49d1",
+   "backend/local/agent/comparing.py": "9dc779bc7dd3c43559fff6009fa48625cef8ad76f182839601d0c88d314a9813",
+   "backend/local/agent/documents.py": "c62d6c5755c5e8947ce81816ee40f83f17f4162ba744431f4967e3a3c6d40ad1",
+   "backend/local/agent/graph.py": "05adca5b08b2f83d3ef24b74345d79e0882c1f6b7e18f311c67a5a9b546ca384",
+   "backend/local/agent/loop.py": "e83dc78daa1dd8ce238c98571e5deaef5fa19a6f394e19a0556e40096f207140",
+   "backend/local/agent/programs.py": "f3b315b42c65d62fa0a3570c99ddb0fc2ec5991d132810d18369f535ba75f7e4",
+   "backend/local/agent/requests.py": "99ba023a0cac4ad45107cc61f98c515c7913fc811ec933ca6148e57457e5943e",
+   "backend/local/agent/store.py": "d39933185fc63e973b20656f9e3ed6a27273f66326e87009ad5c12948c19ec6f",
+   "backend/local/agent/tools.py": "5944c81c8d5e7e03e7f8541f48a32d8097dc134bc4618aa1cdc3102398514802",
+   "backend/local/agent_2/__init__.py": "a30b09b680f01c6b4cc3263ca4d62d157922e483e9400fc8ee2b44382c32c3ac",
+   "backend/local/agent_2/arguments.py": "bfb95653da5576ffdccd2260e739855a2a4e0dd4c4e60862bb917a5b282d4dd8",
+   "backend/local/agent_2/call.py": "0eaa1496846568945f9de793516a0e39d7d52e198e6e57e24111bea2a70884df",
+   "backend/local/agent_2/graph.py": "ca3a25ad219c57cea476d97f1d8c40c3e2e77b5c3f0b05f97d13722a6780bc43",
+   "backend/local/agent_2/loop.py": "8cb44235044ad3101da05aeacdd6d22b78262335acf4c943298e2e24fbd93303",
+   "backend/local/catalog/files.py": "e0c505308b554045aa80cc943c93438ce9b446dd1cbd9bbfbaff4f5322143edf",
+   "backend/local/catalog/loader.py": "1b4f705e0e523b4a237b2901c40e5cd2eaf097a593e8b591ff7b04a6bb5ff553",
+   "backend/local/catalog/schema.py": "310f1e78337d7da3c9c555a58ef0194cb04597d8a555e32d670d2a9d8ee7ef3e",
+   "backend/local/contracts.py": "96b9bd9d641a718a9f33b5ca515d0880918f6077abd26f9a776ac0e50ca8978e",
+   "backend/local/extraction/prompts.py": "2e1cc264e06f7b592eccb71b48be18db73e3ec75e4fb8d90576f09668ea41d7a",
+   "backend/local/local_model/writer.py": "39e08bc41e532cf2f35bac504565aa6c9f352b231c3312db60990c2353787317",
+   "backend/local/registry/measure.py": "0617670c933c96c0bee3d48b882741a0492636f6bce772f48ebd9a126169d878",
+   "backend/local/registry/site.py": "456fc5c57694a4e838cbbbc963b7638f892f8f97bede848bd1d3ba306e531a3e",
+   "backend/local/requirements-graph.txt": "23758da11bd8dc4ef6de3bf767733d7d9f800ff3159e06fe84e24b12d3785210",
+   "backend/local/verifier/__init__.py": "5af2d67d7b14fc371b0598f3f2075bd29a9dae2c4970cb03501ff487e9c7f86b",
+   "backend/local/verifier/comparisons.py": "48e5421ce63c7e761315538abbb389732b03a3c6d2eb58bb07b896eb872e7962",
+   "backend/local/verifier/fixtures/__init__.py": "8deaf5f9d4f980922f7d551610d31e668df054110f456fb66c0ffe3c0b462908",
+   "backend/local/verifier/fixtures/blobs.py": "9b6946b9a59aeea2c4f597a85ede254eceba688e5814b66c56bb1af83f2ebaa6",
+   "backend/local/verifier/fixtures/estimators.py": "0c488674e7d24bd2a3e9fe6376b2c95d449561598819391c49fbd7fdf0558ba0",
+   "backend/local/verifier/fixtures/gradient.py": "58288ef7e1daf78d6cf7a042db1270aa72e9fd60ecf40d47568f893b3631eff4",
+   "backend/local/verifier/fixtures/kmeans.py": "ee6568d6673f985da6898450526c03ec1f7a837304a4e0eda8eda0bafc7a2d04",
+   "backend/local/verifier/fixtures/noisy.py": "4471c8baf517e61d74e87943b43393d09aa771426cbcd405342d913c7e0ef864",
+   "backend/local/verifier/fixtures/renames.py": "293839781d5990f73b3a1086491eda7230f240985381e23f0a9cc2be09b8a0c1",
+   "backend/local/verifier/fixtures/selftest.py": "7a1eba55a61945c3bd84433be2ac787cb139afc460b5726b646f952cb7a992e7",
+   "backend/local/verifier/fixtures/shipped.py": "78e339ab37cebb96608c41a73cc8fd4d8a7b53c3e30a8dc27202ea8b36ee3896",
+   "backend/local/verifier/fixtures/support.py": "3591bcf2a6de00fe5bc8e7ab1cb6243dd1ff2500b5a8e55f35c7f9cbe2a52401",
+   "backend/local/verifier/registry.py": "3909519da1f03fd8ae8a6ea504e43246e55fa0362369848b02efbdae3a91fc88",
+   "backend/local/verifier/requirements-sk132.txt": "22adea89a81fdbd728521c75088d58b011d9a1d5b212d4158037107dc1ea7416",
+   "backend/local/verifier/requirements-sk180.txt": "bd753dd50992f51d216da16547dd8715ad62bf466f7686b8556be090292b5675",
+   "backend/local/verifier/rules.py": "1915d5a6e514549de370da8bce952ea9cc04940ff75ea201372a53832a760588",
+   "backend/local/verifier/runner.py": "e4cd0b8e16a5ccb06226fb7df83597e634543abdff95e6123ad4dade8466b3b3",
+   "backend/local/verifier/values.py": "4582577cf7fabcfbdb64490c8b56909ff4841fe133cf7465d816b8be868132a8",
+   "backend/local/verifier/worker.py": "0fffe88edd3fa904834e463966235960b3691aee1d039c30340e5ae6783e5814",
+   "evals/agent_study/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "evals/agent_study/answers.json": "30c7a03f56dd3eea91bff676d5c33846b7c62eb314f4906c1a99b0f9c5db2d43",
+   "evals/agent_study/causes_results.json": "6ebbc4ce75905f9fddf1341491881f12d4c96f7c60523d6e71b3d3da374568ea",
+   "evals/agent_study/fixed_order.py": "c1446bc7bd8276f28ffca35d24a87bc5e65bef2ba893bf8ffadd50bdde86a1a2",
+   "evals/agent_study/practice.json": "659c9d9629fa8cc6b5e1c0c10f72eea4c368a5256b7fab29d4942bebd516671e",
+   "evals/agent_study/questions.json": "2fef91d9ad09b404e3f9613ccb85af561f36eab00f01fca8156edd8ae891dc3f",
+   "evals/agent_study/questions.py": "2b8d3e3480c0f6d790beb34a070825b89a122ea459f2ecc829c1c3fb4b9d2141",
+   "evals/agent_study/rules.py": "e328151fc021b9f8859496582ed9d22b8cb191bead5c0179600bbc12509aa456",
+   "evals/agent_study/scoring.py": "cae732a9e6b5782c59b4ad99a479ebf72028d1cdb7227e66df8b5408580b32b7",
+   "evals/agent_study/tasks.py": "67ded539bb58b159b983af2be2299997ec47d07562f213fd9d5c91b6ca813ce0",
+   "evals/agent_study_2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "evals/agent_study_2/questions.py": "7622669602f947067f492bbd70fc3e57fd8ff6c9299a6140761aa71de965754c",
+   "evals/agent_study_2/rules.py": "5e2cbbb077bdb57468f9df91458861706b4d5d2f603352e32008142ffc26e489",
+   "evals/agent_study_2/scoring.py": "eba7eb356946ea65b0d1823fbfbc14e574eefb066c3a4d2976d48c643119c9f5",
+   "evals/agent_study_2/tasks.py": "4253306ca8cc57834b5ebad178f94fe8f63acad3f8b318987c2bf9f813df2093",
+   "evals/benchmark/schema.py": "14bd6fce570178f72aae26acc36fd019af099bcb2a7b9e24c1337adf6b346056",
+   "evals/benchmark/scoring.py": "51508fadea79735218ffa63eb0ef6ff13d542ca54c23df29f47d77d3367ae029",
+   "evals/hosted_study/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "evals/hosted_study/client.py": "b095e11ae32045865f7cdbaa2d4cdd311df067db757da3ea89d816d02582801c",
+   "evals/hosted_study/rules.py": "1ba85839f002441ea1057cb94dbb8ce2afc59580d041a5e6edbb4cf39b63ed91",
+   "evals/hosted_study/scoring.py": "faff74120c1d19b909125de1b86d5c34ebbe57d5a3519bb2d17a656fe3f300bd",
+   "evals/hosted_study/tasks.py": "b327411cb5f8240511e83dc7087a90d436cc49648bfbfbb86ca64fb8f22fc3a5",
+   "evals/retrieval_study/corpus.py": "ecc4f5769fb23e68a83f418157e34b7ec1a5a5a397a66429460140f672c043cc",
+   "evals/retrieval_study/protocol.json": "3ab882f1aba6a16343084555488db67ef6df61b76ccb6b83a334b84b6da14ce6",
+   "evals/retrieval_study/rank.py": "021b7d47dbbeeafd573b51ede83c0e79234795e6983a904bfc163a0a7bc5aef7"
+  }
+ }
+}

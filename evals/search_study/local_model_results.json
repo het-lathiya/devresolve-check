@@ -1,0 +1,380 @@
+{
+ "frozen_at": "2026-12-23T14:46:58Z",
+ "freeze": "1a81c4db1189d64482ca2c5dca9d9575014ef116c15ad1ad7e5e236959684576",
+ "model": {
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "model_hash": "c22df99597c1b43f598e5a48bd19607d25179c8a10e909d55ccf21f7d2563bfb",
+  "model_licence": "Apache-2.0"
+ },
+ "numbers": "float32",
+ "budgets": [
+  5
+ ],
+ "rows": [
+  {
+   "system": "search-local-model",
+   "budget": 5,
+   "run_id": "ccdf50f06dfd1e37",
+   "counts": {
+    "invalid_output": 8,
+    "refused": 0,
+    "timeout": 0,
+    "unsupported_field": 18,
+    "unknown_tool": 0,
+    "over_budget": 0,
+    "provider_error": 0,
+    "calls": 99,
+    "failed_searches": 5,
+    "repeated_tries": 16,
+    "tries": 32,
+    "undecided": 0,
+    "look_ups": 26,
+    "questions": 0,
+    "seconds_per_call": 4.03,
+    "seconds_per_search": 18.5,
+    "seconds_total": 624.3
+   },
+   "pairs": {
+    "mse-root-by-hand": {
+     "state": "none-found",
+     "tries": 5,
+     "hit": 0,
+     "verdict": null
+    },
+    "mse-root-function": {
+     "state": "invalid-output",
+     "tries": 1,
+     "hit": 0,
+     "verdict": null
+    },
+    "msle-root-from-minus-five": {
+     "state": "none-found",
+     "tries": 5,
+     "hit": 0,
+     "verdict": null
+    },
+    "msle-root-from-zero": {
+     "state": "none-found",
+     "tries": 5,
+     "hit": 0,
+     "verdict": null
+    },
+    "mse-squared-true-dropped": {
+     "state": "found",
+     "tries": 1,
+     "hit": 1,
+     "verdict": "behaviour_change"
+    },
+    "one-hot-unknown-ignored": {
+     "state": "invalid-output",
+     "tries": 3,
+     "hit": 0,
+     "verdict": null
+    },
+    "one-hot-sparse-renamed": {
+     "state": "invalid-output",
+     "tries": 4,
+     "hit": 0,
+     "verdict": null
+    },
+    "agglomerative-affinity-dropped": {
+     "state": "found",
+     "tries": 1,
+     "hit": 1,
+     "verdict": "behaviour_change"
+    },
+    "agglomerative-affinity-renamed": {
+     "state": "none-found",
+     "tries": 2,
+     "hit": 0,
+     "verdict": null
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "agglomerative-metric-none-dropped": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "elliptic-envelope-flags": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "kmeans-n-init-omitted": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "kmeans-n-init-stated": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "mini-batch-kmeans-random-init": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "linear-svc-dual-omitted": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "linear-svc-dual-stated": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "linear-svr-dual-omitted": {
+     "state": "none-found",
+     "tries": 5,
+     "hit": 0,
+     "verdict": null
+    },
+    "mds-eps-stated": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "sgd-average-number": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "sgd-average-false": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "sgd-one-class-eta0-dropped": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "sgd-regressor-tol-omitted": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "sgd-regressor-fixed-epochs": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "adaboost-algorithm-omitted": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "adaboost-samme-dropped": {
+     "state": "undecided",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    }
+   }
+  },
+  {
+   "system": "search-local-model-one-answer",
+   "budget": 5,
+   "run_id": "d468dd1f07b6904d",
+   "counts": {
+    "invalid_output": 21,
+    "refused": 0,
+    "timeout": 0,
+    "unsupported_field": 5,
+    "unknown_tool": 0,
+    "over_budget": 0,
+    "provider_error": 0,
+    "calls": 26,
+    "failed_searches": 26,
+    "repeated_tries": 0,
+    "tries": 0,
+    "undecided": 0,
+    "look_ups": 26,
+    "questions": 0,
+    "seconds_per_call": 9.96,
+    "seconds_per_search": 9.95,
+    "seconds_total": 274.2
+   },
+   "pairs": {
+    "mse-root-by-hand": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "mse-root-function": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "msle-root-from-minus-five": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "msle-root-from-zero": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "mse-squared-true-dropped": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "one-hot-unknown-ignored": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "one-hot-sparse-renamed": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "agglomerative-affinity-dropped": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "agglomerative-affinity-renamed": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "agglomerative-metric-none-dropped": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "elliptic-envelope-flags": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "kmeans-n-init-omitted": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "kmeans-n-init-stated": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "mini-batch-kmeans-random-init": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "linear-svc-dual-omitted": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "linear-svc-dual-stated": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "linear-svr-dual-omitted": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "mds-eps-stated": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "sgd-average-number": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "sgd-average-false": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "sgd-one-class-eta0-dropped": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "sgd-regressor-tol-omitted": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "sgd-regressor-fixed-epochs": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "adaboost-algorithm-omitted": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    },
+    "adaboost-samme-dropped": {
+     "state": "invalid-output",
+     "tries": 0,
+     "hit": 0,
+     "verdict": null
+    }
+   }
+  }
+ ]
+}

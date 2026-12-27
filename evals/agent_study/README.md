@@ -2,7 +2,7 @@
 
 *Does an agent that searches the documentation and runs both versions answer better than simpler ways?* The
 [agent](../../src/devresolve/agent/README.md) and three other systems get the same 24 questions about an upgrade from
-scikit-learn 1.3.2 to 1.8.0. A second question uses the 71 cases of the [earlier study](../hosted_study/results.md): do
+scikit-learn 1.3.2 to 1.8.0. A second question uses the 71 cases of the [earlier study](../hosted_study/README.md): do
 documents help the model to judge an edit? Every rule on this page is fixed in `freeze.json` and in a commit before the
 first counted request. The page `results.md` is written by a command.
 
@@ -59,7 +59,7 @@ described in the same way.
 | Fixed order, no model | 0 | the same search and the same programs |
 
 The three prompts say the same about the task, the answers and the form. The passages come from the frozen passages of
-the retrieval study, with the exact version filtered before the ranking. For the systems
+the [retrieval study](../retrieval_study/README.md), with the exact version filtered before the ranking. For the systems
 in which no model writes a search, the names in the code are the search words. Both systems with documents are told not
 to answer from memory. The model alone has nothing else.
 
@@ -98,7 +98,7 @@ model and the check does not change.
 ## Documents for judging an edit
 
 The 71 cases, the prompt, the settings and the reading of the answers are those of the [earlier
-study](../hosted_study/results.md). New are one paragraph in the prompt and 5 passages for each version. The search words
+study](../hosted_study/README.md). New are one paragraph in the prompt and 5 passages for each version. The search words
 are the names in both codes. The answers are compared with the saved ones without documents and with
 `catalog-comparison`, our best check, which accepted none of the 33 changed calls. The two rounds were asked on
 different days.

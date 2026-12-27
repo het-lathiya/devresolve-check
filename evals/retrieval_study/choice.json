@@ -1,0 +1,41 @@
+{
+ "frozen_at": "2026-12-23T07:47:12Z",
+ "protocol": "2eb9f3c80780f495a8c9959f0c3cd2bc98f7e78d034f10e51e2fc80c74f143a5",
+ "best": "rerank",
+ "choice": "dense",
+ "gaps": {
+  "bm25": {
+   "gap": 0.07407407407407407,
+   "low": 0.018518518518518517,
+   "high": 0.1320754716981132
+  },
+  "dense": {
+   "gap": 0.07407407407407407,
+   "low": 0.0,
+   "high": 0.14814814814814814
+  },
+  "fusion": {
+   "gap": 0.05555555555555555,
+   "low": 0.017543859649122806,
+   "high": 0.1111111111111111
+  },
+  "rerank": {
+   "gap": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  }
+ },
+ "clearly_worse": {
+  "bm25": true,
+  "dense": false,
+  "fusion": true,
+  "rerank": false
+ },
+ "runs": {
+  "bm25": "9ad06eb7ef60bbcc",
+  "dense": "9ad40312a2fd2f48",
+  "fusion": "8b82a0134340cabe",
+  "rerank": "d0fd3da9886f5aa1"
+ },
+ "digest": "6db867752cb831ff0db6c1ce400daad973de59bcde122775374d4f9ec0d7220b"
+}

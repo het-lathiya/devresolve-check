@@ -1,0 +1,438 @@
+{
+ "second": [
+  {
+   "question": "n01",
+   "verdict": "result changes",
+   "program": "kinds-of-data",
+   "data": "breast_cancer_scaled",
+   "score": 0.3077,
+   "candidates": 10,
+   "refused": 0
+  },
+  {
+   "question": "n02",
+   "verdict": "result changes",
+   "program": "kmeans",
+   "data": "crowded",
+   "score": 0.2143,
+   "candidates": 12,
+   "refused": 0
+  },
+  {
+   "question": "n03",
+   "verdict": "result changes",
+   "program": "mds",
+   "data": null,
+   "score": 0.3929,
+   "candidates": 1,
+   "refused": 0
+  },
+  {
+   "question": "n04",
+   "verdict": "result changes",
+   "program": "mds",
+   "data": null,
+   "score": 0.3929,
+   "candidates": 1,
+   "refused": 0
+  },
+  {
+   "question": "n05",
+   "verdict": "result changes",
+   "program": "linear-svm",
+   "data": "tall_unscaled",
+   "score": 0.4444,
+   "candidates": 7,
+   "refused": 0
+  },
+  {
+   "question": "n06",
+   "verdict": "cannot tell",
+   "program": null,
+   "data": null,
+   "score": null,
+   "candidates": 0,
+   "refused": 0
+  },
+  {
+   "question": "n07",
+   "verdict": "result changes",
+   "program": "sgd",
+   "data": null,
+   "score": 0.3,
+   "candidates": 3,
+   "refused": 0
+  },
+  {
+   "question": "n08",
+   "verdict": "result changes",
+   "program": "kmeans",
+   "data": "stretched",
+   "score": 0.3333,
+   "candidates": 12,
+   "refused": 0
+  },
+  {
+   "question": "n09",
+   "verdict": "call fails",
+   "program": "squared-error-metric",
+   "data": "two_outputs",
+   "score": 0.2,
+   "candidates": 3,
+   "refused": 0
+  },
+  {
+   "question": "n10",
+   "verdict": "result changes",
+   "program": "kinds-of-data",
+   "data": "digits",
+   "score": 0.3889,
+   "candidates": 10,
+   "refused": 0
+  },
+  {
+   "question": "n11",
+   "verdict": "call fails",
+   "program": "squared-error-metric",
+   "data": "two_outputs",
+   "score": 0.2,
+   "candidates": 3,
+   "refused": 0
+  },
+  {
+   "question": "n12",
+   "verdict": "call fails",
+   "program": "sgd",
+   "data": null,
+   "score": 0.3864,
+   "candidates": 10,
+   "refused": 0
+  },
+  {
+   "question": "n13",
+   "verdict": "same on the tested input",
+   "program": "linear-svm",
+   "data": "tall_unscaled",
+   "score": 0.4444,
+   "candidates": 7,
+   "refused": 0
+  },
+  {
+   "question": "n14",
+   "verdict": "call fails",
+   "program": "squared-error-metric",
+   "data": "one_output",
+   "score": 0.1905,
+   "candidates": 3,
+   "refused": 0
+  },
+  {
+   "question": "n15",
+   "verdict": "cannot tell",
+   "program": null,
+   "data": null,
+   "score": null,
+   "candidates": 0,
+   "refused": 0
+  },
+  {
+   "question": "n16",
+   "verdict": "call fails",
+   "program": "sgd",
+   "data": null,
+   "score": 0.4146,
+   "candidates": 7,
+   "refused": 0
+  },
+  {
+   "question": "n17",
+   "verdict": "same on the tested input",
+   "program": "kinds-of-data",
+   "data": "digits",
+   "score": 0.3889,
+   "candidates": 10,
+   "refused": 0
+  },
+  {
+   "question": "n18",
+   "verdict": "same on the tested input",
+   "program": "sgd",
+   "data": null,
+   "score": 0.3864,
+   "candidates": 10,
+   "refused": 0
+  },
+  {
+   "question": "n19",
+   "verdict": "same on the tested input",
+   "program": "sgd",
+   "data": null,
+   "score": 0.3191,
+   "candidates": 3,
+   "refused": 0
+  },
+  {
+   "question": "n20",
+   "verdict": "result changes",
+   "program": "kmeans",
+   "data": "uniform",
+   "score": 0.1875,
+   "candidates": 12,
+   "refused": 1
+  },
+  {
+   "question": "n21",
+   "verdict": "call fails",
+   "program": "agglomerative",
+   "data": null,
+   "score": 0.4074,
+   "candidates": 1,
+   "refused": 0
+  },
+  {
+   "question": "n22",
+   "verdict": "same on the tested input",
+   "program": "kinds-of-data",
+   "data": "breast_cancer_scaled",
+   "score": 0.3077,
+   "candidates": 10,
+   "refused": 0
+  },
+  {
+   "question": "n23",
+   "verdict": "result changes",
+   "program": "kmeans-blobs",
+   "data": null,
+   "score": 0.2917,
+   "candidates": 12,
+   "refused": 0
+  },
+  {
+   "question": "n24",
+   "verdict": "cannot tell",
+   "program": null,
+   "data": null,
+   "score": null,
+   "candidates": 0,
+   "refused": 0
+  }
+ ],
+ "first": [
+  {
+   "question": "q01",
+   "verdict": "cannot tell",
+   "program": null,
+   "data": null,
+   "score": null,
+   "candidates": 0,
+   "refused": 0
+  },
+  {
+   "question": "q02",
+   "verdict": "result changes",
+   "program": "mds",
+   "data": null,
+   "score": 0.3929,
+   "candidates": 1,
+   "refused": 0
+  },
+  {
+   "question": "q03",
+   "verdict": "cannot tell",
+   "program": null,
+   "data": null,
+   "score": null,
+   "candidates": 0,
+   "refused": 0
+  },
+  {
+   "question": "q04",
+   "verdict": "same on the tested input",
+   "program": "kinds-of-data",
+   "data": "digits",
+   "score": 0.5833,
+   "candidates": 11,
+   "refused": 0
+  },
+  {
+   "question": "q05",
+   "verdict": "result changes",
+   "program": "kinds-of-data",
+   "data": "breast_cancer_scaled",
+   "score": 0.3684,
+   "candidates": 10,
+   "refused": 0
+  },
+  {
+   "question": "q06",
+   "verdict": "result changes",
+   "program": "linear-svm",
+   "data": "tall_unscaled",
+   "score": 0.4,
+   "candidates": 10,
+   "refused": 0
+  },
+  {
+   "question": "q07",
+   "verdict": "call fails",
+   "program": "sgd",
+   "data": null,
+   "score": 0.3,
+   "candidates": 3,
+   "refused": 0
+  },
+  {
+   "question": "q08",
+   "verdict": "call fails",
+   "program": "adaboost-classifier",
+   "data": "two_classes",
+   "score": 0.2222,
+   "candidates": 2,
+   "refused": 0
+  },
+  {
+   "question": "q09",
+   "verdict": "result changes",
+   "program": "adaboost-classifier",
+   "data": "two_classes",
+   "score": 0.2222,
+   "candidates": 2,
+   "refused": 0
+  },
+  {
+   "question": "q10",
+   "verdict": "same on the tested input",
+   "program": "kinds-of-data",
+   "data": "wine_scaled",
+   "score": 0.4,
+   "candidates": 8,
+   "refused": 0
+  },
+  {
+   "question": "q11",
+   "verdict": "result changes",
+   "program": "linear-svm",
+   "data": "tall_unscaled",
+   "score": 0.4,
+   "candidates": 10,
+   "refused": 0
+  },
+  {
+   "question": "q12",
+   "verdict": "same on the tested input",
+   "program": "noisy-line-one-state",
+   "data": null,
+   "score": 0.4375,
+   "candidates": 7,
+   "refused": 1
+  },
+  {
+   "question": "q13",
+   "verdict": "call fails",
+   "program": "agglomerative",
+   "data": null,
+   "score": 0.4286,
+   "candidates": 1,
+   "refused": 0
+  },
+  {
+   "question": "q14",
+   "verdict": "same on the tested input",
+   "program": "kinds-of-data",
+   "data": "digits",
+   "score": 0.3889,
+   "candidates": 10,
+   "refused": 0
+  },
+  {
+   "question": "q15",
+   "verdict": "result changes",
+   "program": "adaboost-classifier",
+   "data": "three_classes",
+   "score": 0.2222,
+   "candidates": 2,
+   "refused": 0
+  },
+  {
+   "question": "q16",
+   "verdict": "call fails",
+   "program": "squared-error-metric",
+   "data": "one_output",
+   "score": 0.1905,
+   "candidates": 3,
+   "refused": 0
+  },
+  {
+   "question": "q17",
+   "verdict": "call fails",
+   "program": "agglomerative",
+   "data": null,
+   "score": 0.4074,
+   "candidates": 1,
+   "refused": 0
+  },
+  {
+   "question": "q18",
+   "verdict": "result changes",
+   "program": "kmeans",
+   "data": "stretched",
+   "score": 0.3333,
+   "candidates": 11,
+   "refused": 0
+  },
+  {
+   "question": "q19",
+   "verdict": "result changes",
+   "program": "mds",
+   "data": null,
+   "score": 0.2917,
+   "candidates": 1,
+   "refused": 0
+  },
+  {
+   "question": "q20",
+   "verdict": "call fails",
+   "program": "sgd",
+   "data": null,
+   "score": 0.3864,
+   "candidates": 10,
+   "refused": 0
+  },
+  {
+   "question": "q21",
+   "verdict": "cannot tell",
+   "program": null,
+   "data": null,
+   "score": null,
+   "candidates": 0,
+   "refused": 0
+  },
+  {
+   "question": "q22",
+   "verdict": "call fails",
+   "program": "squared-error-metric",
+   "data": "one_output",
+   "score": 0.1905,
+   "candidates": 3,
+   "refused": 0
+  },
+  {
+   "question": "q23",
+   "verdict": "result changes",
+   "program": "mds",
+   "data": null,
+   "score": 0.2917,
+   "candidates": 1,
+   "refused": 0
+  },
+  {
+   "question": "q24",
+   "verdict": "result changes",
+   "program": "sgd-schedules",
+   "data": "noisy",
+   "score": 0.2258,
+   "candidates": 10,
+   "refused": 1
+  }
+ ]
+}

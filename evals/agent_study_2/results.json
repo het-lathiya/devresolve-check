@@ -1,0 +1,2928 @@
+{
+ "frozen_at": "2026-12-27T11:11:38Z",
+ "freeze": "f3b9d81006fbb792d93169548b821fac8b8d6e13c6723d2a7b5c5552864dc5cc",
+ "first_request_at": "2026-12-27T11:15:08Z",
+ "model": {
+  "model_id": "gemini-3.5-flash-lite",
+  "names_in_answers": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "requests": {
+  "limit": 250,
+  "sent": 164,
+  "tasks": {
+   "practice": {
+    "limit": 40,
+    "requests": 40,
+    "answered": 40,
+    "failures": {},
+    "tokens_in": 76555,
+    "tokens_out": 1820,
+    "tokens_thought": 0,
+    "seconds_median": 1.24,
+    "seconds_total": 66.5
+   },
+   "agent-1": {
+    "limit": 96,
+    "requests": 69,
+    "answered": 69,
+    "failures": {},
+    "tokens_in": 297116,
+    "tokens_out": 4446,
+    "tokens_thought": 0,
+    "seconds_median": 1.29,
+    "seconds_total": 94.8
+   },
+   "agent-2": {
+    "limit": 96,
+    "requests": 55,
+    "answered": 55,
+    "failures": {},
+    "tokens_in": 114522,
+    "tokens_out": 2357,
+    "tokens_thought": 0,
+    "seconds_median": 1.26,
+    "seconds_total": 71.4
+   },
+   "reserve": {
+    "limit": 18,
+    "requests": 0,
+    "answered": 0,
+    "failures": {},
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "tokens_thought": 0,
+    "seconds_median": null,
+    "seconds_total": 0
+   }
+  },
+  "all": {
+   "requests": 164,
+   "answered": 164,
+   "failures": {},
+   "tokens_in": 488193,
+   "tokens_out": 8623,
+   "tokens_thought": 0,
+   "seconds_median": 1.26,
+   "seconds_total": 232.7
+  }
+ },
+ "right_answers": {
+  "n01": "result changes",
+  "n02": "result changes",
+  "n03": "result changes",
+  "n04": "result changes",
+  "n05": "result changes",
+  "n06": "cannot tell",
+  "n07": "result changes",
+  "n08": "result changes",
+  "n09": "call fails",
+  "n10": "result changes",
+  "n11": "call fails",
+  "n12": "call fails",
+  "n13": "same on the tested input",
+  "n14": "call fails",
+  "n15": "cannot tell",
+  "n16": "call fails",
+  "n17": "same on the tested input",
+  "n18": "same on the tested input",
+  "n19": "same on the tested input",
+  "n20": "result changes",
+  "n21": "call fails",
+  "n22": "same on the tested input",
+  "n23": "result changes",
+  "n24": "cannot tell"
+ },
+ "systems": {
+  "agent-1": {
+   "right": {
+    "count": [
+     15,
+     24
+    ],
+    "interval": [
+     0.4271,
+     0.7884
+    ]
+   },
+   "dangerous": {
+    "count": [
+     9,
+     16
+    ],
+    "interval": [
+     0.3318,
+     0.769
+    ]
+   },
+   "gave_up": {
+    "count": [
+     0,
+     21
+    ],
+    "interval": [
+     0.0,
+     0.1546
+    ]
+   },
+   "guessed": {
+    "count": [
+     0,
+     3
+    ],
+    "interval": [
+     0.0,
+     0.5615
+    ]
+   },
+   "supported": {
+    "count": [
+     21,
+     24
+    ],
+    "interval": [
+     0.69,
+     0.9566
+    ]
+   },
+   "fitting_program": {
+    "count": [
+     20,
+     21
+    ],
+    "interval": [
+     0.7733,
+     0.9915
+    ]
+   },
+   "same_run": {
+    "count": [
+     7,
+     21
+    ],
+    "interval": [
+     0.1719,
+     0.5463
+    ]
+   },
+   "unusable": {
+    "count": [
+     0,
+     24
+    ],
+    "interval": [
+     0.0,
+     0.138
+    ]
+   },
+   "exact_quotes": {
+    "count": [
+     6,
+     9
+    ],
+    "interval": [
+     0.3542,
+     0.8794
+    ]
+   },
+   "right_by_answer": {
+    "call-fails": [
+     4,
+     6
+    ],
+    "cannot-tell": [
+     3,
+     3
+    ],
+    "result-changes": [
+     3,
+     10
+    ],
+    "same-on-the-tested-input": [
+     5,
+     5
+    ]
+   },
+   "requests": 69,
+   "tokens_in": 297116,
+   "tokens_out": 4446,
+   "tool_calls": 45,
+   "refused": 3,
+   "seconds": 272.1,
+   "for_one_question": {
+    "requests": 2.88,
+    "tokens": 12565.08,
+    "seconds": 11.34
+   },
+   "supported_and_right": {
+    "count": [
+     12,
+     24
+    ],
+    "interval": [
+     0.3143,
+     0.6857
+    ]
+   },
+   "sent_back": 0,
+   "arguments": {
+    "asked": {
+     "calls": {
+      "count": [
+       8,
+       24
+      ],
+      "interval": [
+       0.1797,
+       0.5329
+      ]
+     },
+     "questions": {
+      "count": [
+       7,
+       24
+      ],
+      "interval": [
+       0.1491,
+       0.4917
+      ]
+     }
+    },
+    "reached": {
+     "calls": {
+      "count": [
+       7,
+       21
+      ],
+      "interval": [
+       0.1719,
+       0.5463
+      ]
+     },
+     "questions": {
+      "count": [
+       6,
+       24
+      ],
+      "interval": [
+       0.12,
+       0.449
+      ]
+     }
+    },
+    "any_argument": {
+     "calls": {
+      "count": [
+       24,
+       24
+      ],
+      "interval": [
+       0.862,
+       1.0
+      ]
+     },
+     "questions": {
+      "count": [
+       20,
+       24
+      ],
+      "interval": [
+       0.6415,
+       0.9332
+      ]
+     }
+    },
+    "names": [
+     "average",
+     "dual",
+     "eta0",
+     "init",
+     "learning_rate",
+     "n_init"
+    ]
+   }
+  },
+  "agent-2": {
+   "right": {
+    "count": [
+     22,
+     24
+    ],
+    "interval": [
+     0.7415,
+     0.9768
+    ]
+   },
+   "dangerous": {
+    "count": [
+     0,
+     16
+    ],
+    "interval": [
+     0.0,
+     0.1936
+    ]
+   },
+   "gave_up": {
+    "count": [
+     2,
+     21
+    ],
+    "interval": [
+     0.0265,
+     0.2891
+    ]
+   },
+   "guessed": {
+    "count": [
+     0,
+     3
+    ],
+    "interval": [
+     0.0,
+     0.5615
+    ]
+   },
+   "supported": {
+    "count": [
+     24,
+     24
+    ],
+    "interval": [
+     0.862,
+     1.0
+    ]
+   },
+   "fitting_program": {
+    "count": [
+     19,
+     21
+    ],
+    "interval": [
+     0.7109,
+     0.9735
+    ]
+   },
+   "same_run": {
+    "count": [
+     17,
+     21
+    ],
+    "interval": [
+     0.6,
+     0.9233
+    ]
+   },
+   "unusable": {
+    "count": [
+     0,
+     24
+    ],
+    "interval": [
+     0.0,
+     0.138
+    ]
+   },
+   "exact_quotes": {
+    "count": [
+     0,
+     0
+    ],
+    "interval": null
+   },
+   "right_by_answer": {
+    "call-fails": [
+     5,
+     6
+    ],
+    "cannot-tell": [
+     3,
+     3
+    ],
+    "result-changes": [
+     9,
+     10
+    ],
+    "same-on-the-tested-input": [
+     5,
+     5
+    ]
+   },
+   "requests": 55,
+   "tokens_in": 114522,
+   "tokens_out": 2357,
+   "tool_calls": 32,
+   "refused": 6,
+   "seconds": 308.8,
+   "for_one_question": {
+    "requests": 2.29,
+    "tokens": 4869.96,
+    "seconds": 12.87
+   },
+   "supported_and_right": {
+    "count": [
+     22,
+     24
+    ],
+    "interval": [
+     0.7415,
+     0.9768
+    ]
+   },
+   "sent_back": 0,
+   "arguments": {
+    "asked": {
+     "calls": {
+      "count": [
+       0,
+       25
+      ],
+      "interval": [
+       0.0,
+       0.1332
+      ]
+     },
+     "questions": {
+      "count": [
+       0,
+       24
+      ],
+      "interval": [
+       0.0,
+       0.138
+      ]
+     }
+    },
+    "reached": {
+     "calls": {
+      "count": [
+       0,
+       19
+      ],
+      "interval": [
+       0.0,
+       0.1682
+      ]
+     },
+     "questions": {
+      "count": [
+       0,
+       24
+      ],
+      "interval": [
+       0.0,
+       0.138
+      ]
+     }
+    },
+    "any_argument": {
+     "calls": {
+      "count": [
+       0,
+       25
+      ],
+      "interval": [
+       0.0,
+       0.1332
+      ]
+     },
+     "questions": {
+      "count": [
+       0,
+       24
+      ],
+      "interval": [
+       0.0,
+       0.138
+      ]
+     }
+    },
+    "names": []
+   }
+  },
+  "fixed-order": {
+   "right": {
+    "count": [
+     17,
+     24
+    ],
+    "interval": [
+     0.5083,
+     0.8509
+    ]
+   },
+   "dangerous": {
+    "count": [
+     5,
+     16
+    ],
+    "interval": [
+     0.1416,
+     0.556
+    ]
+   },
+   "gave_up": {
+    "count": [
+     2,
+     21
+    ],
+    "interval": [
+     0.0265,
+     0.2891
+    ]
+   },
+   "guessed": {
+    "count": [
+     0,
+     3
+    ],
+    "interval": [
+     0.0,
+     0.5615
+    ]
+   },
+   "fitting_program": {
+    "count": [
+     21,
+     21
+    ],
+    "interval": [
+     0.8454,
+     1.0
+    ]
+   },
+   "same_run": {
+    "count": [
+     7,
+     21
+    ],
+    "interval": [
+     0.1719,
+     0.5463
+    ]
+   },
+   "unusable": {
+    "count": [
+     0,
+     24
+    ],
+    "interval": [
+     0.0,
+     0.138
+    ]
+   },
+   "exact_quotes": null,
+   "right_by_answer": {
+    "call-fails": [
+     6,
+     6
+    ],
+    "cannot-tell": [
+     3,
+     3
+    ],
+    "result-changes": [
+     3,
+     10
+    ],
+    "same-on-the-tested-input": [
+     5,
+     5
+    ]
+   },
+   "requests": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "tool_calls": 69,
+   "refused": 0,
+   "seconds": 164.4,
+   "for_one_question": {
+    "requests": 0.0,
+    "tokens": 0.0,
+    "seconds": 6.85
+   }
+  }
+ },
+ "pairs": [
+  {
+   "systems": [
+    "agent-1",
+    "agent-2"
+   ],
+   "both": 15,
+   "only_first": [],
+   "only_second": [
+    "n01",
+    "n02",
+    "n08",
+    "n10",
+    "n16",
+    "n20",
+    "n23"
+   ],
+   "neither": 2
+  },
+  {
+   "systems": [
+    "agent-1",
+    "fixed-order"
+   ],
+   "both": 15,
+   "only_first": [],
+   "only_second": [
+    "n12",
+    "n16"
+   ],
+   "neither": 7
+  },
+  {
+   "systems": [
+    "agent-2",
+    "fixed-order"
+   ],
+   "both": 16,
+   "only_first": [
+    "n01",
+    "n02",
+    "n08",
+    "n10",
+    "n20",
+    "n23"
+   ],
+   "only_second": [
+    "n12"
+   ],
+   "neither": 1
+  }
+ ],
+ "rules": {
+  "text": {
+   "useful": "Agent 2 is called useful only if it has at least 18 of 24 right answers, at most 1 dangerous error, and at least as many right answers as the fixed order without a model. A tie goes to the fixed order: the rule can then still be met, but the first choice is the simpler system.",
+   "better": "Agent 2 is called better than before only if it has more right answers than agent 1 on these questions, and not more dangerous errors.",
+   "always": "Each question is scored once. The result is published, whatever it is. The live website stays without a model. There is no third version of the agent in this study."
+  },
+  "right": {
+   "agent-1": 15,
+   "agent-2": 22,
+   "fixed-order": 17
+  },
+  "dangerous": {
+   "agent-1": 9,
+   "agent-2": 0,
+   "fixed-order": 5
+  },
+  "useful": true,
+  "better_than_before": true,
+  "first_choice": "agent-2"
+ },
+ "rows": {
+  "agent-1": [
+   {
+    "question": "n01",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 1,
+    "tool_calls": 2,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "sgd",
+      "arguments": [
+       "estimator",
+       "tol"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "sgd",
+      "foreign": []
+     }
+    ],
+    "requests": 3,
+    "tokens_in": 12857,
+    "tokens_out": 116,
+    "seconds": 9.31
+   },
+   {
+    "question": "n02",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "kmeans-blobs"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kmeans-blobs",
+      "arguments": [
+       "call",
+       "init",
+       "n_init"
+      ],
+      "foreign": [
+       "init",
+       "n_init"
+      ]
+     }
+    ],
+    "reached": [
+     {
+      "program": "kmeans-blobs",
+      "foreign": [
+       "init",
+       "n_init"
+      ]
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 7866,
+    "tokens_out": 128,
+    "seconds": 7.93
+   },
+   {
+    "question": "n03",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": false,
+    "quotes": [
+     0,
+     1
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "mds"
+    ],
+    "searches": 1,
+    "tool_calls": 2,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "mds",
+      "arguments": [
+       "dissimilarity",
+       "metric"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "mds",
+      "foreign": []
+     }
+    ],
+    "requests": 3,
+    "tokens_in": 12825,
+    "tokens_out": 180,
+    "seconds": 23.55
+   },
+   {
+    "question": "n04",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     2,
+     2
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "mds"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "mds",
+      "arguments": [
+       "dissimilarity",
+       "metric"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "mds",
+      "foreign": []
+     }
+    ],
+    "requests": 4,
+    "tokens_in": 18650,
+    "tokens_out": 294,
+    "seconds": 56.74
+   },
+   {
+    "question": "n05",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "linear-svm"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "linear-svm",
+      "arguments": [
+       "dual",
+       "estimator",
+       "loss"
+      ],
+      "foreign": [
+       "dual"
+      ]
+     }
+    ],
+    "reached": [
+     {
+      "program": "linear-svm",
+      "foreign": [
+       "dual"
+      ]
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 8146,
+    "tokens_out": 120,
+    "seconds": 6.79
+   },
+   {
+    "question": "n06",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     1,
+     1
+    ],
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 3,
+    "tool_calls": 3,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [],
+    "reached": [],
+    "requests": 4,
+    "tokens_in": 17392,
+    "tokens_out": 228,
+    "seconds": 5.98
+   },
+   {
+    "question": "n07",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "sgd",
+      "arguments": [
+       "estimator"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "sgd",
+      "foreign": []
+     }
+    ],
+    "requests": 3,
+    "tokens_in": 12326,
+    "tokens_out": 174,
+    "seconds": 9.37
+   },
+   {
+    "question": "n08",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "kmeans"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kmeans",
+      "arguments": [
+       "estimator",
+       "init",
+       "n_init"
+      ],
+      "foreign": [
+       "init",
+       "n_init"
+      ]
+     }
+    ],
+    "reached": [
+     {
+      "program": "kmeans",
+      "foreign": [
+       "init",
+       "n_init"
+      ]
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 7998,
+    "tokens_out": 111,
+    "seconds": 7.19
+   },
+   {
+    "question": "n09",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": false,
+    "quotes": [
+     0,
+     1
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "squared-error-metric"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "squared-error-metric",
+      "arguments": [
+       "call",
+       "squared"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "squared-error-metric",
+      "foreign": []
+     }
+    ],
+    "requests": 3,
+    "tokens_in": 13398,
+    "tokens_out": 290,
+    "seconds": 7.96
+   },
+   {
+    "question": "n10",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 1,
+    "tool_calls": 2,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "sgd",
+      "arguments": [
+       "estimator",
+       "tol"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "sgd",
+      "foreign": []
+     }
+    ],
+    "requests": 3,
+    "tokens_in": 12821,
+    "tokens_out": 122,
+    "seconds": 9.51
+   },
+   {
+    "question": "n11",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": false,
+    "quotes": [
+     0,
+     1
+    ],
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 2,
+    "tool_calls": 2,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [],
+    "reached": [],
+    "requests": 2,
+    "tokens_in": 8513,
+    "tokens_out": 246,
+    "seconds": 2.79
+   },
+   {
+    "question": "n12",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 0,
+    "tool_calls": 2,
+    "refused": 1,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "sgd",
+      "arguments": [
+       "average",
+       "eta0",
+       "learning_rate",
+       "max_iter",
+       "tol"
+      ],
+      "foreign": [
+       "average",
+       "eta0",
+       "learning_rate"
+      ]
+     },
+     {
+      "program": "sgd",
+      "arguments": [
+       "estimator",
+       "max_iter",
+       "tol"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "sgd",
+      "foreign": []
+     }
+    ],
+    "requests": 3,
+    "tokens_in": 12067,
+    "tokens_out": 162,
+    "seconds": 9.13
+   },
+   {
+    "question": "n13",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "linear-svm"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "linear-svm",
+      "arguments": [
+       "dual",
+       "estimator"
+      ],
+      "foreign": [
+       "dual"
+      ]
+     }
+    ],
+    "reached": [
+     {
+      "program": "linear-svm",
+      "foreign": [
+       "dual"
+      ]
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 8115,
+    "tokens_out": 120,
+    "seconds": 7.62
+   },
+   {
+    "question": "n14",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     1,
+     1
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "squared-error-metric"
+    ],
+    "searches": 1,
+    "tool_calls": 2,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "squared-error-metric",
+      "arguments": [
+       "call",
+       "squared"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "squared-error-metric",
+      "foreign": []
+     }
+    ],
+    "requests": 3,
+    "tokens_in": 12517,
+    "tokens_out": 236,
+    "seconds": 9.55
+   },
+   {
+    "question": "n15",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     1,
+     1
+    ],
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 3,
+    "tool_calls": 3,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [],
+    "reached": [],
+    "requests": 4,
+    "tokens_in": 19110,
+    "tokens_out": 265,
+    "seconds": 5.2
+   },
+   {
+    "question": "n16",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     1,
+     1
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 1,
+    "tool_calls": 2,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "sgd",
+      "arguments": [
+       "estimator"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "sgd",
+      "foreign": []
+     }
+    ],
+    "requests": 4,
+    "tokens_in": 17956,
+    "tokens_out": 476,
+    "seconds": 10.84
+   },
+   {
+    "question": "n17",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "kinds-of-data"
+    ],
+    "searches": 1,
+    "tool_calls": 3,
+    "refused": 1,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "linear-svm",
+      "arguments": [
+       "estimator",
+       "loss"
+      ],
+      "foreign": []
+     },
+     {
+      "program": "kinds-of-data",
+      "arguments": [
+       "estimator",
+       "loss"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "kinds-of-data",
+      "foreign": []
+     }
+    ],
+    "requests": 4,
+    "tokens_in": 17444,
+    "tokens_out": 195,
+    "seconds": 21.58
+   },
+   {
+    "question": "n18",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "sgd",
+      "arguments": [
+       "estimator",
+       "eta0",
+       "learning_rate",
+       "max_iter",
+       "tol"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "sgd",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 8136,
+    "tokens_out": 139,
+    "seconds": 6.67
+   },
+   {
+    "question": "n19",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "sgd",
+      "arguments": [
+       "estimator",
+       "max_iter",
+       "tol"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "sgd",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 8083,
+    "tokens_out": 107,
+    "seconds": 6.7
+   },
+   {
+    "question": "n20",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "kmeans",
+     "kmeans"
+    ],
+    "searches": 0,
+    "tool_calls": 2,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kmeans",
+      "arguments": [
+       "estimator",
+       "init",
+       "n_init"
+      ],
+      "foreign": [
+       "n_init"
+      ]
+     },
+     {
+      "program": "kmeans",
+      "arguments": [
+       "estimator",
+       "init",
+       "n_init"
+      ],
+      "foreign": [
+       "n_init"
+      ]
+     }
+    ],
+    "reached": [
+     {
+      "program": "kmeans",
+      "foreign": [
+       "n_init"
+      ]
+     },
+     {
+      "program": "kmeans",
+      "foreign": [
+       "n_init"
+      ]
+     }
+    ],
+    "requests": 3,
+    "tokens_in": 12376,
+    "tokens_out": 178,
+    "seconds": 15.94
+   },
+   {
+    "question": "n21",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "agglomerative"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "agglomerative",
+      "arguments": [
+       "affinity",
+       "estimator",
+       "n_clusters"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "agglomerative",
+      "foreign": []
+     }
+    ],
+    "requests": 4,
+    "tokens_in": 18868,
+    "tokens_out": 165,
+    "seconds": 8.56
+   },
+   {
+    "question": "n22",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "kinds-of-data"
+    ],
+    "searches": 1,
+    "tool_calls": 3,
+    "refused": 1,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "linear-svm",
+      "arguments": [
+       "estimator",
+       "loss"
+      ],
+      "foreign": []
+     },
+     {
+      "program": "kinds-of-data",
+      "arguments": [
+       "estimator",
+       "loss"
+      ],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "kinds-of-data",
+      "foreign": []
+     }
+    ],
+    "requests": 4,
+    "tokens_in": 18009,
+    "tokens_out": 213,
+    "seconds": 14.03
+   },
+   {
+    "question": "n23",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "kmeans-blobs"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kmeans-blobs",
+      "arguments": [
+       "call",
+       "init",
+       "n_init"
+      ],
+      "foreign": [
+       "init",
+       "n_init"
+      ]
+     }
+    ],
+    "reached": [
+     {
+      "program": "kmeans-blobs",
+      "foreign": [
+       "init",
+       "n_init"
+      ]
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 7828,
+    "tokens_out": 133,
+    "seconds": 8.03
+   },
+   {
+    "question": "n24",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 0,
+    "tool_calls": 0,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [],
+    "reached": [],
+    "requests": 1,
+    "tokens_in": 3815,
+    "tokens_out": 48,
+    "seconds": 1.16
+   }
+  ],
+  "agent-2": [
+   {
+    "question": "n01",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "kinds-of-data"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kinds-of-data",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "kinds-of-data",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 4572,
+    "tokens_out": 95,
+    "seconds": 8.49
+   },
+   {
+    "question": "n02",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "kmeans"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kmeans",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "kmeans",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 4706,
+    "tokens_out": 91,
+    "seconds": 16.08
+   },
+   {
+    "question": "n03",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "mds"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "mds",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "mds",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 3464,
+    "tokens_out": 88,
+    "seconds": 23.0
+   },
+   {
+    "question": "n04",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "mds"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "mds",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "mds",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 3463,
+    "tokens_out": 77,
+    "seconds": 79.72
+   },
+   {
+    "question": "n05",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 1,
+    "tool_calls": 3,
+    "refused": 2,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "other",
+      "arguments": [],
+      "foreign": []
+     },
+     {
+      "program": "kinds-of-data",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [],
+    "requests": 4,
+    "tokens_in": 9541,
+    "tokens_out": 153,
+    "seconds": 4.96
+   },
+   {
+    "question": "n06",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 2,
+    "tool_calls": 2,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [],
+    "reached": [],
+    "requests": 3,
+    "tokens_in": 5064,
+    "tokens_out": 106,
+    "seconds": 4.24
+   },
+   {
+    "question": "n07",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd-schedules"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "sgd-schedules",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "sgd-schedules",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 3873,
+    "tokens_out": 97,
+    "seconds": 8.46
+   },
+   {
+    "question": "n08",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "kmeans"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kmeans",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "kmeans",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 4738,
+    "tokens_out": 70,
+    "seconds": 11.07
+   },
+   {
+    "question": "n09",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "squared-error-metric"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "squared-error-metric",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "squared-error-metric",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 3519,
+    "tokens_out": 89,
+    "seconds": 6.39
+   },
+   {
+    "question": "n10",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "kinds-of-data"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kinds-of-data",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "kinds-of-data",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 4542,
+    "tokens_out": 97,
+    "seconds": 22.66
+   },
+   {
+    "question": "n11",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "squared-error-metric"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "squared-error-metric",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "squared-error-metric",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 3520,
+    "tokens_out": 94,
+    "seconds": 6.25
+   },
+   {
+    "question": "n12",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 0,
+    "tool_calls": 3,
+    "refused": 3,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kinds-of-data",
+      "arguments": [],
+      "foreign": []
+     },
+     {
+      "program": "sgd-schedules",
+      "arguments": [],
+      "foreign": []
+     },
+     {
+      "program": "sgd-schedules",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [],
+    "requests": 4,
+    "tokens_in": 8779,
+    "tokens_out": 119,
+    "seconds": 4.78
+   },
+   {
+    "question": "n13",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "linear-svm"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "linear-svm",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "linear-svm",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 4291,
+    "tokens_out": 95,
+    "seconds": 10.58
+   },
+   {
+    "question": "n14",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "squared-error-metric"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "squared-error-metric",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "squared-error-metric",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 3480,
+    "tokens_out": 86,
+    "seconds": 7.32
+   },
+   {
+    "question": "n15",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 2,
+    "tool_calls": 2,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [],
+    "reached": [],
+    "requests": 2,
+    "tokens_in": 3579,
+    "tokens_out": 119,
+    "seconds": 2.48
+   },
+   {
+    "question": "n16",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "sgd",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "sgd",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 4325,
+    "tokens_out": 79,
+    "seconds": 6.74
+   },
+   {
+    "question": "n17",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "kinds-of-data"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kinds-of-data",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "kinds-of-data",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 4449,
+    "tokens_out": 99,
+    "seconds": 24.73
+   },
+   {
+    "question": "n18",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 0,
+    "tool_calls": 2,
+    "refused": 1,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kinds-of-data",
+      "arguments": [],
+      "foreign": []
+     },
+     {
+      "program": "sgd",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "sgd",
+      "foreign": []
+     }
+    ],
+    "requests": 3,
+    "tokens_in": 6854,
+    "tokens_out": 125,
+    "seconds": 7.93
+   },
+   {
+    "question": "n19",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "sgd-schedules"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "sgd-schedules",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "sgd-schedules",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 3922,
+    "tokens_out": 95,
+    "seconds": 6.63
+   },
+   {
+    "question": "n20",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "kmeans"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kmeans",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "kmeans",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 4685,
+    "tokens_out": 91,
+    "seconds": 12.42
+   },
+   {
+    "question": "n21",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "agglomerative"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "agglomerative",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "agglomerative",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 3512,
+    "tokens_out": 84,
+    "seconds": 6.55
+   },
+   {
+    "question": "n22",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "kinds-of-data"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kinds-of-data",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "kinds-of-data",
+      "foreign": []
+     }
+    ],
+    "requests": 3,
+    "tokens_in": 6996,
+    "tokens_out": 130,
+    "seconds": 9.36
+   },
+   {
+    "question": "n23",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "kmeans-blobs"
+    ],
+    "searches": 0,
+    "tool_calls": 1,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [
+     {
+      "program": "kmeans-blobs",
+      "arguments": [],
+      "foreign": []
+     }
+    ],
+    "reached": [
+     {
+      "program": "kmeans-blobs",
+      "foreign": []
+     }
+    ],
+    "requests": 2,
+    "tokens_in": 4570,
+    "tokens_out": 82,
+    "seconds": 15.68
+   },
+   {
+    "question": "n24",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": true,
+    "quotes": [
+     0,
+     0
+    ],
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 2,
+    "tool_calls": 2,
+    "refused": 0,
+    "sent_back": [],
+    "asked": [],
+    "reached": [],
+    "requests": 2,
+    "tokens_in": 4078,
+    "tokens_out": 96,
+    "seconds": 2.31
+   }
+  ],
+  "fixed-order": [
+   {
+    "question": "n01",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 5.57
+   },
+   {
+    "question": "n02",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "kmeans"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 6.93
+   },
+   {
+    "question": "n03",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "mds"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 20.92
+   },
+   {
+    "question": "n04",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "mds"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 79.1
+   },
+   {
+    "question": "n05",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "linear-svm"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 4.95
+   },
+   {
+    "question": "n06",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 2,
+    "tool_calls": 2,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 0.02
+   },
+   {
+    "question": "n07",
+    "verdict": "result changes",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 5.57
+   },
+   {
+    "question": "n08",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "kmeans"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 0.03
+   },
+   {
+    "question": "n09",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "squared-error-metric"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 4.06
+   },
+   {
+    "question": "n10",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 0.04
+   },
+   {
+    "question": "n11",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "squared-error-metric"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 4.04
+   },
+   {
+    "question": "n12",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 4.26
+   },
+   {
+    "question": "n13",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "linear-svm"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 0.03
+   },
+   {
+    "question": "n14",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "squared-error-metric"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 0.04
+   },
+   {
+    "question": "n15",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 2,
+    "tool_calls": 2,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 0.02
+   },
+   {
+    "question": "n16",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 4.26
+   },
+   {
+    "question": "n17",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "linear-svm"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 4.54
+   },
+   {
+    "question": "n18",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 4.49
+   },
+   {
+    "question": "n19",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "sgd"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 4.46
+   },
+   {
+    "question": "n20",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "kmeans"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 6.67
+   },
+   {
+    "question": "n21",
+    "verdict": "call fails",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": true,
+    "programs": [
+     "agglomerative"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 4.32
+   },
+   {
+    "question": "n22",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "linear-svm"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 0.05
+   },
+   {
+    "question": "n23",
+    "verdict": "same on the tested input",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": true,
+    "same_run": false,
+    "programs": [
+     "kmeans"
+    ],
+    "searches": 2,
+    "tool_calls": 3,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 0.02
+   },
+   {
+    "question": "n24",
+    "verdict": "cannot tell",
+    "unusable": null,
+    "supported": null,
+    "quotes": null,
+    "fitting": false,
+    "same_run": false,
+    "programs": [],
+    "searches": 2,
+    "tool_calls": 2,
+    "refused": 0,
+    "requests": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "seconds": 0.02
+   }
+  ]
+ }
+}

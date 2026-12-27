@@ -20,7 +20,7 @@ python -m devresolve.agent compare-loop                          # the graph bes
 `python -m devresolve.agent ask "your question" --billing-is-off` asks the hosted model. The flag is the word of the
 owner of the key that billing is off. It needs the setting `GEMINI_API_KEY` in the environment or in the file `.env` of
 the root folder, the two environments of [docs/CATALOG.md](../../../docs/CATALOG.md) and the built
-passages of `python -m evals.retrieval_study build`. This folder allows 20 requests in total.
+passages of the [retrieval study](../../../evals/retrieval_study/README.md). This folder allows 20 requests in total.
 `--no-pause` does not wait for a person and keeps no answer.
 
 ## The graph

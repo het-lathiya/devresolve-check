@@ -1,0 +1,7 @@
+{
+ "note": "Both wrong answers were read once inside the project, after the score. In both the agent ran no program and said \"cannot tell\", so neither is a dangerous error. For n05 it chose the right data but wrote the name of the program as `linear-svn`. After the refusal it did not try `linear-svm` again, but a search and then a program that does not take this `loss`. For n12 it tried two programs that do not take `eta0=0.0` and never the first one of its list, `sgd`, which does. No answer of our own list was found wrong.",
+ "cases": {
+  "n05": "choice of the program",
+  "n12": "choice of the program"
+ }
+}

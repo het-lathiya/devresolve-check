@@ -1,0 +1,298 @@
+{
+ "study": "public code, read as text",
+ "rules_hash": "af9bff4a3d679c0d8d9a6c5cfc650f0ca5f216da7897bf2e663527bff07bbc24",
+ "sample_hash": "bd07089c699a19fa49053826b3bbac8c5663487be9272b59a5ed7e2aafd77da3",
+ "scanned_at": {
+  "first": "2026-12-26T07:28:01+00:00",
+  "last": "2026-12-26T07:35:03+00:00"
+ },
+ "checker_commit": "31c64b91dcfc9557b3b7eeb66e5df414779c8b58",
+ "checker_source": "de9111224a69eb9632662fb46b6aa43f104ffa6b815532d3f108deba8d0af14f",
+ "catalog_digest": "b2d6e12b9c9d42ebedde2b67e3ddf883f776ec9a708844c06abf2b4bec442a41",
+ "candidates": 364,
+ "drawn": 200,
+ "projects": {
+  "fetched": 200,
+  "read": 200,
+  "with_scikit_learn": 190,
+  "not_fetched": 0,
+  "not_read": 0,
+  "no_scikit_learn": 10,
+  "reasons": {}
+ },
+ "shares": {
+  "any_finding": {
+   "projects": 65,
+   "projects_in_other_code": 48,
+   "calls": 538,
+   "calls_in_tests_or_examples": 369,
+   "of_drawn": {
+    "of": 200,
+    "share": 0.325,
+    "low": 0.2639,
+    "high": 0.3927
+   },
+   "of_scikit_learn": {
+    "of": 190,
+    "share": 0.3421,
+    "low": 0.2784,
+    "high": 0.4121
+   }
+  },
+  "condition_met": {
+   "projects": 45,
+   "projects_in_other_code": 29,
+   "calls": 316,
+   "calls_in_tests_or_examples": 244,
+   "of_drawn": {
+    "of": 200,
+    "share": 0.225,
+    "low": 0.1726,
+    "high": 0.2877
+   },
+   "of_scikit_learn": {
+    "of": 190,
+    "share": 0.2368,
+    "low": 0.182,
+    "high": 0.3021
+   }
+  },
+  "silent": {
+   "projects": 39,
+   "projects_in_other_code": 23,
+   "calls": 285,
+   "calls_in_tests_or_examples": 239,
+   "of_drawn": {
+    "of": 200,
+    "share": 0.195,
+    "low": 0.1461,
+    "high": 0.2554
+   },
+   "of_scikit_learn": {
+    "of": 190,
+    "share": 0.2053,
+    "low": 0.1539,
+    "high": 0.2683
+   }
+  },
+  "fails": {
+   "projects": 11,
+   "projects_in_other_code": 10,
+   "calls": 28,
+   "calls_in_tests_or_examples": 5,
+   "of_drawn": {
+    "of": 200,
+    "share": 0.055,
+    "low": 0.031,
+    "high": 0.0958
+   },
+   "of_scikit_learn": {
+    "of": 190,
+    "share": 0.0579,
+    "low": 0.0326,
+    "high": 0.1007
+   }
+  },
+  "documentation_only": {
+   "projects": 43,
+   "projects_in_other_code": 31,
+   "calls": 227,
+   "calls_in_tests_or_examples": 125,
+   "of_drawn": {
+    "of": 200,
+    "share": 0.215,
+    "low": 0.1637,
+    "high": 0.277
+   },
+   "of_scikit_learn": {
+    "of": 190,
+    "share": 0.2263,
+    "low": 0.1726,
+    "high": 0.2909
+   }
+  }
+ },
+ "only_documentation": 20,
+ "undecided": {
+  "projects": 57,
+  "calls": 650,
+  "projects_without_a_finding": 18
+ },
+ "not_analysed": {
+  "dynamic_arguments": {
+   "projects": 19,
+   "calls_or_files": 125
+  },
+  "dynamic_lookup": {
+   "projects": 9,
+   "calls_or_files": 38
+  },
+  "dynamic_value": {
+   "projects": 8,
+   "calls_or_files": 29
+  },
+  "excluded_folder": {
+   "projects": 16,
+   "calls_or_files": 17
+  },
+  "indirect_reference": {
+   "projects": 46,
+   "calls_or_files": 460
+  },
+  "notebook_cell": {
+   "projects": 4,
+   "calls_or_files": 42
+  },
+  "scan_limit": {
+   "projects": 15,
+   "calls_or_files": 88
+  },
+  "unreadable_file": {
+   "projects": 36,
+   "calls_or_files": 168
+  },
+  "unresolved_name": {
+   "projects": 10,
+   "calls_or_files": 36
+  },
+  "untriaged_change": {
+   "projects": 21,
+   "calls_or_files": 73
+  }
+ },
+ "top_changes": [
+  {
+   "id": "linear-svc-dual-loss-default",
+   "projects": 18,
+   "projects_in_other_code": 6,
+   "calls": 85,
+   "calls_in_tests_or_examples": 77,
+   "basis": "verified",
+   "silent": true
+  },
+  {
+   "id": "kmeans-n-init-init-default",
+   "projects": 17,
+   "projects_in_other_code": 11,
+   "calls": 104,
+   "calls_in_tests_or_examples": 83,
+   "basis": "verified",
+   "silent": true
+  },
+  {
+   "id": "default-changed-sklearn-ensemble-hist-gradient-boosting-classifier-categorical-features",
+   "projects": 10,
+   "projects_in_other_code": 6,
+   "calls": 31,
+   "calls_in_tests_or_examples": 24,
+   "basis": "documented_only",
+   "silent": false
+  },
+  {
+   "id": "default-changed-sklearn-datasets-fetch-openml-parser",
+   "projects": 9,
+   "projects_in_other_code": 5,
+   "calls": 38,
+   "calls_in_tests_or_examples": 30,
+   "basis": "documented_only",
+   "silent": false
+  },
+  {
+   "id": "default-changed-sklearn-ensemble-hist-gradient-boosting-regressor-categorical-features",
+   "projects": 9,
+   "projects_in_other_code": 5,
+   "calls": 21,
+   "calls_in_tests_or_examples": 10,
+   "basis": "documented_only",
+   "silent": false
+  },
+  {
+   "id": "sgd-classifier-tol-default",
+   "projects": 9,
+   "projects_in_other_code": 5,
+   "calls": 20,
+   "calls_in_tests_or_examples": 12,
+   "basis": "verified",
+   "silent": true
+  },
+  {
+   "id": "default-changed-sklearn-linear-model-logistic-regression-penalty",
+   "projects": 8,
+   "projects_in_other_code": 5,
+   "calls": 29,
+   "calls_in_tests_or_examples": 12,
+   "basis": "documented_only",
+   "silent": false
+  },
+  {
+   "id": "adaboost-classifier-algorithm-default",
+   "projects": 8,
+   "projects_in_other_code": 5,
+   "calls": 17,
+   "calls_in_tests_or_examples": 12,
+   "basis": "verified",
+   "silent": true
+  },
+  {
+   "id": "parameter-removed-sklearn-linear-model-logistic-regression-multi-class",
+   "projects": 7,
+   "projects_in_other_code": 3,
+   "calls": 21,
+   "calls_in_tests_or_examples": 11,
+   "basis": "documented_only",
+   "silent": false
+  },
+  {
+   "id": "default-changed-sklearn-ensemble-bagging-classifier-max-samples",
+   "projects": 7,
+   "projects_in_other_code": 2,
+   "calls": 13,
+   "calls_in_tests_or_examples": 11,
+   "basis": "documented_only",
+   "silent": false
+  }
+ ],
+ "changes_found": 60,
+ "versions": {
+  "below_1_4": 16,
+  "allows_1_4": 123,
+  "says_nothing": 44,
+  "unclear": 7
+ },
+ "versions_with_silent": {
+  "below_1_4": 4,
+  "allows_1_4": 27,
+  "says_nothing": 5,
+  "unclear": 3
+ },
+ "left_out": {
+  "projects": 2,
+  "files": {
+   "link": 1,
+   "no_plain_name": 0,
+   "too_large": 1
+  }
+ },
+ "reading": {
+  "drawn": 40,
+  "right": 35,
+  "wrong": 5,
+  "unclear": 0,
+  "causes": {
+   "guarded-by-version": 3,
+   "other": 2
+  }
+ },
+ "checker_faults": [
+  {
+   "description": "The checker lists a call or an import that is only for older versions: it is in a branch behind a version check, or in a fallback after a failed import of the new name, and does not run on 1.8.0.",
+   "findings": 3,
+   "projects": 3
+  },
+  {
+   "description": "The checker lists a changed default or a new warning for a call that already fails on 1.8.0 because of another argument in the same call (n_jobs of KMeans, multi_class of LogisticRegression), so the listed effect is never reached.",
+   "findings": 2,
+   "projects": 2
+  }
+ ]
+}

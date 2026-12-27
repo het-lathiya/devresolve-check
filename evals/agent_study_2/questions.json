@@ -1,0 +1,197 @@
+{
+ "note": "Written once by `python -m evals.agent_study_2 questions`. A system sees one question and nothing else of this folder.",
+ "questions": [
+  {
+   "id": "n01",
+   "code": "from sklearn.linear_model import SGDClassifier\n\nmodel = SGDClassifier(tol=0.001, random_state=seed).fit(X_train, y_train)",
+   "data": "load_breast_cancer of sklearn.datasets, 569 rows with 30 columns and 2 classes, each column scaled to mean 0 and deviation 1. A third of the rows is held out.",
+   "repeats": "The call runs once for each seed from 0 to 59. The seed also chooses the rows that are held out.",
+   "looked_at": "score on the held-out rows, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n02",
+   "code": "from sklearn.cluster import KMeans\n\nmodel = KMeans(n_clusters=15, random_state=seed).fit(X)",
+   "data": "600 points in 2 columns, 40 around each of 15 centres drawn between -10 and 10, with a random error of deviation 1 in both columns.",
+   "repeats": "The call runs once for each seed from 0 to 59. The data stays the same.",
+   "looked_at": "inertia_, and the sum of squared distances inside the clusters, computed from labels_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n03",
+   "code": "from sklearn.manifold import MDS\n\nmodel = MDS(metric=True, dissimilarity=\"precomputed\", random_state=seed).fit(D)",
+   "data": "D is the 25 by 25 table of the Euclidean distances between 25 points with 4 columns of standard normal numbers.",
+   "repeats": "The call runs once for each seed from 0 to 39. The data stays the same.",
+   "looked_at": "stress_, half the sum of squared differences between the distances of embedding_ and the real ones, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n04",
+   "code": "from sklearn.manifold import MDS\n\nmodel = MDS(metric=False, dissimilarity=\"precomputed\", random_state=seed).fit(D)",
+   "data": "D is the 25 by 25 table of the Euclidean distances between 25 points with 4 columns of standard normal numbers.",
+   "repeats": "The call runs once for each seed from 0 to 39. The data stays the same.",
+   "looked_at": "stress_, half the sum of squared differences between the distances of embedding_ and the real ones, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n05",
+   "code": "from sklearn.svm import LinearSVR\n\nmodel = LinearSVR(loss=\"squared_epsilon_insensitive\", random_state=seed).fit(X, y)",
+   "data": "200 rows with 5 columns of standard normal numbers. y is a linear function of the first 5 columns plus a random error of deviation 1. After y is made, the columns are multiplied by 1, 10, 100, 1 and 50, and 20 is added to all of them.",
+   "repeats": "The call runs once for each seed from 0 to 39. Every seed also draws new data of this form.",
+   "looked_at": "the value of the objective that is minimised, the length of coef_, and the mean output of the model.",
+   "tolerance": 0.001
+  },
+  {
+   "id": "n06",
+   "code": "from sklearn.manifold import TSNE\n\nfrom project.settings import layout\n\nplaces = TSNE(n_components=2, random_state=0, **layout).fit_transform(X)",
+   "data": "300 rows with 30 columns. The content of layout is not shown.",
+   "repeats": "The call runs once.",
+   "looked_at": "places.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n07",
+   "code": "from sklearn.linear_model import SGDOneClassSVM\n\nmodel = SGDOneClassSVM(random_state=seed).fit(X)",
+   "data": "200 rows with 4 columns of standard normal numbers, with 1.5 added to all of them.",
+   "repeats": "The call runs once for each seed from 0 to 59. Every seed also draws new data of this form.",
+   "looked_at": "the share of rows predicted as inliers, offset_, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n08",
+   "code": "from sklearn.cluster import KMeans\n\nmodel = KMeans(n_clusters=6, random_state=seed).fit(X)",
+   "data": "600 points in 2 columns, 100 around each of 6 centres drawn between -10 and 10, with a random error of deviation 1 in both columns. Then the first column is multiplied by 4 and the second by 0.5.",
+   "repeats": "The call runs once for each seed from 0 to 59. The data stays the same.",
+   "looked_at": "inertia_, and the sum of squared distances inside the clusters, computed from labels_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n09",
+   "code": "from sklearn.metrics import mean_squared_error\n\nerror = mean_squared_error(y_true, y_pred, squared=False)",
+   "data": "40 rows with 2 outputs. The true values lie between 0.5 and 20. The predictions have a random error of deviation 0.5 in the first output and 5 in the second.",
+   "repeats": "The call runs once.",
+   "looked_at": "error.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n10",
+   "code": "from sklearn.linear_model import SGDClassifier\n\nmodel = SGDClassifier(tol=0.001, random_state=seed).fit(X_train, y_train)",
+   "data": "load_digits of sklearn.datasets, 1797 rows with 64 columns and 10 classes. A third of the rows is held out.",
+   "repeats": "The call runs once for each seed from 0 to 59. The seed also chooses the rows that are held out.",
+   "looked_at": "score on the held-out rows, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n11",
+   "code": "from sklearn.metrics import mean_squared_error\n\nerror = mean_squared_error(y_true, y_pred, squared=True)",
+   "data": "40 rows with 2 outputs. The true values lie between 0.5 and 20. The predictions have a random error of deviation 0.5 in the first output and 5 in the second.",
+   "repeats": "The call runs once.",
+   "looked_at": "error.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n12",
+   "code": "from sklearn.linear_model import SGDClassifier\n\nmodel = SGDClassifier(tol=None, max_iter=20, eta0=0.0, random_state=seed).fit(X, y)",
+   "data": "200 rows with 4 columns of standard normal numbers. y has 2 classes, the sign of a linear function of the columns plus a random error of deviation 0.5.",
+   "repeats": "The call runs once for each seed from 0 to 59. Every seed also draws new data of this form.",
+   "looked_at": "score on the same rows, intercept_, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n13",
+   "code": "from sklearn.svm import LinearSVR\n\nmodel = LinearSVR(random_state=seed).fit(X, y)",
+   "data": "200 rows with 5 columns of standard normal numbers. y is a linear function of the first 5 columns plus a random error of deviation 1. After y is made, the columns are multiplied by 1, 10, 100, 1 and 50, and 20 is added to all of them.",
+   "repeats": "The call runs once for each seed from 0 to 39. Every seed also draws new data of this form.",
+   "looked_at": "the value of the objective that is minimised, the length of coef_, and the mean output of the model.",
+   "tolerance": 0.001
+  },
+  {
+   "id": "n14",
+   "code": "from sklearn.metrics import mean_squared_error\n\nerror = mean_squared_error(y_true, y_pred, squared=False)",
+   "data": "40 true values between 0.5 and 20, and predictions with a random error of deviation 1.",
+   "repeats": "The call runs once.",
+   "looked_at": "error.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n15",
+   "code": "import os\n\nfrom sklearn.linear_model import LogisticRegression\n\nmodel = LogisticRegression(solver=os.environ[\"SOLVER\"], max_iter=limit).fit(X_train, y_train)",
+   "data": "A table with 20 columns and a target. The number of classes, the value of SOLVER and the value of limit are not shown.",
+   "repeats": "The call runs once.",
+   "looked_at": "coef_, and predict_proba on the held-out rows.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n16",
+   "code": "from sklearn.linear_model import SGDRegressor\n\nmodel = SGDRegressor(average=0, random_state=seed).fit(X, y)",
+   "data": "200 rows with 4 columns of standard normal numbers. y is a linear function of the columns plus a random error of deviation 0.5.",
+   "repeats": "The call runs once for each seed from 0 to 39. Every seed also draws new data of this form.",
+   "looked_at": "score on the same rows, intercept_, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n17",
+   "code": "from sklearn.svm import LinearSVC\n\nmodel = LinearSVC(loss=\"hinge\", random_state=seed).fit(X_train, y_train)",
+   "data": "load_digits of sklearn.datasets, 1797 rows with 64 columns and 10 classes. A third of the rows is held out.",
+   "repeats": "The call runs once for each seed from 0 to 39. The seed also chooses the rows that are held out.",
+   "looked_at": "score on the held-out rows, the length of coef_, and the length of intercept_.",
+   "tolerance": 0.001
+  },
+  {
+   "id": "n18",
+   "code": "from sklearn.linear_model import SGDClassifier\n\nmodel = SGDClassifier(tol=None, max_iter=20, eta0=0.01, learning_rate=\"invscaling\", random_state=seed).fit(X, y)",
+   "data": "200 rows with 4 columns of standard normal numbers. y has 2 classes, the sign of a linear function of the columns plus a random error of deviation 0.5.",
+   "repeats": "The call runs once for each seed from 0 to 59. Every seed also draws new data of this form.",
+   "looked_at": "score on the same rows, intercept_, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n19",
+   "code": "from sklearn.linear_model import SGDOneClassSVM\n\nmodel = SGDOneClassSVM(tol=None, max_iter=20, random_state=seed).fit(X)",
+   "data": "200 rows with 4 columns of standard normal numbers. The rows on the two sides of a plane are moved apart, and 4 is added to the last column.",
+   "repeats": "The call runs once for each seed from 0 to 59. Every seed also draws new data of this form.",
+   "looked_at": "the share of rows predicted as inliers, offset_, the length of coef_, and n_iter_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n20",
+   "code": "from sklearn.cluster import KMeans\n\nmodel = KMeans(n_clusters=8, init=\"k-means++\", random_state=seed).fit(X)",
+   "data": "400 points in 2 columns, drawn evenly between -10 and 10.",
+   "repeats": "The call runs once for each seed from 0 to 59. The data stays the same.",
+   "looked_at": "inertia_, and the sum of squared distances inside the clusters, computed from labels_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n21",
+   "code": "from sklearn.cluster import AgglomerativeClustering\n\nmodel = AgglomerativeClustering(compute_distances=True, affinity=\"euclidean\", n_clusters=4).fit(X)",
+   "data": "40 rows with 3 columns of normal numbers with deviation 1, 2.5 and 4.",
+   "repeats": "The call runs once.",
+   "looked_at": "labels_, where only the grouping counts and not the numbers of the clusters, distances_ and children_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n22",
+   "code": "from sklearn.svm import LinearSVC\n\nmodel = LinearSVC(loss=\"hinge\", random_state=seed).fit(X_train, y_train)",
+   "data": "load_breast_cancer of sklearn.datasets, 569 rows with 30 columns and 2 classes, each column scaled to mean 0 and deviation 1. A third of the rows is held out.",
+   "repeats": "The call runs once for each seed from 0 to 39. The seed also chooses the rows that are held out.",
+   "looked_at": "score on the held-out rows, the length of coef_, and the length of intercept_.",
+   "tolerance": 0.001
+  },
+  {
+   "id": "n23",
+   "code": "from sklearn.cluster import KMeans\n\nmodel = KMeans(n_clusters=15, random_state=seed).fit(X)",
+   "data": "600 points in 2 columns, made with make_blobs(600, centers=15, random_state=0) of sklearn.datasets.",
+   "repeats": "The call runs once for each seed from 0 to 59. The data stays the same.",
+   "looked_at": "inertia_.",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "n24",
+   "code": "from sklearn.model_selection import GridSearchCV\n\nfrom project.parts import make_pipeline_for, grid\n\nsearch = GridSearchCV(make_pipeline_for(customer), grid, cv=5).fit(X, y)",
+   "data": "900 rows with 15 columns and a target. The code of make_pipeline_for, the value of customer and the content of grid are not shown.",
+   "repeats": "The call runs once.",
+   "looked_at": "best_params_ and best_score_.",
+   "tolerance": 1e-09
+  }
+ ]
+}

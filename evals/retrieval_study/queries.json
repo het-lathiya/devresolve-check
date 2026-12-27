@@ -1,0 +1,1480 @@
+{
+ "note": "Authored development queries, single author, not independent. Written with their needed passages before any search system existed.",
+ "queries": [
+  {
+   "id": "kmeans-1",
+   "family": "kmeans",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "How many times does KMeans restart with different centroid seeds when I do not set n_init?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.cluster.KMeans/n_init"
+    ]
+   ]
+  },
+  {
+   "id": "kmeans-2",
+   "family": "kmeans",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Can I still pass algorithm='full' to KMeans, or is that option deprecated?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.cluster.KMeans/algorithm"
+    ]
+   ]
+  },
+  {
+   "id": "kmeans-3",
+   "family": "kmeans",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "My mini-batch k-means leaves some clusters almost empty. What makes centroids with a low count move to a new place more easily?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.cluster.MiniBatchKMeans/reassignment_ratio"
+    ]
+   ]
+  },
+  {
+   "id": "hierarchical-clustering-1",
+   "family": "hierarchical-clustering",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "Should I use affinity or metric in AgglomerativeClustering to choose the manhattan distance?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.cluster.AgglomerativeClustering/affinity"
+    ],
+    [
+     "1.3.2/sklearn.cluster.AgglomerativeClustering/metric"
+    ]
+   ]
+  },
+  {
+   "id": "hierarchical-clustering-2",
+   "family": "hierarchical-clustering",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "When samples are merged bottom up into clusters, what decides how far apart two clusters are: the closest pair, the farthest pair or the increase in variance?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.cluster.AgglomerativeClustering/linkage"
+    ]
+   ]
+  },
+  {
+   "id": "core-point-clustering-1",
+   "family": "core-point-clustering",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "What does min_samples stand for in HDBSCAN: the neighbourhood of a core point or the distance to the k-th neighbour?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.cluster.HDBSCAN/min_samples"
+    ]
+   ]
+  },
+  {
+   "id": "core-point-clustering-2",
+   "family": "core-point-clustering",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "In the clustering that finds core samples and expands clusters from them, how close must two points be to count as neighbours?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.cluster.DBSCAN/eps",
+     "1.3.2/sklearn.cluster.dbscan/eps"
+    ]
+   ]
+  },
+  {
+   "id": "other-clustering-1",
+   "family": "other-clustering",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "In the clustering where points elect exemplars among themselves, what controls how many exemplars I get?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.cluster.AffinityPropagation/preference",
+     "1.8.0/sklearn.cluster.affinity_propagation/preference"
+    ]
+   ]
+  },
+  {
+   "id": "other-clustering-2",
+   "family": "other-clustering",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "Does Birch overwrite my training array when I set copy=False?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.cluster.Birch/copy"
+    ]
+   ]
+  },
+  {
+   "id": "random-forest-1",
+   "family": "random-forest",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "How do I use monotonic_cst in RandomForestClassifier to make the prediction rise with one feature?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.ensemble.RandomForestClassifier/monotonic_cst"
+    ]
+   ]
+  },
+  {
+   "id": "random-forest-2",
+   "family": "random-forest",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "With a random forest for classification, how can I limit each tree to 500 rows drawn from the training data?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.ensemble.RandomForestClassifier/max_samples"
+    ]
+   ]
+  },
+  {
+   "id": "decision-tree-1",
+   "family": "decision-tree",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "How do I prune a single regression tree by its cost and complexity after it has grown?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.tree.DecisionTreeRegressor/ccp_alpha"
+    ]
+   ]
+  },
+  {
+   "id": "decision-tree-2",
+   "family": "decision-tree",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Is min_samples_leaf=0.05 in DecisionTreeClassifier a share of the rows or an error?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.tree.DecisionTreeClassifier/min_samples_leaf"
+    ]
+   ]
+  },
+  {
+   "id": "gradient-boosting-1",
+   "family": "gradient-boosting",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Which loss does GradientBoostingRegressor need so that alpha=0.95 predicts the 95% quantile?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.ensemble.GradientBoostingRegressor/loss"
+    ],
+    [
+     "1.3.2/sklearn.ensemble.GradientBoostingRegressor/alpha"
+    ]
+   ]
+  },
+  {
+   "id": "gradient-boosting-2",
+   "family": "gradient-boosting",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "With n_iter_no_change=10, how does GradientBoostingClassifier decide to stop early?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.ensemble.GradientBoostingClassifier/n_iter_no_change"
+    ]
+   ]
+  },
+  {
+   "id": "histogram-boosting-1",
+   "family": "histogram-boosting",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Are pandas category columns treated as categories by HistGradientBoostingRegressor when I leave categorical_features alone?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.ensemble.HistGradientBoostingRegressor/categorical_features"
+    ]
+   ]
+  },
+  {
+   "id": "histogram-boosting-2",
+   "family": "histogram-boosting",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "How many buckets does histogram-based boosting for classification use per column before training, and may I go above 255?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.ensemble.HistGradientBoostingClassifier/max_bins"
+    ]
+   ]
+  },
+  {
+   "id": "adaboost-1",
+   "family": "adaboost",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Which boosting algorithm does AdaBoostClassifier use when I choose none, SAMME or SAMME.R?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.ensemble.AdaBoostClassifier/algorithm"
+    ]
+   ]
+  },
+  {
+   "id": "adaboost-2",
+   "family": "adaboost",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "In adaptive boosting for classification, how strongly does every round count, and what does that trade off against?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.ensemble.AdaBoostClassifier/learning_rate"
+    ]
+   ]
+  },
+  {
+   "id": "bagging-1",
+   "family": "bagging",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "How many rows does BaggingClassifier draw for each model when max_samples is None?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.ensemble.BaggingClassifier/max_samples"
+    ]
+   ]
+  },
+  {
+   "id": "bagging-2",
+   "family": "bagging",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "Which one should I set in BaggingClassifier, base_estimator or estimator?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.ensemble.BaggingClassifier/base_estimator"
+    ],
+    [
+     "1.3.2/sklearn.ensemble.BaggingClassifier/estimator"
+    ]
+   ]
+  },
+  {
+   "id": "outlier-detection-1",
+   "family": "outlier-detection",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "I know that about 5% of my rows are anomalies. Where do I state that share for the trees that isolate them?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.ensemble.IsolationForest/contamination"
+    ]
+   ]
+  },
+  {
+   "id": "outlier-detection-2",
+   "family": "outlier-detection",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "How do I call predict of LocalOutlierFactor on new unseen samples?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.neighbors.LocalOutlierFactor/novelty"
+    ]
+   ]
+  },
+  {
+   "id": "stacking-1",
+   "family": "stacking",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Can StackingClassifier take base models that are already fitted, with cv='prefit'?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.ensemble.StackingClassifier/cv"
+    ]
+   ]
+  },
+  {
+   "id": "stacking-2",
+   "family": "stacking",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "When I stack models for classification, can the last model also see the original columns and not only the predictions?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.ensemble.StackingClassifier/passthrough"
+    ]
+   ]
+  },
+  {
+   "id": "logistic-regression-1",
+   "family": "logistic-regression",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Does n_jobs still have an effect in LogisticRegression?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.linear_model.LogisticRegression/n_jobs"
+    ]
+   ]
+  },
+  {
+   "id": "logistic-regression-2",
+   "family": "logistic-regression",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "When does LogisticRegression pick multinomial with multi_class='auto'?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.linear_model.LogisticRegression/multi_class"
+    ]
+   ]
+  },
+  {
+   "id": "logistic-regression-3",
+   "family": "logistic-regression",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "I want LogisticRegression without regularization. Do I set penalty=None or C=np.inf?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.linear_model.LogisticRegression/penalty"
+    ],
+    [
+     "1.8.0/sklearn.linear_model.LogisticRegression/C"
+    ]
+   ]
+  },
+  {
+   "id": "logistic-regression-4",
+   "family": "logistic-regression",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Which optimisation routine suits a small dataset when I fit a logit model, and which ones are faster for large data?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.linear_model.LogisticRegression/solver",
+     "1.8.0/sklearn.linear_model.LogisticRegressionCV/solver"
+    ]
+   ]
+  },
+  {
+   "id": "ridge-1",
+   "family": "ridge",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "How do I keep the cross-validation values for each alpha in RidgeCV?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.linear_model.RidgeCV/store_cv_results"
+    ]
+   ]
+  },
+  {
+   "id": "ridge-2",
+   "family": "ridge",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "How can I force all coefficients of a least squares model with L2 regularisation to be non-negative?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.linear_model.Ridge/positive",
+     "1.3.2/sklearn.linear_model.ridge_regression/positive"
+    ]
+   ]
+  },
+  {
+   "id": "lasso-1",
+   "family": "lasso",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "LassoCV(n_alphas=50) gives a deprecation warning. What do I write instead?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.linear_model.LassoCV/n_alphas"
+    ],
+    [
+     "1.8.0/sklearn.linear_model.LassoCV/alphas"
+    ]
+   ]
+  },
+  {
+   "id": "lasso-2",
+   "family": "lasso",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "What kind of penalty does ElasticNet apply at l1_ratio=0?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.linear_model.ElasticNet/l1_ratio"
+    ]
+   ]
+  },
+  {
+   "id": "least-angle-1",
+   "family": "least-angle",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "How many coefficients does OrthogonalMatchingPursuit keep if I give neither n_nonzero_coefs nor tol?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.linear_model.OrthogonalMatchingPursuit/n_nonzero_coefs"
+    ]
+   ]
+  },
+  {
+   "id": "least-angle-2",
+   "family": "least-angle",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Can an L1 model fitted along least angles pick its regularisation by the Akaike or the Bayes information measure?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.linear_model.LassoLarsIC/criterion"
+    ]
+   ]
+  },
+  {
+   "id": "bayesian-linear-1",
+   "family": "bayesian-linear",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "n_iter of BayesianRidge is deprecated. What replaces it, and how many iterations are the default?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.linear_model.BayesianRidge/n_iter"
+    ],
+    [
+     "1.3.2/sklearn.linear_model.BayesianRidge/max_iter"
+    ]
+   ]
+  },
+  {
+   "id": "bayesian-linear-2",
+   "family": "bayesian-linear",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "What is the default of max_iter in ARDRegression?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.linear_model.ARDRegression/max_iter"
+    ]
+   ]
+  },
+  {
+   "id": "sgd-1",
+   "family": "sgd",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Is eta0 used at all in SGDClassifier when learning_rate='optimal'?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.linear_model.SGDClassifier/learning_rate"
+    ],
+    [
+     "1.8.0/sklearn.linear_model.SGDClassifier/eta0"
+    ]
+   ]
+  },
+  {
+   "id": "sgd-2",
+   "family": "sgd",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "When a linear classification model is trained by stochastic gradient descent, how do I get coefficients averaged over all updates?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.linear_model.SGDClassifier/average"
+    ]
+   ]
+  },
+  {
+   "id": "online-linear-1",
+   "family": "online-linear",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "What does C control in PassiveAggressiveClassifier?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.linear_model.PassiveAggressiveClassifier/C"
+    ]
+   ]
+  },
+  {
+   "id": "online-linear-2",
+   "family": "online-linear",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Does Perceptron regularise by default, and which choices of penalty exist?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.linear_model.Perceptron/penalty"
+    ]
+   ]
+  },
+  {
+   "id": "robust-regression-1",
+   "family": "robust-regression",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Which solver does QuantileRegressor use by default, interior-point or highs?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.linear_model.QuantileRegressor/solver"
+    ]
+   ]
+  },
+  {
+   "id": "robust-regression-2",
+   "family": "robust-regression",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "When a line is fitted by random sample consensus, how far may a point lie from it and still count as an inlier?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.linear_model.RANSACRegressor/residual_threshold"
+    ]
+   ]
+  },
+  {
+   "id": "support-vector-1",
+   "family": "support-vector",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Does LinearSVC solve the dual or the primal problem by default?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.svm.LinearSVC/dual"
+    ]
+   ]
+  },
+  {
+   "id": "support-vector-2",
+   "family": "support-vector",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "How do I turn on class probabilities for a support vector model with a curved boundary, and why is fitting slower then?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.svm.SVC/probability",
+     "1.8.0/sklearn.svm.NuSVC/probability"
+    ]
+   ]
+  },
+  {
+   "id": "neural-network-1",
+   "family": "neural-network",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Can MLPRegressor minimise a Poisson loss?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.neural_network.MLPRegressor/loss"
+    ]
+   ]
+  },
+  {
+   "id": "neural-network-2",
+   "family": "neural-network",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "How do I build a neural network for regression with two hidden layers of 64 and 32 neurons?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.neural_network.MLPRegressor/hidden_layer_sizes"
+    ]
+   ]
+  },
+  {
+   "id": "naive-bayes-1",
+   "family": "naive-bayes",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Is alpha=0 changed to 1e-10 in MultinomialNB unless I set force_alpha?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.naive_bayes.MultinomialNB/force_alpha"
+    ]
+   ]
+  },
+  {
+   "id": "naive-bayes-2",
+   "family": "naive-bayes",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "In the naive Bayes model for normally distributed columns, what is added to the variances so that the computation stays stable?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.naive_bayes.GaussianNB/var_smoothing"
+    ]
+   ]
+  },
+  {
+   "id": "neighbors-1",
+   "family": "neighbors",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Which distances may I pass as metric to NearestCentroid?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.neighbors.NearestCentroid/metric"
+    ]
+   ]
+  },
+  {
+   "id": "neighbors-2",
+   "family": "neighbors",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "How can closer points count more when the nearest neighbours vote on the class?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.neighbors.KNeighborsClassifier/weights",
+     "1.3.2/sklearn.neighbors.RadiusNeighborsClassifier/weights"
+    ]
+   ]
+  },
+  {
+   "id": "gaussian-process-1",
+   "family": "gaussian-process",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "What does alpha=1e-10 add in GaussianProcessRegressor, and why does it help with numerical errors?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.gaussian_process.GaussianProcessRegressor/alpha"
+    ]
+   ]
+  },
+  {
+   "id": "gaussian-process-2",
+   "family": "gaussian-process",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "Should I set normalize_y in GaussianProcessRegressor when my target is far from zero?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.gaussian_process.GaussianProcessRegressor/normalize_y"
+    ]
+   ]
+  },
+  {
+   "id": "mixture-1",
+   "family": "mixture",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "What is the difference between covariance_type='tied' and 'diag' in GaussianMixture?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.mixture.GaussianMixture/covariance_type"
+    ]
+   ]
+  },
+  {
+   "id": "mixture-2",
+   "family": "mixture",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "What small amount is added to the diagonal of the covariances so that a Gaussian mixture does not collapse?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.mixture.GaussianMixture/reg_covar",
+     "1.3.2/sklearn.mixture.BayesianGaussianMixture/reg_covar"
+    ]
+   ]
+  },
+  {
+   "id": "pca-1",
+   "family": "pca",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "When does PCA choose covariance_eigh with svd_solver='auto'?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.decomposition.PCA/svd_solver"
+    ]
+   ]
+  },
+  {
+   "id": "pca-2",
+   "family": "pca",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "How do I keep just enough principal components to explain 95 percent of the variance?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.decomposition.PCA/n_components"
+    ]
+   ]
+  },
+  {
+   "id": "matrix-factorization-1",
+   "family": "matrix-factorization",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "What does NMF use for n_components if I leave it out?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.decomposition.NMF/n_components"
+    ]
+   ]
+  },
+  {
+   "id": "matrix-factorization-2",
+   "family": "matrix-factorization",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "How do I set the number of topics in a latent topic model for documents?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.decomposition.LatentDirichletAllocation/n_components"
+    ]
+   ]
+  },
+  {
+   "id": "embedding-1",
+   "family": "embedding",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "n_iter of TSNE was renamed. What is the new name, and what is its default?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.manifold.TSNE/max_iter"
+    ]
+   ]
+  },
+  {
+   "id": "embedding-2",
+   "family": "embedding",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "Is normalized_stress on by default in MDS?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.manifold.MDS/normalized_stress"
+    ]
+   ]
+  },
+  {
+   "id": "scaling-1",
+   "family": "scaling",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "Can MaxAbsScaler clip held-out values to [-1, 1]?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.preprocessing.MaxAbsScaler/clip"
+    ]
+   ]
+  },
+  {
+   "id": "scaling-2",
+   "family": "scaling",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "When columns are standardised by their median, can I use the range from 10 to 90 percent instead of the quartiles?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.preprocessing.RobustScaler/quantile_range",
+     "1.3.2/sklearn.preprocessing.robust_scale/quantile_range"
+    ]
+   ]
+  },
+  {
+   "id": "encoding-1",
+   "family": "encoding",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "OneHotEncoder(sparse=False) is deprecated. What do I write now?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.preprocessing.OneHotEncoder/sparse"
+    ],
+    [
+     "1.3.2/sklearn.preprocessing.OneHotEncoder/sparse_output"
+    ]
+   ]
+  },
+  {
+   "id": "encoding-2",
+   "family": "encoding",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "What happens with handle_unknown='warn' in OneHotEncoder?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.preprocessing.OneHotEncoder/handle_unknown"
+    ]
+   ]
+  },
+  {
+   "id": "encoding-3",
+   "family": "encoding",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "How can I merge levels seen fewer than 20 times into a single column when I expand them to indicator columns?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.preprocessing.OneHotEncoder/min_frequency"
+    ]
+   ]
+  },
+  {
+   "id": "feature-expansion-1",
+   "family": "feature-expansion",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Which quantile_method does KBinsDiscretizer use by default?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.preprocessing.KBinsDiscretizer/quantile_method"
+    ]
+   ]
+  },
+  {
+   "id": "feature-expansion-2",
+   "family": "feature-expansion",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "I only want products of different columns, no squares, when I expand to polynomial terms. How?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.preprocessing.PolynomialFeatures/interaction_only"
+    ]
+   ]
+  },
+  {
+   "id": "feature-expansion-3",
+   "family": "feature-expansion",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "How can a spline expansion cope with NaN entries without failing?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.preprocessing.SplineTransformer/handle_missing"
+    ]
+   ]
+  },
+  {
+   "id": "imputation-1",
+   "family": "imputation",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Can I pass my own callable as strategy to SimpleImputer?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.impute.SimpleImputer/strategy"
+    ]
+   ]
+  },
+  {
+   "id": "imputation-2",
+   "family": "imputation",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "I fill gaps with the column median. How do I also add columns that tell which entries were missing?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.impute.SimpleImputer/add_indicator"
+    ]
+   ]
+  },
+  {
+   "id": "text-1",
+   "family": "text",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "How do I count pairs of neighbouring words as well as single words in a bag of words?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.feature_extraction.text.CountVectorizer/ngram_range"
+    ]
+   ]
+  },
+  {
+   "id": "text-2",
+   "family": "text",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Which formula replaces tf with sublinear_tf=True in TfidfVectorizer?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.feature_extraction.text.TfidfVectorizer/sublinear_tf"
+    ]
+   ]
+  },
+  {
+   "id": "composition-1",
+   "family": "composition",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "Does force_int_remainder_cols of ColumnTransformer still do anything?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.compose.ColumnTransformer/force_int_remainder_cols"
+    ]
+   ]
+  },
+  {
+   "id": "composition-2",
+   "family": "composition",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Different columns get different preprocessing. How do I keep the columns that I did not list?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.compose.ColumnTransformer/remainder",
+     "1.3.2/sklearn.compose.make_column_transformer/remainder"
+    ]
+   ]
+  },
+  {
+   "id": "feature-selection-1",
+   "family": "feature-selection",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "When backward elimination discards the weakest columns, how many go in each round?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.feature_selection.RFE/step",
+     "1.8.0/sklearn.feature_selection.RFECV/step"
+    ]
+   ]
+  },
+  {
+   "id": "feature-selection-2",
+   "family": "feature-selection",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "When is a negative tol useful in SequentialFeatureSelector?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.feature_selection.SequentialFeatureSelector/tol"
+    ]
+   ]
+  },
+  {
+   "id": "regression-metrics-1",
+   "family": "regression-metrics",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "What does mean_squared_error return with squared=False?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.metrics.mean_squared_error/squared"
+    ]
+   ]
+  },
+  {
+   "id": "regression-metrics-2",
+   "family": "regression-metrics",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "How do I get one error per output from root_mean_squared_error?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.metrics.root_mean_squared_error/multioutput"
+    ]
+   ]
+  },
+  {
+   "id": "regression-metrics-3",
+   "family": "regression-metrics",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "How do I stop the coefficient of determination from being NaN or infinite when the truth never varies?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.metrics.r2_score/force_finite"
+    ]
+   ]
+  },
+  {
+   "id": "classification-metrics-1",
+   "family": "classification-metrics",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Does scale_by_half put brier_score_loss between 0 and 1 or between 0 and 2?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.metrics.brier_score_loss/scale_by_half"
+    ]
+   ]
+  },
+  {
+   "id": "classification-metrics-2",
+   "family": "classification-metrics",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "How does log_loss clip probabilities of exactly 0 or 1, and what is eps?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.metrics.log_loss/eps"
+    ]
+   ]
+  },
+  {
+   "id": "classification-metrics-3",
+   "family": "classification-metrics",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Can I get the report with the scores of every class as a nested Python object rather than as printed text?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.metrics.classification_report/output_dict"
+    ]
+   ]
+  },
+  {
+   "id": "ranking-metrics-1",
+   "family": "ranking-metrics",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "How do I compute the area under the ROC only up to a false alarm rate of 0.1?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.metrics.roc_auc_score/max_fpr"
+    ]
+   ]
+  },
+  {
+   "id": "ranking-metrics-2",
+   "family": "ranking-metrics",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Which points does roc_curve leave out with drop_intermediate=True?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.metrics.roc_curve/drop_intermediate"
+    ]
+   ]
+  },
+  {
+   "id": "pairwise-1",
+   "family": "pairwise",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "pairwise_distances no longer knows force_all_finite. How do I allow NaN now?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.metrics.pairwise_distances/ensure_all_finite"
+    ]
+   ]
+  },
+  {
+   "id": "pairwise-2",
+   "family": "pairwise",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "What does manhattan_distances return with sum_over_features=False?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.metrics.pairwise.manhattan_distances/sum_over_features"
+    ]
+   ]
+  },
+  {
+   "id": "splitting-1",
+   "family": "splitting",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "Can GroupKFold shuffle the groups in a reproducible way?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.model_selection.GroupKFold/shuffle"
+    ],
+    [
+     "1.8.0/sklearn.model_selection.GroupKFold/random_state"
+    ]
+   ]
+  },
+  {
+   "id": "splitting-2",
+   "family": "splitting",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "How do I keep a distance of 7 samples between the training part and the test part of a rolling time split?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.model_selection.TimeSeriesSplit/gap"
+    ]
+   ]
+  },
+  {
+   "id": "search-1",
+   "family": "search",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "What score does an exhaustive search give a candidate whose fit crashes, and can I make it stop instead?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.model_selection.GridSearchCV/error_score"
+    ]
+   ]
+  },
+  {
+   "id": "search-2",
+   "family": "search",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "How many candidates survive each round of HalvingGridSearchCV with factor=3?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.model_selection.HalvingGridSearchCV/factor"
+    ]
+   ]
+  },
+  {
+   "id": "cross-validation-1",
+   "family": "cross-validation",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "cross_val_score rejects fit_params. How do I pass sample weights to the fit?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.model_selection.cross_val_score/params"
+    ]
+   ]
+  },
+  {
+   "id": "cross-validation-2",
+   "family": "cross-validation",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "At which training set sizes is a learning curve measured, and can I choose them?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.model_selection.learning_curve/train_sizes",
+     "1.3.2/sklearn.model_selection.LearningCurveDisplay.from_estimator/train_sizes"
+    ]
+   ]
+  },
+  {
+   "id": "calibration-1",
+   "family": "calibration",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "When should I use method='temperature' in CalibratedClassifierCV?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.calibration.CalibratedClassifierCV/method"
+    ]
+   ]
+  },
+  {
+   "id": "calibration-2",
+   "family": "calibration",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Can I give CalibratedClassifierCV a model that is already fitted, with cv='prefit'?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.calibration.CalibratedClassifierCV/cv"
+    ]
+   ]
+  },
+  {
+   "id": "decision-cutoff-1",
+   "family": "decision-cutoff",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "How can I move the decision cut-off away from 0.5 to a fixed number of my own?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.model_selection.FixedThresholdClassifier/threshold"
+    ]
+   ]
+  },
+  {
+   "id": "decision-cutoff-2",
+   "family": "decision-cutoff",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "How many candidate cut-offs does TunedThresholdClassifierCV try with thresholds=200?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.model_selection.TunedThresholdClassifierCV/thresholds"
+    ]
+   ]
+  },
+  {
+   "id": "datasets-1",
+   "family": "datasets",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "Which parser does fetch_openml use by default?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.datasets.fetch_openml/parser"
+    ]
+   ]
+  },
+  {
+   "id": "datasets-2",
+   "family": "datasets",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "How can the download of the California house prices try again after an HTTP error?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.datasets.fetch_california_housing/n_retries"
+    ]
+   ]
+  },
+  {
+   "id": "inspection-1",
+   "family": "inspection",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "How do I pass my own grid of points to partial_dependence with custom_values?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.inspection.partial_dependence/custom_values"
+    ]
+   ]
+  },
+  {
+   "id": "inspection-2",
+   "family": "inspection",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "How often is each column scrambled when I measure how important it is to a fitted model?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.inspection.permutation_importance/n_repeats"
+    ]
+   ]
+  },
+  {
+   "id": "settings-and-checks-1",
+   "family": "settings-and-checks",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "How do I get polars output from every transformer with transform_output in set_config?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.set_config/transform_output"
+    ]
+   ]
+  },
+  {
+   "id": "settings-and-checks-2",
+   "family": "settings-and-checks",
+   "half": "check",
+   "version": "1.3.2",
+   "text": "Are infinite values still refused by check_array with force_all_finite='allow-nan'?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.utils.check_array/force_all_finite"
+    ]
+   ]
+  },
+  {
+   "id": "settings-and-checks-3",
+   "family": "settings-and-checks",
+   "half": "check",
+   "version": "1.8.0",
+   "text": "How do I redraw rows from a dataset so that some rows have a higher chance than others?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.utils.resample/sample_weight"
+    ]
+   ]
+  },
+  {
+   "id": "curve-plots-1",
+   "family": "curve-plots",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "What must cross_validate return before I can call RocCurveDisplay.from_cv_results?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.metrics.RocCurveDisplay.from_cv_results/cv_results"
+    ]
+   ]
+  },
+  {
+   "id": "curve-plots-2",
+   "family": "curve-plots",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "How do I add the line of a random guess to the receiver operating characteristic plot of a fitted model?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.metrics.RocCurveDisplay.from_estimator/plot_chance_level",
+     "1.3.2/sklearn.metrics.RocCurveDisplay.from_predictions/plot_chance_level"
+    ]
+   ]
+  },
+  {
+   "id": "self-training-1",
+   "family": "self-training",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "A model marks unlabelled rows by itself in rounds. How do I add only the 25 most confident ones each round?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.8.0/sklearn.semi_supervised.SelfTrainingClassifier/k_best"
+    ],
+    [
+     "1.8.0/sklearn.semi_supervised.SelfTrainingClassifier/criterion"
+    ]
+   ]
+  },
+  {
+   "id": "self-training-2",
+   "family": "self-training",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Which methods must the base_estimator of SelfTrainingClassifier have?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.3.2/sklearn.semi_supervised.SelfTrainingClassifier/base_estimator"
+    ]
+   ]
+  },
+  {
+   "id": "discriminant-analysis-1",
+   "family": "discriminant-analysis",
+   "half": "development",
+   "version": "1.8.0",
+   "text": "Can QuadraticDiscriminantAnalysis use shrinkage, and which solver does it need?",
+   "api_named": true,
+   "needed": [
+    [
+     "1.8.0/sklearn.discriminant_analysis.QuadraticDiscriminantAnalysis/shrinkage"
+    ],
+    [
+     "1.8.0/sklearn.discriminant_analysis.QuadraticDiscriminantAnalysis/solver"
+    ]
+   ]
+  },
+  {
+   "id": "discriminant-analysis-2",
+   "family": "discriminant-analysis",
+   "half": "development",
+   "version": "1.3.2",
+   "text": "Can the linear discriminant regularise itself automatically by the Ledoit-Wolf lemma?",
+   "api_named": false,
+   "needed": [
+    [
+     "1.3.2/sklearn.discriminant_analysis.LinearDiscriminantAnalysis/shrinkage"
+    ]
+   ]
+  }
+ ]
+}

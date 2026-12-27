@@ -1,0 +1,76 @@
+{
+  "rules_version": 1,
+  "selection": {
+    "service": "GitHub repository search, read only and without a login",
+    "topics": ["scikit-learn", "sklearn"],
+    "language": "Python",
+    "fork": false,
+    "archived": false,
+    "least_stars": 5,
+    "pushed_from": "2024-12-26",
+    "created_until": "2026-12-26",
+    "largest_size_kb": 204800,
+    "licence": "GitHub names one. A project without a licence, or with one that GitHub does not recognise, is left out",
+    "sorted_by": "number of the repository",
+    "seed": 20261226,
+    "drawn": 200,
+    "commit": "head of the default branch, saved for every drawn project before the first project is fetched",
+    "replacement": "none"
+  },
+  "fetch": {
+    "what": "the saved commit alone, without history, tags and submodules",
+    "largest_file_bytes": 5242880,
+    "attempts": 2,
+    "seconds": 600,
+    "written_out": "Python files, notebooks and files that state versions. Nothing else, and no link"
+  },
+  "check": {
+    "command": "python -m backend.local.cli check PATH --prior 1.3.2 --target 1.8.0 --format json",
+    "seconds": 300,
+    "read_seconds": 120
+  },
+  "groups": {
+    "not_fetched": "no commit was found, or the commit could not be fetched",
+    "not_read": "fetched, but the check gave no result in time, failed, or found no file that it could read",
+    "no_scikit_learn": "read, but no Python file and no notebook outside the folders that the check leaves out imports sklearn, and the check has no finding",
+    "with_scikit_learn": "read, and at least one such file imports sklearn, or the check has a finding"
+  },
+  "counts": {
+    "any_finding": "a call that meets the condition of any listed change",
+    "condition_met": "a finding whose basis is verified: saved runs on both versions confirmed the change",
+    "silent": "a finding of condition_met whose change is silent on the Changes page: a saved run of the same call gives a value on both versions, another result, and no warning on 1.8.0",
+    "fails": "a finding of condition_met whose verdict is breaks: the old call fails on 1.8.0",
+    "documentation_only": "a finding whose basis is documented_only: no run confirms it",
+    "not_analysed": "what the check itself lists as not analysed, by reason. Such a place is never a finding",
+    "call": "one place in the code. A place can meet several changes, so the counts of calls overlap",
+    "project": "a project counts once for each count, however many calls it has"
+  },
+  "shares": {
+    "first": "of all drawn projects",
+    "second": "of the projects that were read and import scikit-learn",
+    "interval": "Wilson, 95 %",
+    "z": 1.959963984540054
+  },
+  "tests_and_examples": {
+    "folders": ["test", "tests", "testing", "example", "examples", "demo", "demos", "tutorial", "tutorials", "sample", "samples", "doc", "docs"],
+    "file_names": "^(?:test_.*|.*_test|tests?|conftest|(?:example|demo|tutorial|sample)s?(?:[_-].*)?)$"
+  },
+  "versions": {
+    "places": "requirements and constraints files, pyproject.toml, setup.py, setup.cfg, Pipfile and conda environment files in the root folder or one folder below it. Lock files are not read",
+    "below_1_4": "every statement with a version excludes 1.4 and all later versions",
+    "allows_1_4": "every statement with a version allows 1.4 or a later version",
+    "says_nothing": "no statement names a version of scikit-learn",
+    "unclear": "the statements disagree, or one cannot be read"
+  },
+  "top_changes": 10,
+  "reading": {
+    "seed": 40,
+    "drawn": 40,
+    "per_project": 1,
+    "how": "One finding of each project is drawn first, then 40 of these projects. So a project with few findings counts as much as one with many",
+    "right": "the code calls or imports the named object of scikit-learn, and its settings are those of the stated condition",
+    "wrong": "the object or a setting is another one, or this code cannot run on the new version",
+    "unclear": "the code shown does not settle it",
+    "causes": ["other-object", "other-setting", "guarded-by-version", "not-code-that-runs", "other"]
+  }
+}

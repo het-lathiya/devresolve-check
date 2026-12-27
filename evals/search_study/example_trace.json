@@ -1,0 +1,80 @@
+{
+ "system": "search-fixed-tool-order",
+ "system_type": "deterministic",
+ "pair": "kmeans-n-init-omitted",
+ "old_call": "KMeans(n_clusters, init=init, random_state=random_state).fit(X).inertia_",
+ "new_call": "KMeans(n_clusters, init=init, random_state=random_state).fit(X).inertia_",
+ "budget": 20,
+ "runs_used": 2,
+ "outcome": "The verifier found a difference in try 2: behaviour_change.",
+ "command": [
+  "python",
+  "-m",
+  "evals.search_study",
+  "trace",
+  "--pair",
+  "kmeans-n-init-omitted"
+ ],
+ "steps": [
+  {
+   "number": 1,
+   "action": "look_up",
+   "input": null,
+   "verdict": null,
+   "note": "Read the catalog entry about sklearn.cluster.KMeans. It names the setting n_init."
+  },
+  {
+   "number": 2,
+   "action": "try_input",
+   "input": {
+    "rows": 34,
+    "columns": 4,
+    "outputs": 1,
+    "classes": 1,
+    "noise": 0.0,
+    "low": 0.0,
+    "width": 500.05,
+    "distribution": "spikes",
+    "dtype": "int64",
+    "data_seed": 5000,
+    "parameters": {
+     "n_clusters": 4,
+     "init": "random",
+     "random_state": 500
+    }
+   },
+   "verdict": "same_on_tested_inputs",
+   "note": "Start with the middle value of every setting. Both versions agree."
+  },
+  {
+   "number": 3,
+   "action": "try_input",
+   "input": {
+    "rows": 34,
+    "columns": 4,
+    "outputs": 1,
+    "classes": 1,
+    "noise": 0.0,
+    "low": 0.0,
+    "width": 500.05,
+    "distribution": "spikes",
+    "dtype": "int64",
+    "data_seed": 5000,
+    "parameters": {
+     "n_clusters": 4,
+     "init": "k-means++",
+     "random_state": 500
+    }
+   },
+   "verdict": "behaviour_change",
+   "note": "Change one thing: init = \"k-means++\". The results differ."
+  },
+  {
+   "number": 4,
+   "action": "stop",
+   "input": null,
+   "verdict": null,
+   "note": "The verifier found a difference in try 2: behaviour_change."
+  }
+ ]
+}

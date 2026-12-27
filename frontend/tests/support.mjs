@@ -14,7 +14,7 @@ import { AxeBuilder } from '@axe-core/playwright'
 export const FRONTEND_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 export const ROOT = path.resolve(FRONTEND_DIR, '..')
 const NOTES = process.env.DEVRESOLVE_REVIEW_DIR || path.join(ROOT, '.local')
-export const REVIEW = path.join(NOTES, 't07-review')
+export const REVIEW = path.join(NOTES, 'review')
 export const LAB_REVIEW = path.join(NOTES, 't08h-review')
 // Other ports let several suites run at the same time. The defaults are the addresses of the product.
 export const WEB_PORT = Number(process.env.DEVRESOLVE_WEB_PORT || 5173)
@@ -100,7 +100,7 @@ export async function startBackend() {
     'PROCESSOR_IDENTIFIER', 'NUMBER_OF_PROCESSORS', 'LOCALAPPDATA', 'APPDATA', 'USERPROFILE', 'HOME', 'LANG'])
   const env = Object.fromEntries(Object.entries(process.env).filter(([key]) => allowed.has(key.toUpperCase())))
   Object.assign(env, { DEVRESOLVE_LOAD_ENV: 'false', MODEL_MODE: 'local', MODEL_ENABLED: 'false', ALLOWED_ORIGINS: FRONTEND,
-    RATE_LIMIT_REQUESTS: '100', BUILD_ID: 't07-browser', PYTHONNOUSERSITE: '1' })
+    RATE_LIMIT_REQUESTS: '100', BUILD_ID: 'browser', PYTHONNOUSERSITE: '1' })
   const proc = spawn(python, ['-u', '-c', backendCode, String(API_PORT)], { cwd: ROOT, env, stdio: ['pipe', 'pipe', 'pipe'], windowsHide: true })
   backend = proc
   backendLog = ''

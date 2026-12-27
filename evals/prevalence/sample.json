@@ -1,0 +1,16 @@
+{
+ "selection_hash": "a3a28873c0c95dd8b3f98b5b4ca6ea1f7b2a6d7fe443677ba425ef0fff9c4fd9",
+ "collected_at": "2026-12-26T07:09:47+00:00",
+ "found_by_search": 484,
+ "left_out_afterwards": {
+  "licence": 119,
+  "language": 1
+ },
+ "missing_from_search": 0,
+ "candidates": 364,
+ "candidates_hash": "db036c57ce7727b19216f2cedbc5bbced815fb1511a04206d37e4fdaeaace866",
+ "seed": 20261226,
+ "drawn": 200,
+ "without_commit": 0,
+ "drawn_hash": "bd07089c699a19fa49053826b3bbac8c5663487be9272b59a5ed7e2aafd77da3"
+}

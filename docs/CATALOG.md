@@ -6,12 +6,12 @@
 
 | Step | Command | Result |
 | --- | --- | --- |
-| 1. Inventory | made in the private project, not in this copy | `data/catalog/candidates.json`: every difference between the public names, parameters, defaults and positions of the two versions, each with a triage decision |
+| 1. Inventory | `python -m devresolve.inventory compare` | `data/catalog/candidates.json`: every difference between the public names, parameters, defaults and positions of the two versions, each with a triage decision |
 | 2. Comparison runs | `python -m devresolve.verifier run <name>` | Runs one reviewed fixture in both environments and compares the results |
 | 3. Catalog | `python -m devresolve.catalog build` | `data/catalog/changes.json`: the verified entries, plus an entry for every other candidate that affects an existing call |
 | 4. Check | `python -m devresolve.cli check <path> --prior 1.3.2 --target 1.8.0` | Findings, and everything that could not be analysed |
 
-Step 2 needs two environments. Step 3 reads tracked files only. Step 4 needs neither scikit-learn nor the environments.
+Steps 1 and 2 need two environments. Step 3 reads tracked files only. Step 4 needs neither scikit-learn nor the environments.
 
 ## What a status means
 
@@ -59,6 +59,8 @@ python -m devresolve.catalog check            # changes.json matches its sources
 python -m devresolve.verifier check           # every saved run still gives its verdict
 python -m devresolve.verifier check --rerun   # run everything again
 ```
+
+With the same two environments, `python -m devresolve.inventory check` reproduces `candidates.json` byte for byte.
 
 A rerun reports three things and never mixes them:
 

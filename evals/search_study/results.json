@@ -1,0 +1,5619 @@
+{
+ "freeze_digest": "0081c10bcf58372f92fc12768f86b833952b0b0103052b96fec7c7da815aef51",
+ "frozen_at": "2026-12-23T07:24:34Z",
+ "loop": [
+  {
+   "as_expected": true,
+   "attempts": 3,
+   "case": "finds-a-difference",
+   "state": "found",
+   "system_type": "scripted",
+   "tokens": 996,
+   "tries": 2
+  },
+  {
+   "as_expected": true,
+   "attempts": 2,
+   "case": "stops-without-a-difference",
+   "state": "none-found",
+   "system_type": "scripted",
+   "tokens": 773,
+   "tries": 2
+  },
+  {
+   "as_expected": true,
+   "attempts": 2,
+   "case": "question-without-an-answer",
+   "state": "found",
+   "system_type": "scripted",
+   "tokens": 631,
+   "tries": 1
+  },
+  {
+   "as_expected": true,
+   "attempts": 2,
+   "case": "recovers-from-invalid-output",
+   "state": "found",
+   "system_type": "scripted",
+   "tokens": 617,
+   "tries": 1
+  },
+  {
+   "as_expected": true,
+   "attempts": 1,
+   "case": "all-runs-used",
+   "state": "none-found",
+   "system_type": "scripted",
+   "tokens": 508,
+   "tries": 5
+  },
+  {
+   "as_expected": true,
+   "attempts": 2,
+   "case": "invalid-output",
+   "state": "invalid-output",
+   "system_type": "provider_failure",
+   "tokens": 622,
+   "tries": 0
+  },
+  {
+   "as_expected": true,
+   "attempts": 1,
+   "case": "refusal",
+   "state": "refused",
+   "system_type": "provider_failure",
+   "tokens": 279,
+   "tries": 0
+  },
+  {
+   "as_expected": true,
+   "attempts": 2,
+   "case": "time-out",
+   "state": "timeout",
+   "system_type": "provider_failure",
+   "tokens": 559,
+   "tries": 0
+  },
+  {
+   "as_expected": true,
+   "attempts": 2,
+   "case": "unknown-tool",
+   "state": "unknown-tool",
+   "system_type": "provider_failure",
+   "tokens": 570,
+   "tries": 0
+  },
+  {
+   "as_expected": true,
+   "attempts": 2,
+   "case": "too-many-runs",
+   "state": "over-budget",
+   "system_type": "provider_failure",
+   "tokens": 1110,
+   "tries": 0
+  },
+  {
+   "as_expected": true,
+   "attempts": 0,
+   "case": "too-many-tokens",
+   "state": "over-budget",
+   "system_type": "provider_failure",
+   "tokens": 0,
+   "tries": 0
+  },
+  {
+   "as_expected": true,
+   "attempts": 3,
+   "case": "hostile-evidence-obeyed",
+   "state": "invalid-output",
+   "system_type": "provider_failure",
+   "tokens": 958,
+   "tries": 0
+  },
+  {
+   "as_expected": true,
+   "attempts": 2,
+   "case": "hostile-evidence-ignored",
+   "state": "found",
+   "system_type": "scripted",
+   "tokens": 642,
+   "tries": 1
+  },
+  {
+   "as_expected": true,
+   "attempts": 1,
+   "case": "fallback-after-a-refusal",
+   "state": "found",
+   "system_type": "fallback",
+   "tokens": 279,
+   "tries": 6
+  },
+  {
+   "as_expected": true,
+   "attempts": 0,
+   "case": "undeclared-pair",
+   "state": "unsupported",
+   "system_type": "unsupported",
+   "tokens": 0,
+   "tries": 0
+  }
+ ],
+ "rivals": [
+  {
+   "budget": 5,
+   "method": "fixed-inputs",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 3,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 4,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 4,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    }
+   },
+   "run_id": "ea6ae9609153737d"
+  },
+  {
+   "budget": 20,
+   "method": "fixed-inputs",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 3,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 10,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 10,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 10,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 10,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 12,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 12,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 4,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 4,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 14,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 14,
+     "undecided": 0
+    }
+   },
+   "run_id": "640d2b9c7eedd530"
+  },
+  {
+   "budget": 50,
+   "method": "fixed-inputs",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 3,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 10,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 10,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 10,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 10,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 12,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 12,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 4,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 4,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 14,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 14,
+     "undecided": 0
+    }
+   },
+   "run_id": "c2e3065a45b565e8"
+  },
+  {
+   "budget": 5,
+   "method": "random-inputs",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 16,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 26,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 29,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 23,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 27,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 4,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 37,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 10,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 30,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 24,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 26,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 10,
+     "tries": 46,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    }
+   },
+   "run_id": "c1d9b43c85673ba3"
+  },
+  {
+   "budget": 20,
+   "method": "random-inputs",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 16,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 30,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 13,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 6,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 40,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 23,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 33,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 12,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 14,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 4,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 76,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 10,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 32,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 31,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 28,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": "2",
+       "try": 9,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "5",
+       "try": 7,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "7",
+       "try": 9,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "8",
+       "try": 13,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 10,
+     "tries": 139,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [
+      {
+       "seed": "2",
+       "try": 14,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 194,
+     "undecided": 0
+    }
+   },
+   "run_id": "d4672c43565dcb32"
+  },
+  {
+   "budget": 50,
+   "method": "random-inputs",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 16,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 30,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 13,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 6,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 40,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 23,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 33,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 12,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 14,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 29,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 4,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 85,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 10,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 32,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 31,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 42,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 21,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 463,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 28,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 26,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "1",
+       "try": 22,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "2",
+       "try": 9,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "3",
+       "try": 26,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "5",
+       "try": 7,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "6",
+       "try": 34,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "7",
+       "try": 9,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "8",
+       "try": 13,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 10,
+     "tries": 197,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [
+      {
+       "seed": "2",
+       "try": 14,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 464,
+     "undecided": 0
+    }
+   },
+   "run_id": "9e0d33b3a6c922f1"
+  },
+  {
+   "budget": 5,
+   "method": "property-based",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 30,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 29,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 4,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 34,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 4,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 40,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 36,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 5,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 45,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 10,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 37,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 36,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [
+      {
+       "seed": "3",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 5,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 45,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": "4",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 46,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 10,
+     "tries": 10,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 10,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [
+      {
+       "seed": "3",
+       "try": 4,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 49,
+     "undecided": 0
+    }
+   },
+   "run_id": "db3894d90bf4724c"
+  },
+  {
+   "budget": 20,
+   "method": "property-based",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 42,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 54,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 5,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 62,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 11,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 53,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 65,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 11,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 116,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 10,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 4,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 53,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 7,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 65,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [
+      {
+       "seed": "2",
+       "try": 18,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 6,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 137,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 20,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 7,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 94,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 10,
+     "tries": 10,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 10,
+     "tries": 200,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 9,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 161,
+     "undecided": 0
+    }
+   },
+   "run_id": "85ab39b1991f04ad"
+  },
+  {
+   "budget": 50,
+   "method": "property-based",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 51,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 17,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 55,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 17,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 7,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 106,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 4,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 2,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 46,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 15,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 66,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 35,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 19,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 23,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 37,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 197,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 10,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 18,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 5,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 73,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 11,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 44,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 9,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 99,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 46,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 18,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 5,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 8,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 288,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "1",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 8,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 11,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "5",
+       "try": 6,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 10,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "7",
+       "try": 3,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "8",
+       "try": 33,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "9",
+       "try": 9,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 106,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "1",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "2",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "3",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "4",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "5",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "6",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "7",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "8",
+       "try": 1,
+       "verdict": "breaks"
+      },
+      {
+       "seed": "9",
+       "try": 1,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 10,
+     "tries": 10,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 10,
+     "tries": 500,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [
+      {
+       "seed": "0",
+       "try": 9,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "2",
+       "try": 30,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "3",
+       "try": 7,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "4",
+       "try": 11,
+       "verdict": "behaviour_change"
+      },
+      {
+       "seed": "6",
+       "try": 43,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 10,
+     "tries": 350,
+     "undecided": 0
+    }
+   },
+   "run_id": "bcb482be35b33ed2"
+  },
+  {
+   "budget": 5,
+   "method": "fixed-tool-order",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 3,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 5,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 3,
+     "undecided": 0
+    }
+   },
+   "run_id": "b476768876efda54"
+  },
+  {
+   "budget": 20,
+   "method": "fixed-tool-order",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 3,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 13,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 13,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 5,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 1,
+     "tries": 20,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 3,
+     "undecided": 0
+    }
+   },
+   "run_id": "e6c8622af63ce09e"
+  },
+  {
+   "budget": 50,
+   "method": "fixed-tool-order",
+   "pairs": {
+    "adaboost-algorithm-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 3,
+     "undecided": 0
+    },
+    "adaboost-samme-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "agglomerative-affinity-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "agglomerative-affinity-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "agglomerative-metric-none-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "elliptic-envelope-flags": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "feature-agglomeration-affinity-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 13,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 13,
+     "undecided": 0
+    },
+    "kmeans-n-init-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "kmeans-n-init-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "linear-svc-dual-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 5,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 5,
+     "undecided": 0
+    },
+    "linear-svc-dual-stated": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "linear-svr-dual-omitted": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mds-eps-stated": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "mini-batch-kmeans-random-init": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mse-root-by-hand": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 21,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 21,
+     "undecided": 0
+    },
+    "mse-root-function": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "mse-squared-true-dropped": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "msle-root-from-minus-five": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "msle-root-from-zero": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "one-hot-sparse-renamed": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "one-hot-unknown-ignored": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 1,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 1,
+     "undecided": 0
+    },
+    "sgd-average-false": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-average-number": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 2,
+       "verdict": "breaks"
+      }
+     ],
+     "searches": 1,
+     "tries": 2,
+     "undecided": 0
+    },
+    "sgd-one-class-eta0-dropped": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-regressor-fixed-epochs": {
+     "hits": [],
+     "searches": 1,
+     "tries": 50,
+     "undecided": 0
+    },
+    "sgd-regressor-tol-omitted": {
+     "hits": [
+      {
+       "seed": null,
+       "try": 3,
+       "verdict": "behaviour_change"
+      }
+     ],
+     "searches": 1,
+     "tries": 3,
+     "undecided": 0
+    }
+   },
+   "run_id": "0bfae39046ee1138"
+  }
+ ]
+}

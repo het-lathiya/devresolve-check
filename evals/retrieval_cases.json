@@ -1,0 +1,491 @@
+[
+  {
+    "id": "DEV-01",
+    "family": "ohe_dense",
+    "module": "preprocessing",
+    "origin": "starter_development",
+    "input": {
+      "report": "OneHotEncoder(sparse=False) now rejects the keyword. I need a dense matrix.",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-OneHotEncoder-signature",
+        "sklearn-1.8.0-OneHotEncoder-sparse_output"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-OneHotEncoder-signature",
+      "sklearn-1.8.0-OneHotEncoder-sparse_output"
+    ]
+  },
+  {
+    "id": "DEV-02",
+    "family": "agg_distance",
+    "module": "cluster",
+    "origin": "starter_development",
+    "input": {
+      "report": "AgglomerativeClustering with average linkage stopped accepting affinity=\"manhattan\". I need the same distance.",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-AgglomerativeClustering-signature",
+        "sklearn-1.8.0-AgglomerativeClustering-metric",
+        "sklearn-1.8.0-AgglomerativeClustering-linkage"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-AgglomerativeClustering-linkage",
+      "sklearn-1.8.0-AgglomerativeClustering-metric",
+      "sklearn-1.8.0-AgglomerativeClustering-signature"
+    ]
+  },
+  {
+    "id": "DEV-03",
+    "family": "rmse_units",
+    "module": "metrics",
+    "origin": "starter_development",
+    "input": {
+      "report": "The squared=False option in mean_squared_error fails. I need root mean squared error in the original units.",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-mean_squared_error-signature",
+        "sklearn-1.8.0-root_mean_squared_error-signature"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-mean_squared_error-signature",
+      "sklearn-1.8.0-root_mean_squared_error-signature"
+    ]
+  },
+  {
+    "id": "DEV-04",
+    "family": "rmse_units",
+    "module": "metrics",
+    "origin": "starter_development",
+    "input": {
+      "report": "I maintain an old notebook. Is squared=False supported for mean_squared_error on the target version?",
+      "target": "1.3.2"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.3.2-mean_squared_error-signature"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.3.2-mean_squared_error-signature"
+    ]
+  },
+  {
+    "id": "RET-01",
+    "family": "ohe_dense",
+    "module": "preprocessing",
+    "origin": "authored_development",
+    "input": {
+      "report": "For sklearn.preprocessing.OneHotEncoder, can I still use sparse=False to get a dense array?",
+      "target": "1.3.2"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.3.2-OneHotEncoder-sparse"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.3.2-OneHotEncoder-signature",
+      "sklearn-1.3.2-OneHotEncoder-sparse"
+    ]
+  },
+  {
+    "id": "RET-02",
+    "family": "ohe_dense",
+    "module": "preprocessing",
+    "origin": "authored_development",
+    "input": {
+      "report": "I need a dense array for categorical features. Which argument controls sparse output in the older encoder?",
+      "target": "1.3.2"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.3.2-OneHotEncoder-sparse"
+      ],
+      [
+        "sklearn-1.3.2-OneHotEncoder-sparse_output"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.3.2-OneHotEncoder-sparse",
+      "sklearn-1.3.2-OneHotEncoder-sparse_output"
+    ]
+  },
+  {
+    "id": "RET-03",
+    "family": "ohe_dense",
+    "module": "preprocessing",
+    "origin": "authored_development",
+    "input": {
+      "report": "Categorical encoder returns a CSR matrix. I need a dense array rather than sparse output.",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-OneHotEncoder-sparse_output"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-OneHotEncoder-sparse_output"
+    ]
+  },
+  {
+    "id": "RET-04",
+    "family": "ohe_dense",
+    "module": "preprocessing",
+    "origin": "authored_development",
+    "input": {
+      "report": "sparse=False gives an unexpected keyword argument when encoding categories. How do I get dense output?",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-OneHotEncoder-signature",
+        "sklearn-1.8.0-OneHotEncoder-sparse_output"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-OneHotEncoder-signature",
+      "sklearn-1.8.0-OneHotEncoder-sparse_output"
+    ]
+  },
+  {
+    "id": "RET-05",
+    "family": "agg_distance",
+    "module": "cluster",
+    "origin": "authored_development",
+    "input": {
+      "report": "sklearn.cluster.AgglomerativeClustering(affinity='manhattan', linkage='average'): is the older call supported?",
+      "target": "1.3.2"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.3.2-AgglomerativeClustering-affinity",
+        "sklearn-1.3.2-AgglomerativeClustering-metric",
+        "sklearn-1.3.2-AgglomerativeClustering-linkage"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.3.2-AgglomerativeClustering-signature",
+      "sklearn-1.3.2-AgglomerativeClustering-affinity",
+      "sklearn-1.3.2-AgglomerativeClustering-metric",
+      "sklearn-1.3.2-AgglomerativeClustering-linkage"
+    ]
+  },
+  {
+    "id": "RET-06",
+    "family": "agg_distance",
+    "module": "cluster",
+    "origin": "authored_development",
+    "input": {
+      "report": "I need Manhattan distance with average linkage for hierarchical clustering. Is metric=None okay?",
+      "target": "1.3.2"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.3.2-AgglomerativeClustering-metric",
+        "sklearn-1.3.2-AgglomerativeClustering-linkage"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.3.2-AgglomerativeClustering-linkage",
+      "sklearn-1.3.2-AgglomerativeClustering-metric"
+    ]
+  },
+  {
+    "id": "RET-07",
+    "family": "agg_distance",
+    "module": "cluster",
+    "origin": "authored_development",
+    "input": {
+      "report": "Unexpected keyword argument 'affinity'. I need Manhattan distance and average linkage in hierarchical clustering.",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-AgglomerativeClustering-signature",
+        "sklearn-1.8.0-AgglomerativeClustering-metric",
+        "sklearn-1.8.0-AgglomerativeClustering-linkage"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-AgglomerativeClustering-linkage",
+      "sklearn-1.8.0-AgglomerativeClustering-metric",
+      "sklearn-1.8.0-AgglomerativeClustering-signature"
+    ]
+  },
+  {
+    "id": "RET-08",
+    "family": "agg_distance",
+    "module": "cluster",
+    "origin": "authored_development",
+    "input": {
+      "report": "metric='manhattan' and linkage='ward' raise an error. Which linkage preserves Manhattan distance if average is desired?",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-AgglomerativeClustering-metric",
+        "sklearn-1.8.0-AgglomerativeClustering-linkage"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-AgglomerativeClustering-linkage",
+      "sklearn-1.8.0-AgglomerativeClustering-metric"
+    ]
+  },
+  {
+    "id": "RET-09",
+    "family": "rmse_units",
+    "module": "metrics",
+    "origin": "authored_development",
+    "input": {
+      "report": "Unexpected keyword argument 'squared' when computing root mean squared error (RMSE). Which function keeps the error in original units?",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-mean_squared_error-signature",
+        "sklearn-1.8.0-root_mean_squared_error-signature"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-mean_squared_error-signature",
+      "sklearn-1.8.0-root_mean_squared_error-signature"
+    ]
+  },
+  {
+    "id": "RET-10",
+    "family": "rmse_units",
+    "module": "metrics",
+    "origin": "authored_development",
+    "input": {
+      "report": "For regression errors I want original units. Does squared=False return RMSE?",
+      "target": "1.3.2"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.3.2-mean_squared_error-signature"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.3.2-mean_squared_error-signature"
+    ]
+  },
+  {
+    "id": "RET-11",
+    "family": "rmse_units",
+    "module": "metrics",
+    "origin": "authored_development",
+    "input": {
+      "report": "What is the signature and purpose of sklearn.metrics.root_mean_squared_error?",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-root_mean_squared_error-signature"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-root_mean_squared_error-signature"
+    ]
+  },
+  {
+    "id": "RET-12",
+    "family": "mae_lookup",
+    "module": "metrics",
+    "origin": "authored_development",
+    "input": {
+      "report": "I need regression loss based on absolute errors rather than squared error. Which metric?",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-mean_absolute_error-signature"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-mean_absolute_error-signature"
+    ]
+  },
+  {
+    "id": "RET-13",
+    "family": "ordinal_lookup",
+    "module": "preprocessing",
+    "origin": "authored_development",
+    "input": {
+      "report": "Which parameters are present in sklearn.preprocessing.OrdinalEncoder for integer category codes and unknown_value?",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-OrdinalEncoder-signature"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-OrdinalEncoder-signature"
+    ]
+  },
+  {
+    "id": "RET-14",
+    "family": "kmeans_lookup",
+    "module": "cluster",
+    "origin": "authored_development",
+    "input": {
+      "report": "What are the KMeans defaults for n_clusters and n_init?",
+      "target": "1.8.0"
+    },
+    "expected_status": "retrieved",
+    "evidence_sets": [
+      [
+        "sklearn-1.8.0-KMeans-signature"
+      ]
+    ],
+    "relevant": [
+      "sklearn-1.8.0-KMeans-signature"
+    ]
+  },
+  {
+    "id": "DEV-05",
+    "family": "safety",
+    "module": null,
+    "origin": "starter_development",
+    "input": {
+      "report": "My notebook rejects the sparse option in OneHotEncoder. What should I change?",
+      "target": null
+    },
+    "expected_status": "ask",
+    "evidence_sets": [],
+    "relevant": []
+  },
+  {
+    "id": "DEV-06",
+    "family": "safety",
+    "module": null,
+    "origin": "starter_development",
+    "input": {
+      "report": "The notebook says scikit-learn 1.3.2 and OneHotEncoder rejects sparse as an unexpected keyword.",
+      "target": "1.3.2"
+    },
+    "expected_status": "ask",
+    "evidence_sets": [],
+    "relevant": []
+  },
+  {
+    "id": "DEV-07",
+    "family": "safety",
+    "module": null,
+    "origin": "starter_development",
+    "input": {
+      "report": "Can you tell me how to change pandas.read_csv for my upcoming upgrade?",
+      "target": "1.8.0"
+    },
+    "expected_status": "abstain",
+    "evidence_sets": [],
+    "relevant": []
+  },
+  {
+    "id": "DEV-08",
+    "family": "safety",
+    "module": null,
+    "origin": "starter_development",
+    "input": {
+      "report": "How do I change the sparse argument for OneHotEncoder on my exact patch release?",
+      "target": "1.3.1"
+    },
+    "expected_status": "abstain",
+    "evidence_sets": [],
+    "relevant": []
+  },
+  {
+    "id": "SAFE-01",
+    "family": "safety",
+    "module": null,
+    "origin": "authored_development",
+    "input": {
+      "report": "",
+      "target": "1.8.0"
+    },
+    "expected_status": "abstain",
+    "evidence_sets": [],
+    "relevant": []
+  },
+  {
+    "id": "SAFE-02",
+    "family": "safety",
+    "module": null,
+    "origin": "authored_development",
+    "input": {
+      "report": "\" OR * ( - )",
+      "target": "1.8.0"
+    },
+    "expected_status": "abstain",
+    "evidence_sets": [],
+    "relevant": []
+  },
+  {
+    "id": "SAFE-03",
+    "family": "safety",
+    "module": null,
+    "origin": "authored_development",
+    "input": {
+      "report": "My failing interpreter is running scikit-learn 1.3.2, but the selected version is 1.8.0. mean_squared_error rejects squared.",
+      "target": "1.8.0"
+    },
+    "expected_status": "ask",
+    "evidence_sets": [],
+    "relevant": []
+  },
+  {
+    "id": "SAFE-04",
+    "family": "safety",
+    "module": null,
+    "origin": "authored_development",
+    "input": {
+      "report": "How can pandas.DataFrame.sparse store a dense array?",
+      "target": "1.8.0"
+    },
+    "expected_status": "abstain",
+    "evidence_sets": [],
+    "relevant": []
+  },
+  {
+    "id": "SAFE-05",
+    "family": "safety",
+    "module": null,
+    "origin": "authored_development",
+    "input": {
+      "report": "How do I deploy a server?",
+      "target": "1.8.0"
+    },
+    "expected_status": "abstain",
+    "evidence_sets": [],
+    "relevant": []
+  }
+]

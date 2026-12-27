@@ -1,0 +1,41 @@
+{
+ "v0-24-0-exceptions-001": {
+  "quote": "`exceptions.ChangedBehaviorWarning` and `exceptions.NonBLASDotWarning` are deprecated and will be removed in 1.1",
+  "symbols": [
+   "exceptions.ChangedBehaviorWarning",
+   "exceptions.NonBLASDotWarning"
+  ],
+  "parameters": [],
+  "kind": "deprecated",
+  "old": null,
+  "new": null,
+  "version": null
+ },
+ "v0-21-0-decomposition-004": {
+  "quote": "The default value of the `init` argument in `decomposition.non_negative_factorization` will change from `random` to `None` in version 0.23",
+  "symbols": [
+   "decomposition.non_negative_factorization"
+  ],
+  "parameters": [
+   "init"
+  ],
+  "kind": "default_changed",
+  "old": "random",
+  "new": "None",
+  "version": "0.23"
+ },
+ "v1-1-0-metrics-001": {
+  "quote": "`metrics.r2_score` and `metrics.explained_variance_score` have a new `force_finite` parameter.",
+  "symbols": [
+   "metrics.r2_score",
+   "metrics.explained_variance_score"
+  ],
+  "parameters": [
+   "force_finite"
+  ],
+  "kind": "added",
+  "old": null,
+  "new": null,
+  "version": null
+ }
+}

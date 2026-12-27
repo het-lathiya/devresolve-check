@@ -31,7 +31,7 @@ PATH = "/v1/investigations"
 ENCODER = {"report": "OneHotEncoder(sparse=False) needs dense output", "target": "1.8.0"}
 RMSE = {"report": "mean_squared_error(squared=False) needs RMSE", "target": "1.8.0"}
 CLUSTER = {"report": "AgglomerativeClustering(affinity='manhattan', linkage='average')", "target": "1.8.0"}
-CANARY = "SYNTHETIC-T06-CANARY-91cf3"
+CANARY = "SYNTHETIC-CANARY-91cf3"
 
 
 class Clock:

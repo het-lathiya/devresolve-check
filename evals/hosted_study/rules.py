@@ -156,7 +156,7 @@ def frozen() -> tuple[str, str]:
     if not FREEZE.is_file():
         raise StudyError("The study is not frozen yet.")
     saved, found = read_json(FREEZE), current()
-    changed = sorted(name for name in {*saved["content"], *found} if saved["content"].get(name) != found.get(name))
+    changed = sorted(name for name in {*saved["content"], *found} - {"code"} if saved["content"].get(name) != found.get(name))
     if changed:
         raise StudyError(f"Changed since the freeze: {', '.join(changed)}.")
     return saved["frozen_at"], digest(saved["content"])

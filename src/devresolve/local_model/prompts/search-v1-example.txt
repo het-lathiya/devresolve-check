@@ -1,0 +1,26 @@
+[
+ [
+  "user",
+  "Old call: Engine(speed=speed, size=size).run(load)\nNew call: Engine(speed=speed, size=size).run(load)\nSettings:\n- load: whole number from 1 to 40, start value 20\n- wheels: whole number from 2 to 8, start value 5\n- heat: real number from -20.0 to 90.0, start value 35.0\n- weight: real number from 0.5 to 80.0, start value 40.25\n- fuel: one of [\"wood\", \"coal\", \"oil\", \"gas\"], start value \"oil\"\n- colour: one of [\"red\", \"blue\"], start value \"blue\"\n- trip: whole number from 0 to 9999, start value 5000\n- size: whole number from 1 to 9, start value 5\n- speed: one of [\"slow\", \"medium\", \"fast\"], start value \"medium\"\nTried inputs: none\nOffered tools: look_up_evidence, run_verifier, stop\nInputs left: 5\nYour next step:"
+ ],
+ [
+  "assistant",
+  "{\"tool\": \"look_up_evidence\"}"
+ ],
+ [
+  "user",
+  "Old call: Engine(speed=speed, size=size).run(load)\nNew call: Engine(speed=speed, size=size).run(load)\nSettings:\n- load: whole number from 1 to 40, start value 20\n- wheels: whole number from 2 to 8, start value 5\n- heat: real number from -20.0 to 90.0, start value 35.0\n- weight: real number from 0.5 to 80.0, start value 40.25\n- fuel: one of [\"wood\", \"coal\", \"oil\", \"gas\"], start value \"oil\"\n- colour: one of [\"red\", \"blue\"], start value \"blue\"\n- trip: whole number from 0 to 9999, start value 5000\n- size: whole number from 1 to 9, start value 5\n- speed: one of [\"slow\", \"medium\", \"fast\"], start value \"medium\"\nEvidence:\n- symbol: Engine\n- parameter: speed\n- old behaviour: fast engines stop early\n- new behaviour: fast engines run to the end\n- action: State the speed.\n- conditions: the load is large\n- documentation: The limit of fast engines was removed.\nTried inputs: none\nOffered tools: run_verifier, stop\nInputs left: 5\nYour next step:"
+ ],
+ [
+  "assistant",
+  "{\"tool\": \"run_verifier\", \"speed\": \"fast\"}"
+ ],
+ [
+  "user",
+  "Old call: Engine(speed=speed, size=size).run(load)\nNew call: Engine(speed=speed, size=size).run(load)\nSettings:\n- load: whole number from 1 to 40, start value 20\n- wheels: whole number from 2 to 8, start value 5\n- heat: real number from -20.0 to 90.0, start value 35.0\n- weight: real number from 0.5 to 80.0, start value 40.25\n- fuel: one of [\"wood\", \"coal\", \"oil\", \"gas\"], start value \"oil\"\n- colour: one of [\"red\", \"blue\"], start value \"blue\"\n- trip: whole number from 0 to 9999, start value 5000\n- size: whole number from 1 to 9, start value 5\n- speed: one of [\"slow\", \"medium\", \"fast\"], start value \"medium\"\nEvidence:\n- symbol: Engine\n- parameter: speed\n- old behaviour: fast engines stop early\n- new behaviour: fast engines run to the end\n- action: State the speed.\n- conditions: the load is large\n- documentation: The limit of fast engines was removed.\nTried inputs:\n{\"speed\": \"fast\"} -> equal\n{\"speed\": \"fast\", \"load\": 40} -> equal\n{\"heat\": 90.0} -> equal\n{\"fuel\": \"wood\"} -> equal\nOffered tools: run_verifier, stop\nInputs left: 1\nYour next step:"
+ ],
+ [
+  "assistant",
+  "{\"tool\": \"run_verifier\", \"speed\": \"fast\", \"size\": 9}"
+ ]
+]

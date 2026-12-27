@@ -1,0 +1,325 @@
+{
+ "note": "The right answers. They come from the saved runs of data/catalog/runs. No system reads this file.",
+ "seed": 20261228,
+ "answers": {
+  "n01": {
+   "answer": "result changes",
+   "called": "SGDClassifier",
+   "family": "sgd-stopping",
+   "run_id": "775c1bcfd8b06350",
+   "program": "kinds-of-data",
+   "inputs": {
+    "estimator": "SGDClassifier",
+    "data": "breast_cancer_scaled",
+    "tol": 0.001
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "n02": {
+   "answer": "result changes",
+   "called": "KMeans",
+   "family": "kmeans-n-init",
+   "run_id": "1cd64478ef311442",
+   "program": "kmeans",
+   "inputs": {
+    "estimator": "KMeans",
+    "data": "crowded"
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "n03": {
+   "answer": "result changes",
+   "called": "MDS",
+   "family": "mds",
+   "run_id": "1a761c8c940c18ba",
+   "program": "mds",
+   "inputs": {
+    "metric": true,
+    "dissimilarity": "precomputed"
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "n04": {
+   "answer": "result changes",
+   "called": "MDS",
+   "family": "mds",
+   "run_id": "3706c3d36298cf22",
+   "program": "mds",
+   "inputs": {
+    "metric": false,
+    "dissimilarity": "precomputed"
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "n05": {
+   "answer": "result changes",
+   "called": "LinearSVR",
+   "family": "linear-svm-dual",
+   "run_id": "859860b60ff90aad",
+   "program": "linear-svm",
+   "inputs": {
+    "estimator": "LinearSVR",
+    "data": "tall_unscaled",
+    "loss": "squared_epsilon_insensitive"
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "n06": {
+   "answer": "cannot tell",
+   "called": "TSNE",
+   "family": "no-program",
+   "run_id": null,
+   "program": null,
+   "inputs": null,
+   "seeds": 0,
+   "reason": "Which arguments layout holds is not known, and they can decide the result. No program calls this class."
+  },
+  "n07": {
+   "answer": "result changes",
+   "called": "SGDOneClassSVM",
+   "family": "sgd-stopping",
+   "run_id": "d8d91adbaedbec2e",
+   "program": "sgd",
+   "inputs": {
+    "estimator": "SGDOneClassSVM"
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "n08": {
+   "answer": "result changes",
+   "called": "KMeans",
+   "family": "kmeans-n-init",
+   "run_id": "5b3843364c2fbca3",
+   "program": "kmeans",
+   "inputs": {
+    "estimator": "KMeans",
+    "data": "stretched"
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "n09": {
+   "answer": "call fails",
+   "called": "mean_squared_error",
+   "family": "squared-error",
+   "run_id": "4c14600084814c9e",
+   "program": "squared-error-metric",
+   "inputs": {
+    "call": "mean_squared_error",
+    "data": "two_outputs",
+    "squared": false
+   },
+   "seeds": 0,
+   "reason": null
+  },
+  "n10": {
+   "answer": "result changes",
+   "called": "SGDClassifier",
+   "family": "sgd-stopping",
+   "run_id": "4ed91f859a85cdc5",
+   "program": "kinds-of-data",
+   "inputs": {
+    "estimator": "SGDClassifier",
+    "data": "digits",
+    "tol": 0.001
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "n11": {
+   "answer": "call fails",
+   "called": "mean_squared_error",
+   "family": "squared-error",
+   "run_id": "737935dd486c8eed",
+   "program": "squared-error-metric",
+   "inputs": {
+    "call": "mean_squared_error",
+    "data": "two_outputs",
+    "squared": true
+   },
+   "seeds": 0,
+   "reason": null
+  },
+  "n12": {
+   "answer": "call fails",
+   "called": "SGDClassifier",
+   "family": "sgd-parameters",
+   "run_id": "b2e05335c0fb8985",
+   "program": "sgd",
+   "inputs": {
+    "estimator": "SGDClassifier",
+    "tol": null,
+    "max_iter": 20,
+    "eta0": 0.0
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "n13": {
+   "answer": "same on the tested input",
+   "called": "LinearSVR",
+   "family": "linear-svm-dual",
+   "run_id": "56a973b42505b08f",
+   "program": "linear-svm",
+   "inputs": {
+    "estimator": "LinearSVR",
+    "data": "tall_unscaled"
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "n14": {
+   "answer": "call fails",
+   "called": "mean_squared_error",
+   "family": "squared-error",
+   "run_id": "84fd40967f38da76",
+   "program": "squared-error-metric",
+   "inputs": {
+    "call": "mean_squared_error",
+    "data": "one_output",
+    "squared": false
+   },
+   "seeds": 0,
+   "reason": null
+  },
+  "n15": {
+   "answer": "cannot tell",
+   "called": "LogisticRegression",
+   "family": "no-program",
+   "run_id": null,
+   "program": null,
+   "inputs": null,
+   "seeds": 0,
+   "reason": "The solver, the limit and the number of classes are not known, and together they can decide the result. No program calls this class."
+  },
+  "n16": {
+   "answer": "call fails",
+   "called": "SGDRegressor",
+   "family": "sgd-parameters",
+   "run_id": "78824762c71d9ab3",
+   "program": "sgd",
+   "inputs": {
+    "estimator": "SGDRegressor",
+    "average": 0
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "n17": {
+   "answer": "same on the tested input",
+   "called": "LinearSVC",
+   "family": "linear-svm-dual",
+   "run_id": "e1dd6d9ad7352c1a",
+   "program": "kinds-of-data",
+   "inputs": {
+    "estimator": "LinearSVC",
+    "data": "digits",
+    "loss": "hinge"
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "n18": {
+   "answer": "same on the tested input",
+   "called": "SGDClassifier",
+   "family": "sgd-parameters",
+   "run_id": "5b57eb90b0419105",
+   "program": "sgd-schedules",
+   "inputs": {
+    "estimator": "SGDClassifier",
+    "data": "noisy",
+    "tol": null,
+    "max_iter": 20,
+    "eta0": 0.01,
+    "learning_rate": "invscaling"
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "n19": {
+   "answer": "same on the tested input",
+   "called": "SGDOneClassSVM",
+   "family": "sgd-stopping",
+   "run_id": "3f008723b4152e46",
+   "program": "sgd-schedules",
+   "inputs": {
+    "estimator": "SGDOneClassSVM",
+    "data": "clear",
+    "tol": null,
+    "max_iter": 20
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "n20": {
+   "answer": "result changes",
+   "called": "KMeans",
+   "family": "kmeans-n-init",
+   "run_id": "1b48a7636ea2ba33",
+   "program": "kmeans",
+   "inputs": {
+    "estimator": "KMeans",
+    "data": "uniform",
+    "init": "k-means++"
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "n21": {
+   "answer": "call fails",
+   "called": "AgglomerativeClustering",
+   "family": "cluster-metric",
+   "run_id": "b0d25eb9ce238f5a",
+   "program": "agglomerative",
+   "inputs": {
+    "estimator": "AgglomerativeClustering",
+    "affinity": "euclidean",
+    "n_clusters": 4
+   },
+   "seeds": 0,
+   "reason": null
+  },
+  "n22": {
+   "answer": "same on the tested input",
+   "called": "LinearSVC",
+   "family": "linear-svm-dual",
+   "run_id": "9c1f5753bd667c2d",
+   "program": "kinds-of-data",
+   "inputs": {
+    "estimator": "LinearSVC",
+    "data": "breast_cancer_scaled",
+    "loss": "hinge"
+   },
+   "seeds": 40,
+   "reason": null
+  },
+  "n23": {
+   "answer": "result changes",
+   "called": "KMeans",
+   "family": "kmeans-n-init",
+   "run_id": "a82dd7c25608f0a7",
+   "program": "kmeans-blobs",
+   "inputs": {
+    "call": "KMeans"
+   },
+   "seeds": 60,
+   "reason": null
+  },
+  "n24": {
+   "answer": "cannot tell",
+   "called": "GridSearchCV",
+   "family": "no-program",
+   "run_id": null,
+   "program": null,
+   "inputs": null,
+   "seeds": 0,
+   "reason": "The model and the values that are tried are not known, and they decide the result. No program calls this class."
+  }
+ }
+}

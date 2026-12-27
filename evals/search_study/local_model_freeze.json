@@ -1,0 +1,36 @@
+{
+ "frozen_at": "2026-12-23T14:46:58Z",
+ "content": {
+  "study": "0081c10bcf58372f92fc12768f86b833952b0b0103052b96fec7c7da815aef51",
+  "budgets": [
+   5
+  ],
+  "budget_seconds": 120.0,
+  "model_seconds": 60.0,
+  "tokens": 200000,
+  "most_tokens": 200,
+  "model": {
+   "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+   "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+   "model_hash": "c22df99597c1b43f598e5a48bd19607d25179c8a10e909d55ccf21f7d2563bfb",
+   "model_licence": "Apache-2.0"
+  },
+  "numbers": "float32",
+  "threads": 4,
+  "choice_of_words": "always the likeliest next word",
+  "prompts": {
+   "search-v1": "48dc2c92e04c63f815c57870f274b86f22077e364fd2bef4d02d63bd9378e719",
+   "search-v1-example": "7fbc8cc07d5302e3a416d281dac035487f666f9ff47e91528a4c9c44508f260a",
+   "search-once-v1": "0acd6f999fbb90a20df0db3ebb7ab96210de0b42a01f1cf91b8581b29b979e73",
+   "search-once-v1-example": "72e58821af27d81000d4830e0274b2a1c113853a2ade306c0d2c641f32b9b28a"
+  },
+  "code": {
+   "backend/local/local_model/writer.py": "39e08bc41e532cf2f35bac504565aa6c9f352b231c3312db60990c2353787317",
+   "backend/local/local_model/proposing.py": "d1b90d9ccfadf272e67b7c985beab4c7d1b7326a71f8ab563ca1e40b6a126038",
+   "backend/local/local_model/weights.py": "20209c261b016bcc97eb9f795fc73c258d38a85800d6c0a62b933ff2a6fc831e",
+   "backend/local/local_model/prompts.py": "f8db8c3eeb35d1598db21fff28555c76b1754acd6c7d46861e0c502d791d3e5d",
+   "backend/local/search/agent.py": "be3e6d8fe6e08ca7f946f4b774e666860acdeb7ab1a8bd9b7c7cbb44d1c73fc9",
+   "evals/search_study/local_model.py": "131e08ecc65c525838225b34a813d3715bc2a5bd10690d44762640ff47f55146"
+  }
+ }
+}

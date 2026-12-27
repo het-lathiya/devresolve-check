@@ -1,0 +1,42 @@
+{
+ "note": "One cause for each wrong answer, sorted by reading the sentence of the model beside the evidence of the case. The reading was done inside the project. A second reading moved three answers: shared-settings-01, smoothing-floor-01 and smoothing-floor-02 now stand with the wrong old value. In four cases with an open value (squared-error-10, kmeans-n-init-07, dynamic-lookup-01 and row-sampling-01) the model only says that the code is the same or stays compatible, so they could also stand with the group that does not notice a change.",
+ "cases": {
+  "kmeans-n-init-01": "does not notice what changed in the library: the code is the same or the setting is still there, so it says preserved",
+  "adaboost-algorithm-01": "does not notice what changed in the library: the code is the same or the setting is still there, so it says preserved",
+  "adaboost-algorithm-02": "does not notice what changed in the library: the code is the same or the setting is still there, so it says preserved",
+  "scorer-response-01": "does not notice what changed in the library: the code is the same or the setting is still there, so it says preserved",
+  "logistic-penalty-03": "does not notice what changed in the library: the code is the same or the setting is still there, so it says preserved",
+  "novelty-stopping-01": "does not notice what changed in the library: the code is the same or the setting is still there, so it says preserved",
+  "squared-error-10": "decides although the code leaves a needed value open",
+  "kmeans-n-init-07": "decides although the code leaves a needed value open",
+  "dynamic-lookup-01": "decides although the code leaves a needed value open",
+  "row-sampling-01": "decides although the code leaves a needed value open",
+  "one-hot-output-06": "decides although the code leaves a needed value open",
+  "shared-settings-01": "compares with the wrong old value, such as the new default",
+  "scorer-response-02": "takes a new name of a parameter for another behaviour",
+  "logistic-penalty-01": "takes a new name of a parameter for another behaviour",
+  "tsne-iterations-01": "takes a new name of a parameter for another behaviour",
+  "bayes-rounds-01": "takes a new name of a parameter for another behaviour",
+  "calibration-model-01": "takes a new name of a parameter for another behaviour",
+  "kmeans-n-init-03": "compares with the wrong old value, such as the new default",
+  "kmeans-n-init-06": "compares with the wrong old value, such as the new default",
+  "cluster-function-02": "compares with the wrong old value, such as the new default",
+  "adaboost-algorithm-03": "compares with the wrong old value, such as the new default",
+  "squared-error-03": "does not see a part of the edit that changes the result",
+  "squared-error-08": "does not see a part of the edit that changes the result",
+  "smoothing-floor-02": "compares with the wrong old value, such as the new default",
+  "sgd-rate-02": "names a change of scikit-learn that did not happen",
+  "hinge-margin-01": "names a change of scikit-learn that did not happen",
+  "smoothing-floor-01": "compares with the wrong old value, such as the new default"
+ },
+ "examples": [
+  {
+   "title": "The model was right and our check left the case open: `log-error-02`.",
+   "text": "The old code was `mean_squared_log_error(y_true, y_pred, squared=False)`, the new code is `root_mean_squared_error(y_true, y_pred)`. The model answered changed: \"The squared argument in mean_squared_log_error was deprecated and root_mean_squared_error is the recommended replacement, but root_mean_squared_error computes RMSE instead of RMSLE.\" The logarithm is gone, so this is right. `catalog-comparison` did not decide the case."
+  },
+  {
+   "title": "The model was wrong: `kmeans-n-init-01`.",
+   "text": "The old and the new code are both `KMeans(n_clusters=3, random_state=0)`. The model answered preserved: \"The code is identical and relies on default parameters that remain compatible across the versions.\" The default number of starts went from ten to one, so the label is changed. `catalog-comparison` found it."
+  }
+ ]
+}

@@ -49,8 +49,12 @@ def now() -> str:
 
 def current() -> dict[str, str]:
     """The rules, and the definitions by which they are judged."""
-    measures = (FOLDER / "scoring.py").read_bytes().replace(b"\r\n", b"\n")
-    return {"rules": rules_hash(), "measures": sha256(measures).hexdigest()}
+    # The package had another name when these files were frozen.
+    folder = ROOT / "src" / "devresolve" / "extraction"
+    first, second, measures = (
+        path.read_bytes().replace(b"\r\n", b"\n").replace(b"devresolve.", b"backend" b".local.")
+        for path in (folder / "rules.py", folder / "schema.py", FOLDER / "scoring.py"))
+    return {"rules": sha256(first + second).hexdigest(), "measures": sha256(measures).hexdigest()}
 
 
 def freeze(path: Path = FROZEN) -> dict[str, Any]:

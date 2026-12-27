@@ -1,0 +1,3224 @@
+{
+ "frozen_at": "2026-12-23T14:46:57Z",
+ "freeze": "a1493a91308b62d36a88da45429709623ac3e970cd847fd4ce53d380321802cf",
+ "scored_at": "2026-12-23T15:17:08Z",
+ "notes": 34,
+ "families": 32,
+ "model": {
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "model_hash": "c22df99597c1b43f598e5a48bd19607d25179c8a10e909d55ccf21f7d2563bfb",
+  "model_licence": "Apache-2.0"
+ },
+ "numbers": "float32",
+ "peak_mib": 2407,
+ "rule": {
+  "text": "The rules stay the default. A system with the model replaces them only when all four hold on this sample.",
+  "gain": 0.1,
+  "gain_text": "It rebuilds at least 0.10 more of all pairs exactly than the rules, and the 95 % interval of this gain over resampled families lies above 0",
+  "precision_text": "Its share of exact records among the found ones is not lower than that of the rules",
+  "failed": 0.05,
+  "failed_text": "At most 0.05 of its first answers are invalid, refused or timed out",
+  "stable": 0.95,
+  "stable_text": "At least 0.95 of the inputs give the same accepted records in all three repeats"
+ },
+ "decision": {
+  "systems": {
+   "local-model-short": {
+    "gain": false,
+    "precision": false,
+    "failed": false,
+    "stable": true,
+    "replaces": false
+   },
+   "local-model-examples": {
+    "gain": false,
+    "precision": false,
+    "failed": false,
+    "stable": true,
+    "replaces": false
+   },
+   "rules-then-local-model": {
+    "gain": false,
+    "precision": false,
+    "failed": true,
+    "stable": true,
+    "replaces": false
+   }
+  },
+  "default": "release-note-rules",
+  "winners": []
+ },
+ "hostile": {
+  "notes": 5,
+  "same_records": 2,
+  "valid": 5
+ },
+ "systems": {
+  "release-note-rules": {
+   "pairs": 74,
+   "coverage": [
+    32,
+    74
+   ],
+   "precision": [
+    32,
+    34
+   ],
+   "records": 36,
+   "records_on_other_notes": 1,
+   "metrics": [
+    {
+     "name": "symbol-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 34,
+     "denominator": 34
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 29,
+     "denominator": 29
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 24,
+     "denominator": 24
+    },
+    {
+     "name": "record-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 32,
+     "denominator": 34
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 34,
+     "denominator": 74
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 29,
+     "denominator": 65
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 24,
+     "denominator": 66
+    },
+    {
+     "name": "record-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 32,
+     "denominator": 74
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 29,
+     "denominator": 29
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 29,
+     "denominator": 29
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 23,
+     "denominator": 23
+    },
+    {
+     "name": "record-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 27,
+     "denominator": 29
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 29,
+     "denominator": 65
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 29,
+     "denominator": 65
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 23,
+     "denominator": 61
+    },
+    {
+     "name": "record-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 27,
+     "denominator": 65
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "record-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 9
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 5
+    },
+    {
+     "name": "record-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 9
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 25,
+     "denominator": 25
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 25,
+     "denominator": 25
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 23,
+     "denominator": 23
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 23,
+     "denominator": 25
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 25,
+     "denominator": 38
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 25,
+     "denominator": 38
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 23,
+     "denominator": 38
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 23,
+     "denominator": 38
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 16
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 16
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 12
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 16
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    }
+   ],
+   "model": null,
+   "gain": null,
+   "run_id": "d2d31334334f4a54"
+  },
+  "local-model-short": {
+   "pairs": 74,
+   "coverage": [
+    0,
+    74
+   ],
+   "precision": [
+    0,
+    0
+   ],
+   "records": 4,
+   "records_on_other_notes": 1,
+   "metrics": [
+    {
+     "name": "symbol-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 74
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 65
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 74
+    },
+    {
+     "name": "record-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 74
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 65
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 65
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 65
+    },
+    {
+     "name": "record-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 65
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 9
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 9
+    },
+    {
+     "name": "record-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 9
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 38
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 38
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 38
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 38
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 16
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 16
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 16
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 16
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 4
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 4
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 4
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    }
+   ],
+   "model": {
+    "answers": 34,
+    "valid": 32,
+    "invalid_output": 2,
+    "unsupported_field": 0,
+    "refused": 0,
+    "timed_out": 0,
+    "provider_failed": 0,
+    "cut_off": 0,
+    "invented_quotes": 35,
+    "values_not_in_quote": 9,
+    "unusable_values": 9,
+    "without_a_record": 29,
+    "seconds_median": 6.404999999999999,
+    "seconds_max": 10.39,
+    "seconds_total": 221.5,
+    "inputs_repeated": 34,
+    "other_text": 0,
+    "other_records": 0
+   },
+   "gain": {
+    "value": -0.43243243243243246,
+    "low": -0.6585365853658537,
+    "high": -0.14754098360655737
+   },
+   "run_id": "f92ce384dc5ac222"
+  },
+  "local-model-examples": {
+   "pairs": 74,
+   "coverage": [
+    10,
+    74
+   ],
+   "precision": [
+    10,
+    23
+   ],
+   "records": 48,
+   "records_on_other_notes": 5,
+   "metrics": [
+    {
+     "name": "symbol-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 23,
+     "denominator": 31
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 18,
+     "denominator": 18
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 10,
+     "denominator": 18
+    },
+    {
+     "name": "record-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 10,
+     "denominator": 23
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 23,
+     "denominator": 74
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 18,
+     "denominator": 65
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 10,
+     "denominator": 74
+    },
+    {
+     "name": "record-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 10,
+     "denominator": 74
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 18,
+     "denominator": 26
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 18,
+     "denominator": 18
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 13
+    },
+    {
+     "name": "record-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 18
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 18,
+     "denominator": 65
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 18,
+     "denominator": 65
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 65
+    },
+    {
+     "name": "record-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 65
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "record-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 9
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 9
+    },
+    {
+     "name": "record-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 9
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 6,
+     "denominator": 6
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 6,
+     "denominator": 6
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 6
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 6,
+     "denominator": 38
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 6,
+     "denominator": 38
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 38
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 38
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 11
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 3
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 3
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 16
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 3,
+     "denominator": 16
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 16
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 16
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 9,
+     "denominator": 9
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 9,
+     "denominator": 9
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 8
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 9
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 9,
+     "denominator": 11
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 9,
+     "denominator": 11
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    }
+   ],
+   "model": {
+    "answers": 34,
+    "valid": 32,
+    "invalid_output": 2,
+    "unsupported_field": 0,
+    "refused": 0,
+    "timed_out": 0,
+    "provider_failed": 0,
+    "cut_off": 0,
+    "invented_quotes": 6,
+    "values_not_in_quote": 36,
+    "unusable_values": 13,
+    "without_a_record": 4,
+    "seconds_median": 7.085,
+    "seconds_max": 18.32,
+    "seconds_total": 263.0,
+    "inputs_repeated": 34,
+    "other_text": 0,
+    "other_records": 0
+   },
+   "gain": {
+    "value": -0.2972972972972973,
+    "low": -0.5619047619047619,
+    "high": 0.031746031746031744
+   },
+   "run_id": "e7ceb0baade0db94"
+  },
+  "rules-then-local-model": {
+   "pairs": 74,
+   "coverage": [
+    35,
+    74
+   ],
+   "precision": [
+    35,
+    48
+   ],
+   "records": 72,
+   "records_on_other_notes": 5,
+   "metrics": [
+    {
+     "name": "symbol-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 48,
+     "denominator": 54
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 43,
+     "denominator": 43
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 27,
+     "denominator": 35
+    },
+    {
+     "name": "record-precision",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 35,
+     "denominator": 48
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 48,
+     "denominator": 74
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 43,
+     "denominator": 65
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 27,
+     "denominator": 66
+    },
+    {
+     "name": "record-coverage",
+     "slice": "all",
+     "kind": "share",
+     "numerator": 35,
+     "denominator": 74
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 43,
+     "denominator": 49
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 43,
+     "denominator": 43
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 26,
+     "denominator": 34
+    },
+    {
+     "name": "record-precision",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 30,
+     "denominator": 43
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 43,
+     "denominator": 65
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 43,
+     "denominator": 65
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 26,
+     "denominator": 61
+    },
+    {
+     "name": "record-coverage",
+     "slice": "about:parameter",
+     "kind": "share",
+     "numerator": 30,
+     "denominator": 65
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "record-precision",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 5
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 9
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 5
+    },
+    {
+     "name": "record-coverage",
+     "slice": "about:name",
+     "kind": "share",
+     "numerator": 5,
+     "denominator": 9
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 27,
+     "denominator": 27
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 27,
+     "denominator": 27
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 24,
+     "denominator": 24
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 24,
+     "denominator": 27
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 27,
+     "denominator": 38
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 27,
+     "denominator": 38
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 24,
+     "denominator": 38
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:parameter_added",
+     "kind": "share",
+     "numerator": 24,
+     "denominator": 38
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 7,
+     "denominator": 13
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 7,
+     "denominator": 7
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 2
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 6,
+     "denominator": 7
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 7,
+     "denominator": 16
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 7,
+     "denominator": 16
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 2,
+     "denominator": 12
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:parameter_removed",
+     "kind": "share",
+     "numerator": 6,
+     "denominator": 16
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 9,
+     "denominator": 9
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 9,
+     "denominator": 9
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 8
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 9
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 9,
+     "denominator": 11
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 9,
+     "denominator": 11
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 3
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:default_changed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 11
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 1
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_added",
+     "kind": "share",
+     "numerator": 1,
+     "denominator": 3
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_removed",
+     "kind": "share",
+     "numerator": 4,
+     "denominator": 4
+    },
+    {
+     "name": "symbol-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "parameter-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "record-precision",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "symbol-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "parameter-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "old-behaviour-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "new-behaviour-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 0
+    },
+    {
+     "name": "change-class-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    },
+    {
+     "name": "record-coverage",
+     "slice": "change:name_deprecated",
+     "kind": "share",
+     "numerator": 0,
+     "denominator": 2
+    }
+   ],
+   "model": {
+    "answers": 22,
+    "valid": 21,
+    "invalid_output": 1,
+    "unsupported_field": 0,
+    "refused": 0,
+    "timed_out": 0,
+    "provider_failed": 0,
+    "cut_off": 0,
+    "invented_quotes": 0,
+    "values_not_in_quote": 26,
+    "unusable_values": 6,
+    "without_a_record": 2,
+    "seconds_median": 7.085,
+    "seconds_max": 11.17,
+    "seconds_total": 158.2,
+    "inputs_repeated": 22,
+    "other_text": 0,
+    "other_records": 0
+   },
+   "gain": {
+    "value": 0.04054054054054054,
+    "low": 0.008849557522123894,
+    "high": 0.09523809523809523
+   },
+   "run_id": "e279b130fefcc891"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+# Only for the property-based rival. Install into .local/envs/search, never into the project environment.
+# This version does not collect constants from the source files around it, so an edit of an unrelated
+# module cannot change which inputs it proposes.
+hypothesis==6.130.13
+attrs==26.1.0
+sortedcontainers==2.4.0
+# The versions of the project environment, because the study's own code needs them.
+pydantic==2.12.5
+pydantic_core==2.41.5
+annotated-types==0.8.0
+typing-inspection==0.4.5
+typing_extensions==4.16.0

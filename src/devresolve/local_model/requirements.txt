@@ -1,0 +1,12 @@
+# Optional tools of the local model. Python 3.12, processor only. The product and its tests never need them.
+# The environment of the retrieval study, .local/envs/retrieval, already holds exactly these versions.
+#   pip install --only-binary :all: --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
+#   pip install --only-binary :all: -r src/devresolve/local_model/requirements.txt
+torch==2.16.0+cpu
+transformers==5.27.1
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.8.0
+numpy==2.5.5
+pydantic==2.14.4
+pydantic_core==2.50.5
